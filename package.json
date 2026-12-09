@@ -1,0 +1,16 @@
+{
+  "name": "pii-shield-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome MV3 extension that masks PII locally before text is sent to AI chatbots (ChatGPT, Claude, Gemini).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test rules/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@newmean-ai/pii": "^1.7.2"
+  }
+}
