@@ -5,12 +5,17 @@
   "description": "Chrome MV3 extension that masks PII locally before text is sent to AI chatbots (ChatGPT, Claude, Gemini).",
   "type": "module",
   "scripts": {
-    "test": "node --test rules/"
+    "build": "node scripts/copy-wasm.mjs && node scripts/build-content.mjs",
+    "measure": "node scripts/measure-recall.mjs && node scripts/measure-perf.mjs && node scripts/measure-size.mjs",
+    "test": "npm run build && node --test rules/ offscreen/ content-script/ test/"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
     "@newmean-ai/pii": "^1.7.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

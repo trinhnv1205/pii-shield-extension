@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PII Shield — Cài đặt</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>PII Shield — Cài đặt</h1>
+
+      <section>
+        <h2>Loại thông tin cần che</h2>
+        <p class="hint">Tắt một loại thì loại đó sẽ không bị phát hiện/che nữa.</p>
+        <div id="type-toggles"></div>
+      </section>
+
+      <section>
+        <h2>Allowlist — luôn bỏ qua</h2>
+        <p class="hint">
+          Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Đoạn văn chứa
+          từ khóa sẽ không bị che ở các span chứa từ khóa đó.
+        </p>
+        <textarea
+          id="allowlist"
+          rows="5"
+          spellcheck="false"
+          placeholder="ví dụ: ten-cong-ty@example.com"
+        ></textarea>
+      </section>
+
+      <section>
+        <h2>Denylist — luôn che (loại CUSTOM)</h2>
+        <p class="hint">
+          Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Mọi chỗ xuất
+          hiện của từ khóa đều bị che bất kể các bộ phát hiện khác.
+        </p>
+        <textarea
+          id="denylist"
+          rows="5"
+          spellcheck="false"
+          placeholder="ví dụ: Nguyễn Văn An"
+        ></textarea>
+      </section>
+
+      <div class="actions">
+        <button id="save" type="button">Lưu cài đặt</button>
+        <span id="status" role="status"></span>
+      </div>
+
+      <p class="hint">
+        Chỉ các cài đặt ở trang này được lưu trong trình duyệt. Nội dung bạn
+        gõ vào ô chat và bảng ánh xạ placeholder không bao giờ được lưu.
+      </p>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

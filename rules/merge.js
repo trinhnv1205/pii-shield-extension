@@ -11,6 +11,16 @@ const TYPE_PRIORITY = {
   CCCD: 4,
   CMND: 5,
   PHONE: 6,
+  // Model-layer labels (step 2). Lower wins an equal-length tie.
+  SECRET: 7,
+  FINANCIAL: 8,
+  ID_NUMBER: 9,
+  PERSON: 10,
+  ADDRESS: 11,
+  DATE_OF_BIRTH: 12,
+  USERNAME: 13,
+  URL: 14,
+  ORG: 15,
 };
 
 function priority(type) {
