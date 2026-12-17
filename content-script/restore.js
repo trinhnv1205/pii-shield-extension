@@ -57,12 +57,25 @@ const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'TEXTAREA']);
  * and contenteditable subtrees (the sites' input boxes — placeholders the
  * user is typing must never be rewritten).
  */
+/**
+ * True when a text node sits inside a skipped ancestor (script/style/textarea
+ * or any contenteditable editor). Observer records report individual text
+ * nodes, so the walk from the root never sees the editor above them.
+ */
+function inSkippedAncestor(node) {
+  for (let el = node.parentElement ?? node.parentNode; el; el = el.parentElement ?? el.parentNode) {
+    if (SKIP_TAGS.has(el.tagName)) return true;
+    if (typeof el.getAttribute === 'function' && el.getAttribute('contenteditable') !== null) return true;
+  }
+  return false;
+}
+
 export function collectTextNodes(root) {
   const results = [];
   const walk = (node, skipping) => {
     if (!node) return;
     if (node.nodeType === 3) {
-      if (!skipping) results.push(node);
+      if (!skipping && !inSkippedAncestor(node)) results.push(node);
       return;
     }
     if (node.nodeType !== 1) return;
@@ -93,31 +106,50 @@ export function restoreInNodes(addedNodes, mapping) {
 }
 
 /**
- * Best-effort response container for a site adapter: the first matching
- * response selector, else <main>, else <body>. Observing <main>/<body> is
- * still safe because collectTextNodes skips the composer editors.
+ * Root to observe for reply restore. This must be a STABLE ancestor
+ * (<main>, else <body>): the adapter's response selectors match one
+ * element PER TURN (Gemini `message-content`, ChatGPT assistant turn...),
+ * and later turns are siblings outside the first match — observing that
+ * first element silently misses every later reply (verified live on
+ * Gemini: some replies restored, others not, depending on whether the
+ * first match existed at injection time). Observing <main>/<body> is
+ * safe because collectTextNodes skips composer editors, and
+ * attachRestoreObserver's shouldRestore filter (built from the adapter's
+ * response selectors) keeps the restore assistant-only. The per-turn
+ * selectors are only a last resort when there is no <main>/<body>.
  */
 export function findResponseContainer(doc, adapter) {
   if (!doc) return null;
+  const stable = safeQuery(doc, 'main') ?? doc.body ?? null;
+  if (stable) return stable;
   for (const selector of adapter?.responseSelectors ?? []) {
-    let el = null;
-    try {
-      el = doc.querySelector(selector);
-    } catch {
-      continue;
-    }
+    const el = safeQuery(doc, selector);
     if (el) return el;
   }
-  return doc.querySelector('main') ?? doc.body ?? doc.documentElement ?? null;
+  return doc.documentElement ?? null;
+}
+
+function safeQuery(doc, selector) {
+  try {
+    return doc.querySelector(selector);
+  } catch {
+    return null;
+  }
 }
 
 /**
  * Attach the restore observer to `root`.
  * @param {object} root
- * @param {{ getMapping: () => (object|Map), MutationObserver?: Function }} opts
+ * @param {{ getMapping: () => (object|Map), MutationObserver?: Function,
+ *           shouldRestore?: (node:object) => boolean }} opts
+ *   `shouldRestore` filters mutation targets before scanning — the content
+ *   script uses it to restore only inside assistant replies, never in the
+ *   user's own message bubbles (their sent text stays exactly as sent).
+ *   A throwing predicate is treated as "allow" (a missed restore only
+ *   leaves a placeholder visible; it cannot leak anything).
  * @returns the observer (call .disconnect() to stop), or null if unavailable.
  */
-export function attachRestoreObserver(root, { getMapping, MutationObserver: ObserverCtor } = {}) {
+export function attachRestoreObserver(root, { getMapping, MutationObserver: ObserverCtor, shouldRestore } = {}) {
   const Ctor = ObserverCtor ?? globalThis.MutationObserver;
   if (!root || typeof getMapping !== 'function' || typeof Ctor !== 'function') return null;
 
@@ -134,11 +166,42 @@ export function attachRestoreObserver(root, { getMapping, MutationObserver: Obse
           targets.add(record.target);
         }
       }
-      if (targets.size > 0) restoreInNodes([...targets], getMapping());
+      const allowed = [...targets].filter((node) => {
+        if (typeof shouldRestore !== 'function') return true;
+        try {
+          return shouldRestore(node) !== false;
+        } catch {
+          return true;
+        }
+      });
+      if (allowed.length > 0) restoreInNodes(allowed, getMapping());
     } finally {
       restoring = false;
     }
   });
+
+  // Initial sweep (before observing, so our own writes cannot re-trigger):
+  // replies already in the DOM when the content script loads (page reload
+  // mid-conversation) would otherwise keep their placeholders forever.
+  // The same shouldRestore filter applies per text node.
+  try {
+    const mapping = getMapping();
+    for (const textNode of collectTextNodes(root)) {
+      if (typeof shouldRestore === 'function') {
+        let allow = true;
+        try {
+          allow = shouldRestore(textNode) !== false;
+        } catch {
+          allow = true;
+        }
+        if (!allow) continue;
+      }
+      restoreTextNode(textNode, mapping);
+    }
+  } catch {
+    // A failed sweep only leaves pre-existing placeholders visible.
+  }
+
   observer.observe(root, { childList: true, characterData: true, subtree: true });
   return observer;
 }

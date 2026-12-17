@@ -1,4 +1,4 @@
-# PII Shield (Chrome extension, Manifest V3)
+# PII Shield – Mask Personal Info in AI Chats (Chrome extension, Manifest V3)
 
 Masks personally identifiable information (PII) locally in the browser
 before text is sent to AI chatbots (ChatGPT, Claude, Gemini), so the raw
@@ -25,6 +25,28 @@ npm run measure # recall + latency/memory + size reports (prints only; needs net
 
 To load in Chrome: `npm run build` first, then chrome://extensions →
 Developer mode → Load unpacked → select this directory.
+
+## Store release (Chrome Web Store)
+
+Publishing follows the same pattern as FB News Feed Blocker:
+
+1. `npm run build && npm run package` → stages a runtime-only copy into
+   `dist-store/` (manifest at root, all relative references verified).
+2. `store-publisher` (`C:\Users\black\WebstormProjects\store-publisher`) zips
+   `dist-store` and uploads it to the Chrome Web Store (API v2).
+3. The listing requires a public **Privacy Policy** URL and a populated
+   `data_collection_permissions: { "required": ["none"] }` in the manifest.
+
+`store-publisher` config (in `C:\Users\black\WebstormProjects\store-publisher/publish.config.mjs`)
+already includes the `pii-shield` entry. Set `PII_CWS_ITEM_ID` in
+`store-publisher/.env` after the item is created in the Developer
+Dashboard, plus the CWS OAuth credentials.
+
+The landing site (`website/`) with Privacy Policy and Terms lives on
+GitHub Pages (deploy by pushing a `gh-pages` branch) — see
+`website/index.html`, `website/privacy.html`, `website/terms.html`.
+Store screenshots/mock assets live in
+`pii-shield-store-assets/` (mirrors `fb-newsfeed-blocker-store-assets/`).
 
 ## Layout
 
@@ -117,8 +139,11 @@ Developer mode → Load unpacked → select this directory.
 5. When the AI’s reply mentions a placeholder that exists in this tab’s
    mapping, a MutationObserver over the reply area rewrites just that text
    node’s content with the original value — display-only, via `nodeValue`
-   (never `innerHTML`), sending nothing anywhere. Placeholders with no
-   entry in the current tab mapping are left untouched.
+   (never `innerHTML`), sending nothing anywhere. Only assistant replies
+   are rewritten (the observer root is a stable ancestor filtered by the
+   site’s assistant-only selectors); your own sent bubbles keep showing
+   the placeholder exactly as sent. Placeholders with no entry in the
+   current tab mapping are left untouched.
 
 Settings from the options page are re-read on every detection request:
 toggled-off types are skipped, allowlisted terms suppress matching spans,
@@ -222,7 +247,9 @@ of the shipped extension.
 - **Regex false positives/negatives:** format-based detectors fire on
   lookalike strings (a 9-digit order number looks like a CMND; a Luhn-valid
   16-digit string looks like a card) and miss non-standard formats
-  (grouped/spaced IDs, card numbers that fail Luhn are rejected by design).
+  (grouped CMND and irregularly grouped IDs still miss — grouped CCCD in
+  4-4-4 / 3-3-3-3 form is detected; card numbers that fail Luhn are
+  rejected by design).
 - **Site selectors are best-effort and will break** when ChatGPT, Claude,
   or Gemini update their composer/reply markup. Symptoms: no interception
   (text sends unmasked) or restore not firing. Update

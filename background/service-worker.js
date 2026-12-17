@@ -62,3 +62,17 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   })();
   return true; // keep the channel open for the async reply
 });
+
+// First-run guide: open the onboarding page once, right after installation.
+// Only the "install" reason, never on update or browser restart.
+const ONBOARDING_URL = 'onboarding/onboarding.html';
+
+chrome.runtime.onInstalled.addListener((details) => {
+  if (details.reason !== 'install') return;
+  chrome.tabs.create({ url: chrome.runtime.getURL(ONBOARDING_URL) });
+});
+
+// The toolbar icon has no popup, so a click opens the guide.
+chrome.action.onClicked.addListener(() => {
+  chrome.tabs.create({ url: chrome.runtime.getURL(ONBOARDING_URL) });
+});

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PII Shield – Mask Personal Info in AI Chats</title>
+<meta name="description" content="PII Shield masks personal information locally in your browser before you send it to AI chatbots. Chat text never leaves your device.">
+<link rel="icon" href="assets/icon-128.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <img src="assets/icon-128.png" alt="PII Shield icon">
+    <span class="brand">PII Shield <small>· Mask Personal Info in AI Chats</small></span>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#screenshots">Screenshots</a>
+      <a href="index.html#how">How it works</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 17, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>PII Shield (“the Extension”) masks personally identifiable information (email addresses, phone numbers, ID numbers, payment cards, API keys, names, addresses and similar) in messages you type into AI chat services (ChatGPT, Claude, Gemini) <strong>before</strong> they are sent. <strong>All detection and masking happens locally in your browser.</strong> The Extension has no user accounts, no analytics, no advertising, no tracking, and no servers operated by the developer. <strong>Your chat text is never transmitted to the developer or to any third party by the Extension.</strong></p>
+
+    <h2>2. Data we collect</h2>
+    <p>None. The Extension does not collect, transmit, sell, or share:</p>
+    <ul>
+      <li>The messages you type into chat services, or their detected/masked versions;</li>
+      <li>Personal information detected in your text (names, emails, phone numbers, ID numbers, payment card numbers, API keys);</li>
+      <li>The placeholder-to-original-value mapping used to restore replies (see §4);</li>
+      <li>Browsing history, page content beyond the three supported chat sites, device identifiers, IP addresses, location, or usage analytics of any kind.</li>
+    </ul>
+    <p>When you press Send, your message goes to the chat service you chose — exactly the (masked or original) text you approved in the preview. That is the service you are already using, not a new recipient introduced by the Extension.</p>
+
+    <h2>3. The one network request: a one-time model download</h2>
+    <p>On first use only, the Extension downloads a machine-learning model file (~7 MB, the <code>newmean-ai/pii-small</code> ONNX model) and its tokenizer from Hugging Face (<code>huggingface.co</code> and its CDN <code>cdn-lfs.huggingface.co</code>). These requests contain no personal data — they fetch public, static files. The model file’s SHA-256 hash is verified against a value pinned in the Extension before use; if verification fails, the file is rejected and nothing is cached. Afterwards the verified model is served from the local cache and further detection works fully offline.</p>
+
+    <h2>4. Data stored locally on your device</h2>
+    <p>Using <code>chrome.storage.local</code>, the Extension stores only:</p>
+    <ul>
+      <li>Your settings: which information types are enabled, your allowlist/denylist keywords, and any detection patterns you choose to learn;</li>
+      <li>The hash-verified model file needed to run detection locally.</li>
+    </ul>
+    <p>The mapping between placeholders (such as <code>[EMAIL_1]</code>) and your original values is kept <strong>only in memory in the tab</strong> — never written to storage, never sent anywhere — and is discarded when the tab closes or reloads. Uninstalling the Extension removes everything it stored.</p>
+
+    <h2>5. Permissions and why they are needed</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>storage</code></td><td>Save your settings and the verified local model cache on your device.</td></tr>
+      <tr><td><code>unlimitedStorage</code></td><td>The base64-encoded model cache is ~9.5 MB, at the edge of the default 10 MB storage quota.</td></tr>
+      <tr><td><code>offscreen</code></td><td>Run the local detection model in an offscreen document so chat pages are never blocked.</td></tr>
+      <tr><td>Host access to <code>chatgpt.com</code>, <code>claude.ai</code>, <code>gemini.google.com</code></td><td>Run the content script that checks your message before you send it — only on these three chat sites.</td></tr>
+      <tr><td>Host access to <code>huggingface.co</code> and <code>cdn-lfs.huggingface.co</code></td><td>The one-time model/tokenizer download described in §3. No other network access.</td></tr>
+    </table>
+    <p>The Extension requests no other permissions: no cookies, no browsing-history access, no tabs access, no downloads of user files, and no remote code execution. All JavaScript and WebAssembly runtime files are bundled inside the Extension package; the downloaded model is a data file (network weights) verified by SHA-256, never executable script.</p>
+
+    <h2>6. How the Extension works</h2>
+    <p>When you press Enter or click Send on a supported chat site, the Extension reads the text in the message box, runs two local detectors (regex/format rules, and the local model for names and addresses), and shows you a preview with replacements highlighted as placeholders. You choose whether to send the masked version, copy it, send the original, or cancel — nothing is sent until you decide. When the AI’s reply mentions a placeholder, the Extension rewrites it back to your original value on your screen only (display-local; nothing is sent). On Gemini, a small page-world bridge uses the site’s own editor API to place the masked text into the composer; it reads nothing else from the page.</p>
+
+    <h2>7. Third parties</h2>
+    <p>The Extension contains no third-party analytics, advertising, or tracking code, and makes no requests to third-party servers other than the one-time Hugging Face model download in §3. The model itself is published by newmean-ai on Hugging Face. This website is a static information site; see the hosting provider’s own policy for standard server logs.</p>
+
+    <h2>8. Children</h2>
+    <p>The Extension is not directed at children under 13, and it collects no data from anyone.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes — for example, if a future version adds a feature that processes data differently — this page will be updated with a new “Last updated” date before the change applies.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about privacy? Contact the developer at <a href="mailto:blackwitch145@gmail.com">blackwitch145@gmail.com</a> or open an issue on <a href="https://github.com/trinhnv1205/pii-shield-extension" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <span>© 2026 trinhnv1205 · PII Shield is unofficial and not affiliated with OpenAI, Anthropic, or Google.</span>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://github.com/trinhnv1205/pii-shield-extension" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

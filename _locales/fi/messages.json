@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Peittää henkilötiedot paikallisesti ennen kuin teksti lähetetään AI-chatboteille (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Asetukset"
+  },
+  "typesTitle": {
+    "message": "Peitettävän tiedon tyypit"
+  },
+  "typesHint": {
+    "message": "Poista tyyppi käytöstä, niin sitä ei enää havaita tai peittää."
+  },
+  "allowTitle": {
+    "message": "Sallitut lista – ohita aina"
+  },
+  "allowHint": {
+    "message": "Yksi avainsana riviä kohden (tai pilkuilla erotettuna). Avainsanan sisältävää tekstiä ei peitetä sen sisältäviltä jänteiltä."
+  },
+  "allowPh": {
+    "message": "esim. yrityksen-nimi@example.com"
+  },
+  "denyTitle": {
+    "message": "Kieltoluettelo – aina maski (MUKAUTETTU tyyppi)"
+  },
+  "denyHint": {
+    "message": "Yksi avainsana riviä kohden (tai pilkuilla erotettuna). Jokainen avainsanan esiintyminen on peitetty muista ilmaisimista riippumatta."
+  },
+  "denyPh": {
+    "message": "esim. John Smith"
+  },
+  "learnTitle": {
+    "message": "Opi tekstinäytteestä"
+  },
+  "learnHint": {
+    "message": "Liitä arkaluontoisia tietoja sisältävä kohta. Laajennus löytää arvot ja ehdottaa sääntöjä niiden peittämiseksi seuraavan kerran. Tätä tekstiä ei ole tallennettu."
+  },
+  "learnSamplePh": {
+    "message": "esim. Ota yhteyttä john.smith@example.com, työntekijätunnus EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Muut arvot, joita työkalu ei tunnista yksinään (nimet, työntekijätunnukset...), yksi arvo riviä kohden."
+  },
+  "learnExtraPh": {
+    "message": "esim.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analysoida"
+  },
+  "learnAdd": {
+    "message": "Lisää listaan"
+  },
+  "learnedTitle": {
+    "message": "Opittuja malleja"
+  },
+  "learnedHint": {
+    "message": "Säännöt on opittu tähän mennessä. Napsauta \"Poista\" poistaaksesi säännön."
+  },
+  "save": {
+    "message": "Tallenna asetukset"
+  },
+  "optNote": {
+    "message": "Vain tämän sivun asetukset tallennetaan selaimeen. Keskusteluruutuun kirjoittamaasi ja paikkamerkkikartoitusta ei koskaan tallenneta."
+  },
+  "statusSaved": {
+    "message": "Asetukset tallennettu."
+  },
+  "statusSaveFail": {
+    "message": "Asetuksia ei voitu tallentaa. Yritä uudelleen."
+  },
+  "keywordPrefix": {
+    "message": "avainsana: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Opittavia arvoja ei löytynyt. Yritä lisätä arvoja \"Muut arvot\" -ruutuun."
+  },
+  "thChoose": {
+    "message": "Valitse"
+  },
+  "thType": {
+    "message": "Tyyppi"
+  },
+  "thValue": {
+    "message": "Arvo"
+  },
+  "thRule": {
+    "message": "Ehdotettu sääntö"
+  },
+  "thMatches": {
+    "message": "Ottelut näytteessä"
+  },
+  "learnBroad": {
+    "message": "Tämä kuvio vastaa yli $p1$ kertaa ja voi olla liian laaja.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Löytyi $p1$ arvoa.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Lisätty $p1$ sääntöä ja $p2$ avainsanaa.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Sääntöjä ei voitu lisätä. Yritä uudelleen."
+  },
+  "learnedEmpty": {
+    "message": "Ei vielä opittuja malleja."
+  },
+  "btnDelete": {
+    "message": "Poistaa"
+  },
+  "statusDeleted": {
+    "message": "Malli poistettu."
+  },
+  "statusDeleteFail": {
+    "message": "Mallia ei voitu poistaa. Yritä uudelleen."
+  },
+  "type_EMAIL": {
+    "message": "Sähköposti"
+  },
+  "type_PHONE": {
+    "message": "Puhelin (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "Kansallinen henkilökortti (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Vanha henkilökortti (CMND)"
+  },
+  "type_CARD": {
+    "message": "Pankkikortti (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Tili / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API-avain/tunnus (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Henkilön nimi (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Osoite (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "Tunnusnumero (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Talous (TALOUDELLINEN)"
+  },
+  "type_ORG": {
+    "message": "Organisaatio (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Käyttäjätunnus (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Linkki (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Syntymäaika (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Salainen / avain (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield – Aloita"
+  },
+  "obHero": {
+    "message": "Pidä yksityiset tietosi piilossa, kun kysyt tekoälyltä"
+  },
+  "obLead": {
+    "message": "Puhelinnumerot, sähköpostit, korttien numerot… vaihdetaan paikkamerkkeihin ennen lähettämistä. Tekoäly ei koskaan näe todellisia arvoja, ja silti luet koko vastauksen."
+  },
+  "obFlowTitle": {
+    "message": "Katso esimerkki"
+  },
+  "obCard1Title": {
+    "message": "Kirjoitat"
+  },
+  "obCard1Hint": {
+    "message": "Kirjoitat tavalliseen tapaan, mukaan lukien yksityiset tiedot."
+  },
+  "obCard2Title": {
+    "message": "Tekoäly näkee vain tämän"
+  },
+  "obCard2Hint": {
+    "message": "Todellinen tieto korvataan paikkamerkeillä."
+  },
+  "obCard3Title": {
+    "message": "Luet sen takaisin"
+  },
+  "obCard3Hint": {
+    "message": "Laitteessa paikkamerkit muuttuvat takaisin todellisiksi tiedoiksi."
+  },
+  "obFlowNote": {
+    "message": "Korostetut osat ovat piilotettuja yksityisiä tietoja. Nimet ja osoitteet tarvitsevat tekoälymallin, joten niitä ei välttämättä korosteta tässä."
+  },
+  "obStepsTitle": {
+    "message": "Miten se toimii?"
+  },
+  "obStep1": {
+    "message": "Kirjoita tavalliseen tapaan."
+  },
+  "obStep1Sub": {
+    "message": "Ei muuta tekemistä."
+  },
+  "obStep2": {
+    "message": "Paina lähetä, esikatsele."
+  },
+  "obStep2Sub": {
+    "message": "Laajennus näyttää, mitä peitetään."
+  },
+  "obStep3": {
+    "message": "Valitse lähetystapa."
+  },
+  "obStep3Sub": {
+    "message": "Napsauta tekstiä kopioidaksesi maskattu versio tai napsauta \"Kopioi maskiteksti\" ja liitä se chat-ruutuun."
+  },
+  "obTryTitle": {
+    "message": "Kokeile omaa lausettasi"
+  },
+  "obTryHint": {
+    "message": "Kirjoita lause. Tätä tekstiä ei ole tallennettu."
+  },
+  "obTryPh": {
+    "message": "esim. Numeroni on 0912 345 678, sähköpostiosoitteeni on me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Avaa asetukset"
+  },
+  "obPrivacy": {
+    "message": "Kaikki käsitellään laitteellasi. Mitään ei lähetetä."
+  },
+  "obReplyEmail": {
+    "message": "sähköposti $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "numero $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "ja"
+  },
+  "obReplyWith": {
+    "message": "Kiitos! Olen huomannut $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Kiitos! Olen merkinnyt lähettämäsi tiedot."
+  },
+  "obNoPii": {
+    "message": "Yksityisiä tietoja ei löytynyt. Voit lähettää normaalisti."
+  },
+  "obMasked": {
+    "message": "Peitetty $p1$ yksityistä tietoa. Tekoäly ei näe niitä.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Maskitekstin esikatselu"
+  },
+  "modalCopyHint": {
+    "message": "Napsauta tekstiä kopioidaksesi koko peitetyn version"
+  },
+  "modalCopied": {
+    "message": "Maskiteksti kopioitu leikepöydälle. Chat-laatikosta ei lähetetty mitään."
+  },
+  "modalCopyFail": {
+    "message": "Kopioiminen epäonnistui. Valitse ja kopioi manuaalisesti."
+  },
+  "modalCopyBtn": {
+    "message": "Kopioi maskiteksti"
+  },
+  "modalCancel": {
+    "message": "Peruuttaa"
+  },
+  "modalSendOriginal": {
+    "message": "Lähetä alkuperäinen"
+  },
+  "modalSendMasked": {
+    "message": "Lähetä naamioituna"
+  },
+  "degradedReloaded": {
+    "message": "Laajennus ladattiin juuri uudelleen, joten tämän sivun yhteys katkesi – lataa sivu uudelleen (F5). Tämä esikatselu käyttää vain kuviopohjaisia ​​suodattimia oletusasetuksilla."
+  },
+  "degradedService": {
+    "message": "Havaintopalveluun ($p1$) ei voitu soittaa. Käytä vain kuvio (sääntö) suodattimia.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Nimen/osoitteen tunnistusmalli ei ole saatavilla. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskiteksti kopioitu leikepöydälle. Chat-laatikossa on edelleen alkuperäinen teksti, eikä MITÄÄN lähetetty. Napsauta chat-ruutua, paina Ctrl+A ja sitten Ctrl+V ja lähetä."
+  },
+  "abortReplaceFail": {
+    "message": "Chat-sivulla ei ole mahdollista korvata syötettä peitetyllä tekstillä, joten MITÄÄN ei lähetetty. Maskiteksti kopioitiin leikepöydälle: liitä se (Ctrl+V) ja lähetä."
+  },
+  "abortOverwritten": {
+    "message": "Keskustelusivu korvasi syötteen ennen lähettämistä, joten MITÄÄN ei lähetetty. Maskiteksti kopioitiin leikepöydälle."
+  },
+  "abortCheckFail": {
+    "message": "Sisältöä ei voitu tarkistaa, joten MITÄÄN ei lähetetty. Yritä lähettää uudelleen tai kopioi teksti ja lähetä se tarvittaessa itse."
+  }
+}

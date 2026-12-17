@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Enmascara la PII localmente antes de enviar el texto a los chatbots de IA (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "Escudo PII: configuración"
+  },
+  "typesTitle": {
+    "message": "Tipos de información a enmascarar"
+  },
+  "typesHint": {
+    "message": "Desactive un tipo y ya no será detectado ni enmascarado."
+  },
+  "allowTitle": {
+    "message": "Lista de permitidos: ignorar siempre"
+  },
+  "allowHint": {
+    "message": "Una palabra clave por línea (o separada por comas). El texto que contiene una palabra clave no está enmascarado en los tramos que la contienen."
+  },
+  "allowPh": {
+    "message": "p.ej. nombre-empresa@ejemplo.com"
+  },
+  "denyTitle": {
+    "message": "Lista de denegados: siempre máscara (tipo PERSONALIZADO)"
+  },
+  "denyHint": {
+    "message": "Una palabra clave por línea (o separada por comas). Cada aparición de una palabra clave se enmascara independientemente de los demás detectores."
+  },
+  "denyPh": {
+    "message": "p.ej. Juan Smith"
+  },
+  "learnTitle": {
+    "message": "Aprenda de una muestra de texto"
+  },
+  "learnHint": {
+    "message": "Pegue un pasaje con información confidencial. La extensión encuentra los valores y sugiere reglas para enmascararlos la próxima vez. Este texto no se guarda."
+  },
+  "learnSamplePh": {
+    "message": "p.ej. Contacto john.smith@example.com, ID de empleado EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Otros valores que la herramienta no reconoce por sí sola (nombres, identificadores de empleados...), un valor por línea."
+  },
+  "learnExtraPh": {
+    "message": "p.ej.\nJuan Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analizar"
+  },
+  "learnAdd": {
+    "message": "Añadir a la lista"
+  },
+  "learnedTitle": {
+    "message": "Patrones aprendidos"
+  },
+  "learnedHint": {
+    "message": "Las reglas aprendidas hasta ahora. Haga clic en \"Eliminar\" para eliminar una regla."
+  },
+  "save": {
+    "message": "Guardar configuración"
+  },
+  "optNote": {
+    "message": "Sólo la configuración de esta página se almacena en el navegador. Lo que escribes en el cuadro de chat y la asignación del marcador de posición nunca se almacenan."
+  },
+  "statusSaved": {
+    "message": "Configuración guardada."
+  },
+  "statusSaveFail": {
+    "message": "No se pudo guardar la configuración. Por favor inténtalo de nuevo."
+  },
+  "keywordPrefix": {
+    "message": "palabra clave: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "No se encontraron valores para aprender. Intente agregar valores al cuadro \"Otros valores\"."
+  },
+  "thChoose": {
+    "message": "Seleccionar"
+  },
+  "thType": {
+    "message": "Tipo"
+  },
+  "thValue": {
+    "message": "Valor"
+  },
+  "thRule": {
+    "message": "Regla sugerida"
+  },
+  "thMatches": {
+    "message": "Coincidencias en la muestra"
+  },
+  "learnBroad": {
+    "message": "Este patrón coincide más de $p1$ veces y puede ser demasiado amplio.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Se encontraron $p1$ valores.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Se agregaron $p1$ reglas y $p2$ palabras clave.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "No se pudieron agregar las reglas. Por favor inténtalo de nuevo."
+  },
+  "learnedEmpty": {
+    "message": "Aún no hay patrones aprendidos."
+  },
+  "btnDelete": {
+    "message": "Borrar"
+  },
+  "statusDeleted": {
+    "message": "Patrón eliminado."
+  },
+  "statusDeleteFail": {
+    "message": "No se pudo eliminar el patrón. Por favor inténtalo de nuevo."
+  },
+  "type_EMAIL": {
+    "message": "Correo electrónico"
+  },
+  "type_PHONE": {
+    "message": "Teléfono (TELÉFONO)"
+  },
+  "type_CCCD": {
+    "message": "Documento Nacional de Identidad (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Tarjeta de identificación antigua (CMND)"
+  },
+  "type_CARD": {
+    "message": "Tarjeta bancaria (TARJETA)"
+  },
+  "type_IBAN": {
+    "message": "Cuenta / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "Clave API/token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Nombre de persona (PERSONA)"
+  },
+  "type_ADDRESS": {
+    "message": "Dirección (DIRECCIÓN)"
+  },
+  "type_ID_NUMBER": {
+    "message": "Número de identificación (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Financiero (FINANCIERO)"
+  },
+  "type_ORG": {
+    "message": "Organización (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Nombre de usuario (NOMBRE DE USUARIO)"
+  },
+  "type_URL": {
+    "message": "Enlace (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Fecha de nacimiento (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Secreto / clave (SECRETO)"
+  },
+  "obTitle": {
+    "message": "Escudo PII: cómo empezar"
+  },
+  "obHero": {
+    "message": "Mantenga oculta su información privada cuando le pregunte a AI"
+  },
+  "obLead": {
+    "message": "Números de teléfono, correos electrónicos, números de tarjetas… se intercambian por marcadores de posición antes de enviar. La IA nunca ve los valores reales y aún así lees la respuesta completa."
+  },
+  "obFlowTitle": {
+    "message": "ver un ejemplo"
+  },
+  "obCard1Title": {
+    "message": "tu escribes"
+  },
+  "obCard1Hint": {
+    "message": "Escribe como de costumbre, incluidos los detalles privados."
+  },
+  "obCard2Title": {
+    "message": "La IA solo ve esto"
+  },
+  "obCard2Hint": {
+    "message": "La información real se reemplaza con marcadores de posición."
+  },
+  "obCard3Title": {
+    "message": "Lo lees de nuevo"
+  },
+  "obCard3Hint": {
+    "message": "En su dispositivo, los marcadores de posición se convierten nuevamente en información real."
+  },
+  "obFlowNote": {
+    "message": "Las partes resaltadas son la información privada que se enmascara. Los nombres y direcciones necesitan el modelo de IA, por lo que es posible que no se resalten aquí."
+  },
+  "obStepsTitle": {
+    "message": "¿Cómo funciona?"
+  },
+  "obStep1": {
+    "message": "Escribe como de costumbre."
+  },
+  "obStep1Sub": {
+    "message": "Nada más que hacer."
+  },
+  "obStep2": {
+    "message": "Presione enviar, vista previa."
+  },
+  "obStep2Sub": {
+    "message": "La extensión muestra lo que estará enmascarado."
+  },
+  "obStep3": {
+    "message": "Elige cómo enviar."
+  },
+  "obStep3Sub": {
+    "message": "Haga clic en el texto para copiar la versión enmascarada, o haga clic en \"Copiar texto enmascarado\" y péguelo en el cuadro de chat."
+  },
+  "obTryTitle": {
+    "message": "Prueba tu propia frase"
+  },
+  "obTryHint": {
+    "message": "Escribe una oración. Este texto no se guarda."
+  },
+  "obTryPh": {
+    "message": "p.ej. Mi número es 0912 345 678, mi correo electrónico es me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Abrir configuración"
+  },
+  "obPrivacy": {
+    "message": "Todo se procesa en su dispositivo. No se envía nada."
+  },
+  "obReplyEmail": {
+    "message": "correo electrónico $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "número $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "y"
+  },
+  "obReplyWith": {
+    "message": "¡Gracias! He anotado $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "¡Gracias! He tomado nota de la información que enviaste."
+  },
+  "obNoPii": {
+    "message": "No se encontró información privada. Puedes enviar normalmente."
+  },
+  "obMasked": {
+    "message": "$p1$ piezas de información privada enmascaradas. La IA no los verá.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Vista previa del texto enmascarado"
+  },
+  "modalCopyHint": {
+    "message": "Haga clic en el texto para copiar la versión enmascarada completa."
+  },
+  "modalCopied": {
+    "message": "Texto enmascarado copiado al portapapeles. No se envió nada desde el cuadro de chat."
+  },
+  "modalCopyFail": {
+    "message": "No se pudo copiar. Seleccione y copie manualmente."
+  },
+  "modalCopyBtn": {
+    "message": "Copiar texto enmascarado"
+  },
+  "modalCancel": {
+    "message": "Cancelar"
+  },
+  "modalSendOriginal": {
+    "message": "Enviar original"
+  },
+  "modalSendMasked": {
+    "message": "Enviar enmascarado"
+  },
+  "degradedReloaded": {
+    "message": "La extensión se acaba de recargar, por lo que esta página perdió su conexión; vuelva a cargar la página (F5). Esta vista previa solo utiliza filtros basados ​​en patrones con configuración predeterminada."
+  },
+  "degradedService": {
+    "message": "No se pudo llamar al servicio de detección ($p1$). Utilizando únicamente filtros de patrón (regla).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "El modelo de detección de nombre/dirección no está disponible. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Texto enmascarado copiado al portapapeles. El cuadro de chat aún contiene el texto original y no se envió NADA. Haga clic en el cuadro de chat, presione Ctrl+A, luego Ctrl+V y luego envíe."
+  },
+  "abortReplaceFail": {
+    "message": "La página de chat no permite reemplazar la entrada con el texto enmascarado, por lo que no se envió NADA. El texto enmascarado se copió al portapapeles: pégalo (Ctrl+V) y envía."
+  },
+  "abortOverwritten": {
+    "message": "La página de chat sobrescribió la entrada antes de enviarla, por lo que no se envió NADA. El texto enmascarado se copió al portapapeles."
+  },
+  "abortCheckFail": {
+    "message": "No se pudo verificar el contenido, por lo que no se envió NADA. Intente enviarlo nuevamente o copie el texto y envíelo usted mismo si es necesario."
+  }
+}

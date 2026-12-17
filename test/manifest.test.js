@@ -51,7 +51,10 @@ describe('manifest.json (step 2 skeleton)', () => {
   });
 
   test('content script is statically injected on exactly the three chat sites', () => {
-    assert.equal(manifest.content_scripts.length, 1);
+    // Two entries: the isolated-world detector on all three chat sites, and a
+    // page-world bridge that only exists for Gemini (it needs Quill's API,
+    // which the isolated world cannot see). The bridge adds no permission.
+    assert.equal(manifest.content_scripts.length, 2);
     const [cs] = manifest.content_scripts;
     assert.deepEqual([...cs.matches].sort(), [
       'https://chatgpt.com/*',
@@ -59,6 +62,12 @@ describe('manifest.json (step 2 skeleton)', () => {
       'https://gemini.google.com/*',
     ]);
     assert.deepEqual(cs.js, ['dist/content-script.js']);
+    assert.equal(cs.world, undefined, 'the detector stays in the isolated world');
+
+    const bridge = manifest.content_scripts[1];
+    assert.deepEqual(bridge.matches, ['https://gemini.google.com/*']);
+    assert.deepEqual(bridge.js, ['content-script/gemini-bridge.js']);
+    assert.equal(bridge.world, 'MAIN');
     assert.ok(!manifest.permissions.includes('scripting'), 'static injection needs no scripting permission');
     assert.ok(!manifest.permissions.includes('activeTab'), 'static injection needs no activeTab permission');
   });

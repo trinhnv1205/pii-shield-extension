@@ -33,6 +33,28 @@ class FakeEl {
   }
 }
 
+describe('observer records inside an editor (regression: masked text was reverted)', () => {
+  test('a text node reported directly is skipped when it sits inside a contenteditable editor', () => {
+    const editor = new FakeEl('DIV', { contenteditable: 'true' });
+    const text = new FakeText('[PHONE_1]');
+    text.parentElement = editor; // what a MutationObserver record gives us
+    editor.append(text);
+    assert.deepEqual(collectTextNodes(text), []);
+    assert.deepEqual(restoreInNodes([text], { '[PHONE_1]': '0332377516' }), { scanned: 0, replaced: 0 });
+    assert.equal(text.nodeValue, '[PHONE_1]');
+  });
+
+  test('a text node inside a normal response element is still restored', () => {
+    const response = new FakeEl('DIV');
+    const text = new FakeText('Số [PHONE_1] của bạn');
+    text.parentElement = response;
+    response.append(text);
+    const { replaced } = restoreInNodes([text], { '[PHONE_1]': '0332377516' });
+    assert.equal(replaced, 1);
+    assert.equal(text.nodeValue, 'Số 0332377516 của bạn');
+  });
+});
+
 describe('restoreInText (pure)', () => {
   const mapping = { '[EMAIL_1]': 'a@x.com', '[PERSON_1]': 'Nguyễn Văn An' };
 
@@ -109,13 +131,25 @@ describe('collectTextNodes / restoreInNodes', () => {
 });
 
 describe('findResponseContainer', () => {
-  test('prefers adapter response selectors, then main/body', () => {
+  test('prefers a stable ancestor (main, then body) over per-turn selectors', () => {
+    // Regression (live Gemini): observing the FIRST per-turn response
+    // element missed every later reply, because later turns are siblings
+    // outside it. The root must be main/body; per-turn selectors are the
+    // assistant-only filter, not the root.
     const adapter = { responseSelectors: ['[data-message-author-role="assistant"]'] };
+    const docWith = (map, body) => ({
+      querySelector: (s) => map[s] ?? null,
+      body: body ?? null,
+      documentElement: { id: 'html' },
+    });
     const turn = { id: 'turn' };
-    const docWith = (map) => ({ querySelector: (s) => map[s] ?? null, body: { id: 'body' } });
+    const main = { id: 'main' };
+    const body = { id: 'body' };
+    assert.equal(findResponseContainer(docWith({ '[data-message-author-role="assistant"]': turn, main }, body), adapter), main);
+    assert.equal(findResponseContainer(docWith({ '[data-message-author-role="assistant"]': turn }, body), adapter), body);
     assert.equal(findResponseContainer(docWith({ '[data-message-author-role="assistant"]': turn }), adapter), turn);
-    assert.equal(findResponseContainer(docWith({ main: { id: 'main' } }), adapter).id, 'main');
-    assert.equal(findResponseContainer(docWith({}), adapter).id, 'body');
+    assert.equal(findResponseContainer(docWith({}), adapter).id, 'html');
+    assert.equal(findResponseContainer(null, adapter), null);
   });
 });
 
@@ -154,6 +188,50 @@ describe('attachRestoreObserver (fake MutationObserver)', () => {
     const streamed = new FakeText('SĐT [PHONE_1]');
     FakeObserver.last.cb([{ type: 'characterData', target: streamed }]);
     assert.equal(streamed.nodeValue, 'SĐT 0912345678');
+  });
+
+  test('shouldRestore filter keeps user-bubble nodes untouched', () => {
+    const root = new FakeEl('MAIN');
+    const userNode = new FakeText('mine [EMAIL_1]');
+    const aiNode = new FakeText('reply [EMAIL_1]');
+    attachRestoreObserver(root, {
+      getMapping: () => ({ '[EMAIL_1]': 'a@x.com' }),
+      MutationObserver: FakeObserver,
+      shouldRestore: (node) => node === aiNode,
+    });
+    FakeObserver.last.cb([{ type: 'childList', addedNodes: [userNode, aiNode] }]);
+    assert.equal(userNode.nodeValue, 'mine [EMAIL_1]'); // sent bubble stays as sent
+    assert.equal(aiNode.nodeValue, 'reply a@x.com');
+  });
+
+  test('initial sweep restores replies already in the DOM at attach time (page reload)', () => {
+    const root = new FakeEl('MAIN');
+    const existing = new FakeText('old reply [EMAIL_1]');
+    existing.parentElement = root;
+    const mine = new FakeText('my bubble [EMAIL_1]');
+    mine.parentElement = root;
+    root.append(existing, mine);
+    attachRestoreObserver(root, {
+      getMapping: () => ({ '[EMAIL_1]': 'a@x.com' }),
+      MutationObserver: FakeObserver,
+      shouldRestore: (node) => node === existing,
+    });
+    assert.equal(existing.nodeValue, 'old reply a@x.com');
+    assert.equal(mine.nodeValue, 'my bubble [EMAIL_1]'); // filter applies to the sweep too
+  });
+
+  test('a throwing shouldRestore predicate allows the restore (display-only)', () => {
+    const root = new FakeEl('MAIN');
+    const node = new FakeText('reply [EMAIL_1]');
+    attachRestoreObserver(root, {
+      getMapping: () => ({ '[EMAIL_1]': 'a@x.com' }),
+      MutationObserver: FakeObserver,
+      shouldRestore: () => {
+        throw new Error('bad selector');
+      },
+    });
+    FakeObserver.last.cb([{ type: 'childList', addedNodes: [node] }]);
+    assert.equal(node.nodeValue, 'reply a@x.com');
   });
 
   test('returns null without a root, provider, or observer constructor', () => {

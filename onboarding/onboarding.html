@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>PII Shield — Get started</title>
+    <link rel="icon" href="../icons/icon-48.png" />
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="onboarding.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <img class="logo" src="../icons/icon-128.png" alt="" width="72" height="72" />
+        <h1 data-i18n="obHero">Giấu thông tin riêng khi hỏi AI</h1>
+        <p class="lead" data-i18n="obLead">Số điện thoại, email, số thẻ… được đổi thành ký hiệu trước khi gửi. AI không bao giờ thấy số thật, còn bạn vẫn đọc được câu trả lời đầy đủ.</p>
+      </header>
+
+      <section aria-labelledby="flow-title">
+        <h2 id="flow-title" data-i18n="obFlowTitle">Xem một ví dụ</h2>
+        <div class="flow">
+          <article class="card">
+            <span class="badge">1</span>
+            <h3 data-i18n="obCard1Title">Bạn viết</h3>
+            <p class="hint" data-i18n="obCard1Hint">Bạn gõ bình thường, có thông tin riêng.</p>
+            <div id="panel-original" class="preview" aria-live="polite"></div>
+          </article>
+
+          <span class="arrow" aria-hidden="true">→</span>
+
+          <article class="card">
+            <span class="badge">2</span>
+            <h3 data-i18n="obCard2Title">AI chỉ thấy cái này</h3>
+            <p class="hint" data-i18n="obCard2Hint">Thông tin thật được thay bằng ký hiệu.</p>
+            <div id="panel-masked" class="preview" aria-live="polite"></div>
+          </article>
+
+          <span class="arrow" aria-hidden="true">→</span>
+
+          <article class="card">
+            <span class="badge">3</span>
+            <h3 data-i18n="obCard3Title">Bạn đọc lại</h3>
+            <p class="hint" data-i18n="obCard3Hint">Trên máy bạn, ký hiệu được đổi lại thành thông tin thật.</p>
+            <div id="panel-reply" class="preview" aria-live="polite"></div>
+          </article>
+        </div>
+        <p class="note-inline" data-i18n="obFlowNote">
+          Những chỗ được tô màu là thông tin riêng được che. Tên người và địa chỉ cần mô hình AI nên có thể chưa được tô ở đây.
+        </p>
+      </section>
+
+      <section aria-labelledby="steps-title">
+        <h2 id="steps-title" data-i18n="obStepsTitle">Dùng như thế nào?</h2>
+        <ol class="steps">
+          <li>
+            <strong data-i18n="obStep1">Viết như bình thường.</strong>
+            <span data-i18n="obStep1Sub">Không cần làm gì thêm.</span>
+          </li>
+          <li>
+            <strong data-i18n="obStep2">Bấm gửi, xem trước.</strong>
+            <span data-i18n="obStep2Sub">Extension hiện những chỗ sẽ được che.</span>
+          </li>
+          <li>
+            <strong data-i18n="obStep3">Chọn cách gửi.</strong>
+            <span data-i18n="obStep3Sub">Bấm vào nội dung để chép bản đã che, hoặc bấm "Chép bản đã che" rồi dán vào ô chat.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="try-title">
+        <h2 id="try-title" data-i18n="obTryTitle">Thử với câu của bạn</h2>
+        <label class="field" for="try-input">
+          <span class="hint" data-i18n="obTryHint">Gõ thử một câu. Nội dung này không được lưu.</span>
+        </label>
+        <textarea id="try-input" rows="3" spellcheck="false" placeholder="ví dụ: Số tôi là 0912 345 678, email tôi@gmail.com" data-i18n-placeholder="obTryPh"></textarea>
+        <p id="try-result" class="try-result" aria-live="polite"></p>
+      </section>
+
+      <footer class="actions">
+        <button id="open-options" type="button" class="filled" data-i18n="obOpenOptions">Mở cài đặt</button>
+        <p class="privacy" data-i18n="obPrivacy">Mọi xử lý diễn ra trên máy bạn. Không gửi gì ra ngoài.</p>
+      </footer>
+    </main>
+    <script type="module" src="onboarding.js"></script>
+  </body>
+</html>

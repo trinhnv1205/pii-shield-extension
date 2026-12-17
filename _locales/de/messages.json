@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Maskiert PII lokal, bevor Text an KI-Chatbots (ChatGPT, Claude, Gemini) gesendet wird."
+  },
+  "optTitle": {
+    "message": "PII-Schutz – Einstellungen"
+  },
+  "typesTitle": {
+    "message": "Zu maskierende Informationstypen"
+  },
+  "typesHint": {
+    "message": "Wenn Sie einen Typ deaktivieren, wird er nicht mehr erkannt oder maskiert."
+  },
+  "allowTitle": {
+    "message": "Zulassungsliste – immer ignorieren"
+  },
+  "allowHint": {
+    "message": "Ein Schlüsselwort pro Zeile (oder durch Kommas getrennt). Text, der ein Schlüsselwort enthält, wird in den Bereichen, in denen es enthalten ist, nicht maskiert."
+  },
+  "allowPh": {
+    "message": "z.B. Firmenname@example.com"
+  },
+  "denyTitle": {
+    "message": "Denylist – immer maskieren (Typ CUSTOM)"
+  },
+  "denyHint": {
+    "message": "Ein Schlüsselwort pro Zeile (oder durch Kommas getrennt). Jedes Vorkommen eines Schlüsselworts wird unabhängig von den anderen Detektoren maskiert."
+  },
+  "denyPh": {
+    "message": "z.B. John Smith"
+  },
+  "learnTitle": {
+    "message": "Lernen Sie anhand einer Textprobe"
+  },
+  "learnHint": {
+    "message": "Fügen Sie eine Passage mit vertraulichen Informationen ein. Die Erweiterung findet die Werte und schlägt Regeln vor, um sie beim nächsten Mal zu maskieren. Dieser Text wird nicht gespeichert."
+  },
+  "learnSamplePh": {
+    "message": "z.B. Kontaktieren Sie john.smith@example.com, Mitarbeiter-ID EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Andere Werte, die das Tool nicht selbst erkennt (Namen, Mitarbeiter-IDs...), ein Wert pro Zeile."
+  },
+  "learnExtraPh": {
+    "message": "z.B.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analysieren"
+  },
+  "learnAdd": {
+    "message": "Zur Liste hinzufügen"
+  },
+  "learnedTitle": {
+    "message": "Gelernte Muster"
+  },
+  "learnedHint": {
+    "message": "Die bisher gelernten Regeln. Klicken Sie auf „Löschen“, um eine Regel zu entfernen."
+  },
+  "save": {
+    "message": "Einstellungen speichern"
+  },
+  "optNote": {
+    "message": "Lediglich die Einstellungen auf dieser Seite werden im Browser gespeichert. Was Sie in das Chatfeld eingeben und die Platzhalterzuordnung werden niemals gespeichert."
+  },
+  "statusSaved": {
+    "message": "Einstellungen gespeichert."
+  },
+  "statusSaveFail": {
+    "message": "Die Einstellungen konnten nicht gespeichert werden. Bitte versuchen Sie es erneut."
+  },
+  "keywordPrefix": {
+    "message": "Schlüsselwort: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Es wurden keine Werte zum Lernen gefunden. Versuchen Sie, Werte zum Feld „Andere Werte“ hinzuzufügen."
+  },
+  "thChoose": {
+    "message": "Wählen"
+  },
+  "thType": {
+    "message": "Typ"
+  },
+  "thValue": {
+    "message": "Wert"
+  },
+  "thRule": {
+    "message": "Vorgeschlagene Regel"
+  },
+  "thMatches": {
+    "message": "Übereinstimmungen im Beispiel"
+  },
+  "learnBroad": {
+    "message": "Dieses Muster stimmt mehr als $p1$ Mal überein und ist möglicherweise zu weit gefasst.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "$p1$ Werte gefunden.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "$p1$ Regeln und $p2$ Schlüsselwörter hinzugefügt.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Die Regeln konnten nicht hinzugefügt werden. Bitte versuchen Sie es erneut."
+  },
+  "learnedEmpty": {
+    "message": "Noch keine erlernten Muster."
+  },
+  "btnDelete": {
+    "message": "Löschen"
+  },
+  "statusDeleted": {
+    "message": "Muster gelöscht."
+  },
+  "statusDeleteFail": {
+    "message": "Das Muster konnte nicht gelöscht werden. Bitte versuchen Sie es erneut."
+  },
+  "type_EMAIL": {
+    "message": "E-Mail"
+  },
+  "type_PHONE": {
+    "message": "Telefon (TELEFON)"
+  },
+  "type_CCCD": {
+    "message": "Nationaler Personalausweis (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Alter Personalausweis (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bankkarte (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Konto / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API-Schlüssel/Token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Personenname (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Adresse (ADRESSE)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID-Nummer (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finanziell (FINANZIELL)"
+  },
+  "type_ORG": {
+    "message": "Organisation (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Benutzername (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Geburtsdatum (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Geheimnis / Schlüssel (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield – Legen Sie los"
+  },
+  "obHero": {
+    "message": "Halten Sie Ihre privaten Daten verborgen, wenn Sie AI fragen"
+  },
+  "obLead": {
+    "message": "Telefonnummern, E-Mails, Kartennummern … werden vor dem Senden gegen Platzhalter ausgetauscht. Die KI sieht nie die tatsächlichen Werte und Sie lesen trotzdem die vollständige Antwort."
+  },
+  "obFlowTitle": {
+    "message": "Sehen Sie sich ein Beispiel an"
+  },
+  "obCard1Title": {
+    "message": "Du schreibst"
+  },
+  "obCard1Hint": {
+    "message": "Sie tippen wie gewohnt, inklusive privater Daten."
+  },
+  "obCard2Title": {
+    "message": "Die KI sieht nur das"
+  },
+  "obCard2Hint": {
+    "message": "Echte Informationen werden durch Platzhalter ersetzt."
+  },
+  "obCard3Title": {
+    "message": "Du hast es noch einmal gelesen"
+  },
+  "obCard3Hint": {
+    "message": "Auf Ihrem Gerät werden Platzhalter wieder in echte Informationen umgewandelt."
+  },
+  "obFlowNote": {
+    "message": "Hervorgehobene Teile sind die privaten Informationen, die maskiert werden. Namen und Adressen benötigen das KI-Modell und werden daher hier möglicherweise nicht hervorgehoben."
+  },
+  "obStepsTitle": {
+    "message": "Wie funktioniert es?"
+  },
+  "obStep1": {
+    "message": "Schreiben Sie wie gewohnt."
+  },
+  "obStep1Sub": {
+    "message": "Es gibt nichts anderes zu tun."
+  },
+  "obStep2": {
+    "message": "Klicken Sie auf Senden, Vorschau."
+  },
+  "obStep2Sub": {
+    "message": "Die Erweiterung zeigt, was maskiert wird."
+  },
+  "obStep3": {
+    "message": "Wählen Sie, wie Sie senden möchten."
+  },
+  "obStep3Sub": {
+    "message": "Klicken Sie auf den Text, um die maskierte Version zu kopieren, oder klicken Sie auf „Maskierten Text kopieren“ und fügen Sie ihn in das Chat-Feld ein."
+  },
+  "obTryTitle": {
+    "message": "Versuchen Sie es mit Ihrem eigenen Satz"
+  },
+  "obTryHint": {
+    "message": "Geben Sie einen Satz ein. Dieser Text wird nicht gespeichert."
+  },
+  "obTryPh": {
+    "message": "z.B. Meine Nummer ist 0912 345 678, meine E-Mail ist me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Einstellungen öffnen"
+  },
+  "obPrivacy": {
+    "message": "Alles wird auf Ihrem Gerät verarbeitet. Es wird nichts verschickt."
+  },
+  "obReplyEmail": {
+    "message": "E-Mail $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "Nummer $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "Und"
+  },
+  "obReplyWith": {
+    "message": "Danke schön! Ich habe $p1$ notiert.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Danke schön! Ich habe die von Ihnen übermittelten Informationen zur Kenntnis genommen."
+  },
+  "obNoPii": {
+    "message": "Keine privaten Informationen gefunden. Sie können ganz normal versenden."
+  },
+  "obMasked": {
+    "message": "Maskierte $p1$ private Informationen. Die KI wird sie nicht sehen.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Vorschau von maskiertem Text"
+  },
+  "modalCopyHint": {
+    "message": "Klicken Sie auf den Text, um die gesamte maskierte Version zu kopieren"
+  },
+  "modalCopied": {
+    "message": "Maskierter Text in die Zwischenablage kopiert. Aus der Chatbox wurde nichts gesendet."
+  },
+  "modalCopyFail": {
+    "message": "Konnte nicht kopiert werden. Bitte manuell auswählen und kopieren."
+  },
+  "modalCopyBtn": {
+    "message": "Maskierten Text kopieren"
+  },
+  "modalCancel": {
+    "message": "Stornieren"
+  },
+  "modalSendOriginal": {
+    "message": "Original senden"
+  },
+  "modalSendMasked": {
+    "message": "Maskiert senden"
+  },
+  "degradedReloaded": {
+    "message": "Die Erweiterung wurde gerade neu geladen, daher hat diese Seite ihre Verbindung verloren – bitte laden Sie die Seite neu (F5). Diese Vorschau verwendet nur musterbasierte Filter mit Standardeinstellungen."
+  },
+  "degradedService": {
+    "message": "Der Erkennungsdienst ($p1$) konnte nicht aufgerufen werden. Nur Musterfilter (Regelfilter) verwenden.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Das Namens-/Adresserkennungsmodell ist nicht verfügbar. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskierter Text in die Zwischenablage kopiert. Das Chatfeld enthält immer noch den Originaltext und es wurde NICHTS gesendet. Klicken Sie auf das Chat-Feld, drücken Sie Strg+A, dann Strg+V und senden Sie dann."
+  },
+  "abortReplaceFail": {
+    "message": "Die Chat-Seite lässt nicht zu, dass die Eingabe durch den maskierten Text ersetzt wird, daher wurde NICHTS gesendet. Der maskierte Text wurde in die Zwischenablage kopiert: Einfügen (Strg+V) und senden."
+  },
+  "abortOverwritten": {
+    "message": "Die Eingabe wurde vor dem Absenden von der Chat-Seite überschrieben, sodass NICHTS gesendet wurde. Der maskierte Text wurde in die Zwischenablage kopiert."
+  },
+  "abortCheckFail": {
+    "message": "Der Inhalt konnte nicht überprüft werden, daher wurde NICHTS gesendet. Versuchen Sie es erneut oder kopieren Sie den Text und senden Sie ihn bei Bedarf selbst."
+  }
+}

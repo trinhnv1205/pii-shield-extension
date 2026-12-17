@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Oculta la PII localment abans que el text s'enviï als chatbots d'IA (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Configuració"
+  },
+  "typesTitle": {
+    "message": "Tipus d'informació a emmascarar"
+  },
+  "typesHint": {
+    "message": "Desactiveu un tipus i ja no es detectarà ni emmascarà."
+  },
+  "allowTitle": {
+    "message": "Llista permesa: ignorar sempre"
+  },
+  "allowHint": {
+    "message": "Una paraula clau per línia (o separada per comes). El text que conté una paraula clau no s'emmascara als trams que la contenen."
+  },
+  "allowPh": {
+    "message": "p. ex. nom-empresa@exemple.com"
+  },
+  "denyTitle": {
+    "message": "Llista denegada: sempre màscara (tipus PERSONALITZAT)"
+  },
+  "denyHint": {
+    "message": "Una paraula clau per línia (o separada per comes). Cada ocurrència d'una paraula clau està emmascarada independentment dels altres detectors."
+  },
+  "denyPh": {
+    "message": "p. ex. John Smith"
+  },
+  "learnTitle": {
+    "message": "Aprèn d'una mostra de text"
+  },
+  "learnHint": {
+    "message": "Enganxeu un fragment amb informació sensible. L'extensió troba els valors i suggereix regles per emmascarar-los la propera vegada. Aquest text no està desat."
+  },
+  "learnSamplePh": {
+    "message": "p. ex. Contacta amb john.smith@example.com, ID de l'empleat EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Altres valors que l'eina no reconeix per si mateixa (noms, identificadors d'empleats...), un valor per línia."
+  },
+  "learnExtraPh": {
+    "message": "p. ex.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analitzar"
+  },
+  "learnAdd": {
+    "message": "Afegeix a la llista"
+  },
+  "learnedTitle": {
+    "message": "Patrons apresos"
+  },
+  "learnedHint": {
+    "message": "Les regles apreses fins ara. Feu clic a \"Suprimeix\" per eliminar una regla."
+  },
+  "save": {
+    "message": "Desa la configuració"
+  },
+  "optNote": {
+    "message": "Només la configuració d'aquesta pàgina s'emmagatzema al navegador. El que escriviu al quadre de xat i el mapa de marcador de posició mai s'emmagatzemen."
+  },
+  "statusSaved": {
+    "message": "S'ha desat la configuració."
+  },
+  "statusSaveFail": {
+    "message": "No s'ha pogut desar la configuració. Si us plau, torna-ho a provar."
+  },
+  "keywordPrefix": {
+    "message": "paraula clau: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "No s'han trobat valors per aprendre. Proveu d'afegir valors al quadre \"Altres valors\"."
+  },
+  "thChoose": {
+    "message": "Seleccioneu"
+  },
+  "thType": {
+    "message": "Tipus"
+  },
+  "thValue": {
+    "message": "Valor"
+  },
+  "thRule": {
+    "message": "Regla suggerida"
+  },
+  "thMatches": {
+    "message": "Partits a la mostra"
+  },
+  "learnBroad": {
+    "message": "Aquest patró coincideix més de $p1$ vegades i pot ser massa ampli.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "S'han trobat $p1$ valors.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "S'han afegit $p1$ regles i $p2$ paraules clau.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "No s'han pogut afegir les regles. Si us plau, torna-ho a provar."
+  },
+  "learnedEmpty": {
+    "message": "Encara no hi ha patrons apresos."
+  },
+  "btnDelete": {
+    "message": "Suprimeix"
+  },
+  "statusDeleted": {
+    "message": "S'ha suprimit el patró."
+  },
+  "statusDeleteFail": {
+    "message": "No s'ha pogut suprimir el patró. Si us plau, torna-ho a provar."
+  },
+  "type_EMAIL": {
+    "message": "Correu electrònic"
+  },
+  "type_PHONE": {
+    "message": "Telèfon (TELEFON)"
+  },
+  "type_CCCD": {
+    "message": "DNI (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Targeta d'identificació antiga (CMND)"
+  },
+  "type_CARD": {
+    "message": "Targeta bancària (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Compte/IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "Clau/token de l'API (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Nom de la persona (PERSONA)"
+  },
+  "type_ADDRESS": {
+    "message": "Adreça (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "Número d'identificació (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Financer (FINANCER)"
+  },
+  "type_ORG": {
+    "message": "Organització (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Nom d'usuari (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Enllaç (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Data de naixement (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Secret/clau (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Comenceu"
+  },
+  "obHero": {
+    "message": "Manteniu la vostra informació privada oculta quan demaneu AI"
+  },
+  "obLead": {
+    "message": "Els números de telèfon, correus electrònics, números de targeta... s'intercanvien per marcadors de posició abans d'enviar-los. La IA mai veu els valors reals i encara llegeixes la resposta completa."
+  },
+  "obFlowTitle": {
+    "message": "Vegeu un exemple"
+  },
+  "obCard1Title": {
+    "message": "Tu escrius"
+  },
+  "obCard1Hint": {
+    "message": "Escriviu com de costum, inclosos els detalls privats."
+  },
+  "obCard2Title": {
+    "message": "L'IA només veu això"
+  },
+  "obCard2Hint": {
+    "message": "La informació real es substitueix per marcadors de posició."
+  },
+  "obCard3Title": {
+    "message": "L'has tornat a llegir"
+  },
+  "obCard3Hint": {
+    "message": "Al dispositiu, els marcadors de posició es tornen a convertir en informació real."
+  },
+  "obFlowNote": {
+    "message": "Les parts destacades són la informació privada que s'està emmascarant. Els noms i les adreces necessiten el model d'IA, de manera que és possible que no es destaquin aquí."
+  },
+  "obStepsTitle": {
+    "message": "Com funciona?"
+  },
+  "obStep1": {
+    "message": "Escriu com de costum."
+  },
+  "obStep1Sub": {
+    "message": "Res més a fer."
+  },
+  "obStep2": {
+    "message": "Premeu enviar, previsualitzar."
+  },
+  "obStep2Sub": {
+    "message": "L'extensió mostra què serà emmascarat."
+  },
+  "obStep3": {
+    "message": "Trieu com enviar."
+  },
+  "obStep3Sub": {
+    "message": "Feu clic al text per copiar la versió emmascarada o feu clic a \"Copia el text emmascarat\" i enganxeu-lo al quadre de xat."
+  },
+  "obTryTitle": {
+    "message": "Prova la teva pròpia frase"
+  },
+  "obTryHint": {
+    "message": "Escriu una frase. Aquest text no està desat."
+  },
+  "obTryPh": {
+    "message": "p. ex. El meu número és el 0912 345 678, el meu correu electrònic és me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Obre la configuració"
+  },
+  "obPrivacy": {
+    "message": "Tot es processa al vostre dispositiu. No s'envia res."
+  },
+  "obReplyEmail": {
+    "message": "correu electrònic $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "número $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "i"
+  },
+  "obReplyWith": {
+    "message": "Gràcies! He anotat $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Gràcies! He anotat la informació que has enviat."
+  },
+  "obNoPii": {
+    "message": "No s'ha trobat cap informació privada. Podeu enviar amb normalitat."
+  },
+  "obMasked": {
+    "message": "S'han emmascarat $p1$ peces d'informació privada. L'IA no els veurà.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Vista prèvia del text emmascarat"
+  },
+  "modalCopyHint": {
+    "message": "Feu clic al text per copiar tota la versió emmascarada"
+  },
+  "modalCopied": {
+    "message": "S'ha copiat el text emmascarat al porta-retalls. No s'ha enviat res des del quadre de xat."
+  },
+  "modalCopyFail": {
+    "message": "No s'ha pogut copiar. Seleccioneu i copieu manualment."
+  },
+  "modalCopyBtn": {
+    "message": "Copia el text emmascarat"
+  },
+  "modalCancel": {
+    "message": "Cancel·la"
+  },
+  "modalSendOriginal": {
+    "message": "Enviar original"
+  },
+  "modalSendMasked": {
+    "message": "Enviar emmascarat"
+  },
+  "degradedReloaded": {
+    "message": "L'extensió s'acaba de tornar a carregar, de manera que aquesta pàgina ha perdut la connexió; torneu a carregar la pàgina (F5). Aquesta previsualització només utilitza filtres basats en patrons amb la configuració predeterminada."
+  },
+  "degradedService": {
+    "message": "No s'ha pogut trucar al servei de detecció ($p1$). Utilitzant només filtres de patró (regla).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "El model de detecció de nom/adreça no està disponible. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "S'ha copiat el text emmascarat al porta-retalls. El quadre de xat encara conté el text original i no s'ha enviat RES. Feu clic al quadre de xat, premeu Ctrl+A, després Ctrl+V i, a continuació, envia."
+  },
+  "abortReplaceFail": {
+    "message": "La pàgina de xat no permet substituir l'entrada pel text emmascarat, de manera que no s'ha enviat RES. El text emmascarat es va copiar al porta-retalls: enganxeu-lo (Ctrl+V) i envieu-lo."
+  },
+  "abortOverwritten": {
+    "message": "L'entrada es va sobreescriure a la pàgina de xat abans d'enviar-la, de manera que no s'ha enviat RES. El text emmascarat es va copiar al porta-retalls."
+  },
+  "abortCheckFail": {
+    "message": "No s'ha pogut comprovar el contingut, així que no s'ha enviat RES. Proveu d'enviar-lo de nou o copieu el text i envieu-lo vosaltres mateixos si cal."
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Mətn AI chatbotlarına (ChatGPT, Claude, Gemini) göndərilməzdən əvvəl yerli olaraq PII maskaları."
+  },
+  "optTitle": {
+    "message": "PII Shield — Parametrlər"
+  },
+  "typesTitle": {
+    "message": "Maskalanmaq üçün məlumat növləri"
+  },
+  "typesHint": {
+    "message": "Növü söndürün və o, artıq aşkarlanmayacaq və ya maskalanmayacaq."
+  },
+  "allowTitle": {
+    "message": "Allowlist - həmişə göz ardı edin"
+  },
+  "allowHint": {
+    "message": "Hər sətir üçün bir açar söz (və ya vergüllə ayrılmışdır). Açar sözü olan mətn onu ehtiva edən aralıqlarda maskalanmır."
+  },
+  "allowPh": {
+    "message": "məs. company-name@example.com"
+  },
+  "denyTitle": {
+    "message": "Denilist — həmişə maska ​​(XÜSUSİ tip)"
+  },
+  "denyHint": {
+    "message": "Hər sətir üçün bir açar söz (və ya vergüllə ayrılmışdır). Açar sözün hər baş verməsi digər detektorlardan asılı olmayaraq maskalanır."
+  },
+  "denyPh": {
+    "message": "məs. John Smith"
+  },
+  "learnTitle": {
+    "message": "Mətn nümunəsindən öyrənin"
+  },
+  "learnHint": {
+    "message": "Həssas məlumatlar olan bir keçid yapışdırın. Artırma dəyərləri tapır və növbəti dəfə onları maskalamaq üçün qaydaları təklif edir. Bu mətn yadda saxlanmayıb."
+  },
+  "learnSamplePh": {
+    "message": "məs. john.smith@example.com ilə əlaqə saxlayın, işçi ID EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Alətin öz başına tanımadığı digər dəyərlər (adlar, işçi ID-ləri...), hər sətir üçün bir dəyər."
+  },
+  "learnExtraPh": {
+    "message": "məs.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Təhlil edin"
+  },
+  "learnAdd": {
+    "message": "Siyahıya əlavə edin"
+  },
+  "learnedTitle": {
+    "message": "Öyrənilmiş nümunələr"
+  },
+  "learnedHint": {
+    "message": "Qaydalar indiyə qədər öyrənildi. Qaydaları silmək üçün \"Sil\" düyməsini basın."
+  },
+  "save": {
+    "message": "Parametrləri yadda saxlayın"
+  },
+  "optNote": {
+    "message": "Yalnız bu səhifədəki parametrlər brauzerdə saxlanılır. Söhbət qutusuna yazdıqlarınız və yer tutucu xəritələri heç vaxt saxlanmır."
+  },
+  "statusSaved": {
+    "message": "Parametrlər yadda saxlanıldı."
+  },
+  "statusSaveFail": {
+    "message": "Parametrləri saxlamaq mümkün olmadı. Yenidən cəhd edin."
+  },
+  "keywordPrefix": {
+    "message": "açar söz: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Öyrənmək üçün heç bir dəyər tapılmadı. \"Digər dəyərlər\" qutusuna dəyərlər əlavə etməyə çalışın."
+  },
+  "thChoose": {
+    "message": "seçin"
+  },
+  "thType": {
+    "message": "Növ"
+  },
+  "thValue": {
+    "message": "Dəyər"
+  },
+  "thRule": {
+    "message": "Təklif olunan qayda"
+  },
+  "thMatches": {
+    "message": "Nümunədə uyğunluqlar"
+  },
+  "learnBroad": {
+    "message": "Bu model $p1$ ​​dəfədən çox uyğun gəlir və çox geniş ola bilər.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "$p1$ dəyər tapıldı.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "$p1$ qayda və $p2$ açar söz əlavə edildi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Qaydaları əlavə etmək mümkün olmadı. Yenidən cəhd edin."
+  },
+  "learnedEmpty": {
+    "message": "Hələ öyrənilmiş nümunələr yoxdur."
+  },
+  "btnDelete": {
+    "message": "Sil"
+  },
+  "statusDeleted": {
+    "message": "Nümunə silindi."
+  },
+  "statusDeleteFail": {
+    "message": "Modeli silmək mümkün olmadı. Yenidən cəhd edin."
+  },
+  "type_EMAIL": {
+    "message": "E-poçt"
+  },
+  "type_PHONE": {
+    "message": "Telefon (TELEFON)"
+  },
+  "type_CCCD": {
+    "message": "Milli şəxsiyyət vəsiqəsi (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Köhnə şəxsiyyət vəsiqəsi (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bank kartı (KART)"
+  },
+  "type_IBAN": {
+    "message": "Hesab / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API açarı / nişanı (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Şəxs adı (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Ünvan (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID nömrəsi (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Maliyyə (MALİYYƏ)"
+  },
+  "type_ORG": {
+    "message": "Təşkilat (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "İstifadəçi adı (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Doğum tarixi (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Gizli / açar (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield - Başlayın"
+  },
+  "obHero": {
+    "message": "Süni intellektdən soruşarkən şəxsi məlumatlarınızı gizli saxlayın"
+  },
+  "obLead": {
+    "message": "Telefon nömrələri, e-poçtlar, kart nömrələri... göndərməzdən əvvəl yer tutanlarla dəyişdirilir. Süni intellekt əsl dəyərləri heç vaxt görmür və siz hələ də tam cavabı oxuyursunuz."
+  },
+  "obFlowTitle": {
+    "message": "Bir nümunəyə baxın"
+  },
+  "obCard1Title": {
+    "message": "sən yaz"
+  },
+  "obCard1Hint": {
+    "message": "Şəxsi təfərrüatlar daxil olmaqla, həmişəki kimi yazın."
+  },
+  "obCard2Title": {
+    "message": "AI yalnız bunu görür"
+  },
+  "obCard2Hint": {
+    "message": "Real məlumat yer tutucularla əvəz olunur."
+  },
+  "obCard3Title": {
+    "message": "Sən geri oxu"
+  },
+  "obCard3Hint": {
+    "message": "Cihazınızda yer tutucular yenidən həqiqi məlumata çevrilir."
+  },
+  "obFlowNote": {
+    "message": "Vurğulanmış hissələr maskalanan şəxsi məlumatlardır. Adlar və ünvanlar AI modelinə ehtiyac duyur, ona görə də onlar burada vurğulanmaya bilər."
+  },
+  "obStepsTitle": {
+    "message": "Bu necə işləyir?"
+  },
+  "obStep1": {
+    "message": "Həmişəki kimi yazın."
+  },
+  "obStep1Sub": {
+    "message": "Başqa bir şey yoxdur."
+  },
+  "obStep2": {
+    "message": "Göndər, önizləmə düyməsini basın."
+  },
+  "obStep2Sub": {
+    "message": "Uzatma nəyin maskalanacağını göstərir."
+  },
+  "obStep3": {
+    "message": "Necə göndəriləcəyini seçin."
+  },
+  "obStep3Sub": {
+    "message": "Maskalı versiyanı kopyalamaq üçün mətnə ​​klikləyin və ya \"Maskalanmış mətni kopyalayın\" üzərinə klikləyin və onu söhbət qutusuna yapışdırın."
+  },
+  "obTryTitle": {
+    "message": "Öz cümlənizi sınayın"
+  },
+  "obTryHint": {
+    "message": "Cümlə yazın. Bu mətn yadda saxlanmayıb."
+  },
+  "obTryPh": {
+    "message": "məs. Mənim nömrəm 0912 345 678, e-poçtum me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Parametrləri açın"
+  },
+  "obPrivacy": {
+    "message": "Hər şey cihazınızda emal olunur. Heç bir şey göndərilmir."
+  },
+  "obReplyEmail": {
+    "message": "e-poçt $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "nömrə $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "və"
+  },
+  "obReplyWith": {
+    "message": "Təşəkkür edirəm! $p1$ qeyd etdim.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Təşəkkür edirəm! Göndərdiyiniz məlumatları qeyd etdim."
+  },
+  "obNoPii": {
+    "message": "Heç bir şəxsi məlumat tapılmadı. Normal yolla göndərə bilərsiniz."
+  },
+  "obMasked": {
+    "message": "Maskalı $p1$ şəxsi məlumat. AI onları görməyəcək.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Maskalı mətnə ​​baxış"
+  },
+  "modalCopyHint": {
+    "message": "Bütün maskalı versiyanı kopyalamaq üçün mətnə ​​klikləyin"
+  },
+  "modalCopied": {
+    "message": "Maskalı mətn mübadilə buferinə kopyalandı. Söhbət qutusundan heç nə göndərilmədi."
+  },
+  "modalCopyFail": {
+    "message": "Kopyalamaq mümkün olmadı. Lütfən, əl ilə seçin və kopyalayın."
+  },
+  "modalCopyBtn": {
+    "message": "Maskalı mətni kopyalayın"
+  },
+  "modalCancel": {
+    "message": "Ləğv et"
+  },
+  "modalSendOriginal": {
+    "message": "Orijinal göndərin"
+  },
+  "modalSendMasked": {
+    "message": "Maskalı göndərin"
+  },
+  "degradedReloaded": {
+    "message": "Artırma yenicə yükləndi, ona görə də bu səhifə əlaqəni itirdi — lütfən, səhifəni yenidən yükləyin (F5). Bu önizləmə yalnız defolt parametrləri olan naxışa əsaslanan filtrlərdən istifadə edir."
+  },
+  "degradedService": {
+    "message": "Aşkarlama xidmətinə zəng etmək mümkün olmadı ($p1$). Yalnız naxış (qayda) filtrlərindən istifadə.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Ad/ünvan aşkarlama modeli mövcud deyil. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskalı mətn mübadilə buferinə kopyalandı. Söhbət qutusu hələ də orijinal mətni saxlayır və HEÇ ŞEY göndərilməmişdir. Söhbət qutusuna klikləyin, Ctrl+A, sonra Ctrl+V, sonra göndərin."
+  },
+  "abortReplaceFail": {
+    "message": "Söhbət səhifəsi daxiletmənin maskalı mətnlə əvəz edilməsinə icazə vermir, ona görə də HƏÇ ŞEY göndərilmədi. Maskalı mətn mübadilə buferinə kopyalandı: onu yapışdırın (Ctrl+V) və göndərin."
+  },
+  "abortOverwritten": {
+    "message": "Daxiletmə göndərilməmişdən əvvəl söhbət səhifəsi tərəfindən üzərinə yazılmışdı, ona görə də heç bir şey göndərilmədi. Maskalı mətn mübadilə buferinə kopyalandı."
+  },
+  "abortCheckFail": {
+    "message": "Məzmunu yoxlamaq mümkün olmadı, ona görə də heç bir şey göndərilmədi. Yenidən göndərməyə cəhd edin və ya lazım olduqda mətni kopyalayın və özünüz göndərin."
+  }
+}

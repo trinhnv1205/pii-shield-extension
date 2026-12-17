@@ -1,8 +1,26 @@
 {
   "manifest_version": 3,
-  "name": "PII Shield",
-  "version": "0.1.0",
-  "description": "Masks PII locally before text is sent to AI chatbots (ChatGPT, Claude, Gemini).",
+  "name": "__MSG_extName__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "description": "__MSG_extDesc__",
+  "data_collection_permissions": { "required": ["none"] },
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "__MSG_extName__"
+  },
   "background": {
     "service_worker": "background/service-worker.js",
     "type": "module"
@@ -16,6 +34,12 @@
         "https://gemini.google.com/*"
       ],
       "js": ["dist/content-script.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content-script/gemini-bridge.js"],
+      "world": "MAIN",
       "run_at": "document_idle"
     }
   ],

@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Maskib PII kohapeal enne teksti saatmist AI vestlusrobotidele (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — sätted"
+  },
+  "typesTitle": {
+    "message": "Varjatava teabe tüübid"
+  },
+  "typesHint": {
+    "message": "Lülitage tüüp välja ja seda enam ei tuvastata ega maskeerita."
+  },
+  "allowTitle": {
+    "message": "Lubamiste loend – ignoreerige alati"
+  },
+  "allowHint": {
+    "message": "Üks märksõna rea ​​kohta (või komadega eraldatuna). Märksõna sisaldavat teksti ei varjata seda sisaldavatel lõikudel."
+  },
+  "allowPh": {
+    "message": "nt. ettevõtte-nimi@example.com"
+  },
+  "denyTitle": {
+    "message": "Keelamisloend – alati mask (KOHAndatud tüüp)"
+  },
+  "denyHint": {
+    "message": "Üks märksõna rea ​​kohta (või komadega eraldatuna). Iga märksõna esinemine on muudest detektoritest sõltumata maskeeritud."
+  },
+  "denyPh": {
+    "message": "nt. John Smith"
+  },
+  "learnTitle": {
+    "message": "Õppige tekstinäidise põhjal"
+  },
+  "learnHint": {
+    "message": "Kleepige tundlikku teavet sisaldav lõik. Laiendus leiab väärtused ja soovitab reegleid nende järgmisel korral maskeerimiseks. Seda teksti ei salvestata."
+  },
+  "learnSamplePh": {
+    "message": "nt. Võtke ühendust john.smith@example.com, töötaja ID EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Muud väärtused, mida tööriist iseseisvalt ära ei tunne (nimed, töötajate ID-d...), üks väärtus rea kohta."
+  },
+  "learnExtraPh": {
+    "message": "nt.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analüüsida"
+  },
+  "learnAdd": {
+    "message": "Lisa nimekirja"
+  },
+  "learnedTitle": {
+    "message": "Õpitud mustrid"
+  },
+  "learnedHint": {
+    "message": "Seni õpitud reeglid. Reegli eemaldamiseks klõpsake \"Kustuta\"."
+  },
+  "save": {
+    "message": "Salvestage seaded"
+  },
+  "optNote": {
+    "message": "Brauserisse salvestatakse ainult sellel lehel olevad seaded. Vestluskasti sisestatut ja kohatäite vastendust ei salvestata kunagi."
+  },
+  "statusSaved": {
+    "message": "Seaded salvestatud."
+  },
+  "statusSaveFail": {
+    "message": "Seadeid ei saanud salvestada. Palun proovi uuesti."
+  },
+  "keywordPrefix": {
+    "message": "märksõna: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Ei leitud väärtusi, mida õppida. Proovige lisada väärtusi kasti „Muud väärtused”."
+  },
+  "thChoose": {
+    "message": "Valige"
+  },
+  "thType": {
+    "message": "Tüüp"
+  },
+  "thValue": {
+    "message": "Väärtus"
+  },
+  "thRule": {
+    "message": "Soovitatud reegel"
+  },
+  "thMatches": {
+    "message": "Vasted proovis"
+  },
+  "learnBroad": {
+    "message": "See muster kattub rohkem kui $p1$ korda ja võib olla liiga lai.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Leiti $p1$ väärtust.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Lisatud $p1$ reeglit ja $p2$ märksõna.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Reegleid ei saanud lisada. Palun proovi uuesti."
+  },
+  "learnedEmpty": {
+    "message": "Õpitud mustreid pole veel."
+  },
+  "btnDelete": {
+    "message": "Kustuta"
+  },
+  "statusDeleted": {
+    "message": "Muster kustutatud."
+  },
+  "statusDeleteFail": {
+    "message": "Mustrit ei saanud kustutada. Palun proovi uuesti."
+  },
+  "type_EMAIL": {
+    "message": "Meil"
+  },
+  "type_PHONE": {
+    "message": "Telefon (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "Riiklik ID-kaart (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Vana ID-kaart (CMND)"
+  },
+  "type_CARD": {
+    "message": "Pangakaart (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Konto / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API võti/märk (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Isiku nimi (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Aadress (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID-number (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finants (FINANTS)"
+  },
+  "type_ORG": {
+    "message": "Organisatsioon (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Kasutajanimi (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Sünnikuupäev (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Saladus / võti (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield – alustage"
+  },
+  "obHero": {
+    "message": "Hoidke oma privaatne teave AI-lt küsides peidus"
+  },
+  "obLead": {
+    "message": "Telefoninumbrid, e-posti aadressid, kaardinumbrid… vahetatakse enne saatmist kohahoidjate vastu. AI ei näe kunagi tegelikke väärtusi ja te loete ikkagi täielikku vastust."
+  },
+  "obFlowTitle": {
+    "message": "Vaadake näidet"
+  },
+  "obCard1Title": {
+    "message": "Sina kirjutad"
+  },
+  "obCard1Hint": {
+    "message": "Sisestate nagu tavaliselt, sealhulgas privaatsed andmed."
+  },
+  "obCard2Title": {
+    "message": "AI näeb ainult seda"
+  },
+  "obCard2Hint": {
+    "message": "Tegelik teave asendatakse kohahoidjatega."
+  },
+  "obCard3Title": {
+    "message": "Sa loed selle tagasi"
+  },
+  "obCard3Hint": {
+    "message": "Teie seadmes muudetakse kohahoidjad tagasi tegelikuks teabeks."
+  },
+  "obFlowNote": {
+    "message": "Esiletõstetud osad on privaatne teave, mida maskeeritakse. Nimed ja aadressid vajavad AI mudelit, seega ei pruugita neid siin esile tõsta."
+  },
+  "obStepsTitle": {
+    "message": "Kuidas see toimib?"
+  },
+  "obStep1": {
+    "message": "Kirjutage nagu tavaliselt."
+  },
+  "obStep1Sub": {
+    "message": "Muud pole teha."
+  },
+  "obStep2": {
+    "message": "Vajutage saada, eelvaade."
+  },
+  "obStep2Sub": {
+    "message": "Laiendus näitab, mida maskeeritakse."
+  },
+  "obStep3": {
+    "message": "Valige saatmisviis."
+  },
+  "obStep3Sub": {
+    "message": "Maskeeritud versiooni kopeerimiseks klõpsake tekstil või klõpsake \"Kopeeri maskeeritud tekst\" ja kleepige see vestluskasti."
+  },
+  "obTryTitle": {
+    "message": "Proovige oma lauset"
+  },
+  "obTryHint": {
+    "message": "Sisestage lause. Seda teksti ei salvestata."
+  },
+  "obTryPh": {
+    "message": "nt. Minu number on 0912 345 678, minu email on me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Ava seaded"
+  },
+  "obPrivacy": {
+    "message": "Kõik töödeldakse teie seadmes. Välja ei saadeta midagi."
+  },
+  "obReplyEmail": {
+    "message": "meilisõnum $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "number $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "ja"
+  },
+  "obReplyWith": {
+    "message": "Aitäh! Olen märkinud $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Aitäh! Märkasin teie saadetud teabe."
+  },
+  "obNoPii": {
+    "message": "Privaatset teavet ei leitud. Saab normaalselt saata."
+  },
+  "obMasked": {
+    "message": "Maskeeritud $p1$ privaatset teavet. AI neid ei näe.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Maskeeritud teksti eelvaade"
+  },
+  "modalCopyHint": {
+    "message": "Kogu maskeeritud versiooni kopeerimiseks klõpsake tekstil"
+  },
+  "modalCopied": {
+    "message": "Maskeeritud tekst on lõikepuhvrisse kopeeritud. Vestluskastist ei saadetud midagi."
+  },
+  "modalCopyFail": {
+    "message": "Kopeerida ei saanud. Valige ja kopeerige käsitsi."
+  },
+  "modalCopyBtn": {
+    "message": "Kopeerige maskeeritud tekst"
+  },
+  "modalCancel": {
+    "message": "Tühista"
+  },
+  "modalSendOriginal": {
+    "message": "Saada originaal"
+  },
+  "modalSendMasked": {
+    "message": "Saada maskeeritud"
+  },
+  "degradedReloaded": {
+    "message": "Laiendus laaditi just uuesti, nii et selle lehe ühendus katkes – laadige leht uuesti (F5). See eelvaade kasutab ainult vaikeseadetega mustripõhiseid filtreid."
+  },
+  "degradedService": {
+    "message": "Tuvastamisteenusele ($p1$) ei saanud helistada. Ainult mustri (reegli) filtrite kasutamine.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Nime/aadressi tuvastamise mudel pole saadaval. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskeeritud tekst on lõikepuhvrisse kopeeritud. Vestluskastis on endiselt algtekst ja MIDAGI ei saadetud. Klõpsake vestluskasti, vajutage Ctrl+A, seejärel Ctrl+V ja saatke."
+  },
+  "abortReplaceFail": {
+    "message": "Vestlusleht ei lase sisendit maskeeritud tekstiga asendada, seega MIDAGI ei saadetud. Maskeeritud tekst kopeeriti lõikepuhvrisse: kleepige (Ctrl+V) ja saatke."
+  },
+  "abortOverwritten": {
+    "message": "Vestlusleht kirjutas sisendi enne saatmist üle, seega MIDAGI ei saadetud. Maskeeritud tekst kopeeriti lõikepuhvrisse."
+  },
+  "abortCheckFail": {
+    "message": "Sisu ei saanud kontrollida, seega MIDAGI ei saadetud. Proovige uuesti saata või kopeerige tekst ja saatke see vajadusel ise."
+  }
+}

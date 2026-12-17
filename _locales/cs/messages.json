@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Lokálně maskuje PII před odesláním textu chatbotům AI (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Nastavení"
+  },
+  "typesTitle": {
+    "message": "Typy informací k maskování"
+  },
+  "typesHint": {
+    "message": "Vypněte typ a již nebude detekován ani maskován."
+  },
+  "allowTitle": {
+    "message": "Seznam povolených – vždy ignorovat"
+  },
+  "allowHint": {
+    "message": "Jedno klíčové slovo na řádek (nebo oddělené čárkami). Text obsahující klíčové slovo není maskován v oblastech, které je obsahují."
+  },
+  "allowPh": {
+    "message": "např. název-společnosti@example.com"
+  },
+  "denyTitle": {
+    "message": "Denylist — vždy maska ​​(typ CUSTOM)"
+  },
+  "denyHint": {
+    "message": "Jedno klíčové slovo na řádek (nebo oddělené čárkami). Každý výskyt klíčového slova je maskován bez ohledu na ostatní detektory."
+  },
+  "denyPh": {
+    "message": "např. John Smith"
+  },
+  "learnTitle": {
+    "message": "Učte se z textové ukázky"
+  },
+  "learnHint": {
+    "message": "Vložte pasáž s citlivými informacemi. Rozšíření najde hodnoty a navrhne pravidla, která je příště zamaskují. Tento text není uložen."
+  },
+  "learnSamplePh": {
+    "message": "např. Kontaktujte john.smith@example.com, ID zaměstnance EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Ostatní hodnoty, které nástroj sám o sobě nerozpoznává (jména, ID zaměstnanců...), jedna hodnota na řádek."
+  },
+  "learnExtraPh": {
+    "message": "např.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analyzovat"
+  },
+  "learnAdd": {
+    "message": "Přidat do seznamu"
+  },
+  "learnedTitle": {
+    "message": "Naučené vzory"
+  },
+  "learnedHint": {
+    "message": "Dosud naučená pravidla. Kliknutím na „Odstranit“ pravidlo odstraníte."
+  },
+  "save": {
+    "message": "Uložte nastavení"
+  },
+  "optNote": {
+    "message": "V prohlížeči jsou uložena pouze nastavení na této stránce. Co napíšete do chatovacího pole a mapování zástupného symbolu se nikdy neuloží."
+  },
+  "statusSaved": {
+    "message": "Nastavení uloženo."
+  },
+  "statusSaveFail": {
+    "message": "Nastavení se nepodařilo uložit. Zkuste to prosím znovu."
+  },
+  "keywordPrefix": {
+    "message": "klíčové slovo: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Nebyly nalezeny žádné hodnoty k učení. Zkuste přidat hodnoty do pole „Další hodnoty“."
+  },
+  "thChoose": {
+    "message": "Vybrat"
+  },
+  "thType": {
+    "message": "Typ"
+  },
+  "thValue": {
+    "message": "Hodnota"
+  },
+  "thRule": {
+    "message": "Doporučené pravidlo"
+  },
+  "thMatches": {
+    "message": "Shody ve vzorku"
+  },
+  "learnBroad": {
+    "message": "Tento vzor se shoduje více než $p1$krát a může být příliš široký.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Nalezeno $p1$ hodnot.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Přidáno $p1$ pravidel a $p2$ klíčových slov.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Pravidla se nepodařilo přidat. Zkuste to prosím znovu."
+  },
+  "learnedEmpty": {
+    "message": "Zatím žádné naučené vzorce."
+  },
+  "btnDelete": {
+    "message": "Vymazat"
+  },
+  "statusDeleted": {
+    "message": "Vzor smazán."
+  },
+  "statusDeleteFail": {
+    "message": "Vzor se nepodařilo smazat. Zkuste to prosím znovu."
+  },
+  "type_EMAIL": {
+    "message": "E-mail"
+  },
+  "type_PHONE": {
+    "message": "Telefon (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "Občanský průkaz (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Starý občanský průkaz (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bankovní karta (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Účet / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "Klíč API / token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Jméno osoby (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Adresa (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID číslo (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finanční (FINANČNÍ)"
+  },
+  "type_ORG": {
+    "message": "organizace (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Uživatelské jméno (USERNAME)"
+  },
+  "type_URL": {
+    "message": "odkaz (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Datum narození (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Tajemství / klíč (TAJENKA)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Začněte"
+  },
+  "obHero": {
+    "message": "Udržujte své soukromé informace skryté, když se ptáte AI"
+  },
+  "obLead": {
+    "message": "Telefonní čísla, e-maily, čísla karet… jsou před odesláním vyměněny za zástupné symboly. Umělá inteligence nikdy nevidí skutečné hodnoty a vy stále čtete celou odpověď."
+  },
+  "obFlowTitle": {
+    "message": "Viz příklad"
+  },
+  "obCard1Title": {
+    "message": "píšeš ty"
+  },
+  "obCard1Hint": {
+    "message": "Píšete jako obvykle, včetně soukromých údajů."
+  },
+  "obCard2Title": {
+    "message": "Umělá inteligence vidí pouze toto"
+  },
+  "obCard2Hint": {
+    "message": "Skutečné informace jsou nahrazeny zástupnými symboly."
+  },
+  "obCard3Title": {
+    "message": "Přečetl si to zpětně"
+  },
+  "obCard3Hint": {
+    "message": "Na vašem zařízení se zástupné symboly promění zpět na skutečné informace."
+  },
+  "obFlowNote": {
+    "message": "Zvýrazněné části jsou soukromé informace, které jsou maskovány. Jména a adresy potřebují model umělé inteligence, takže zde nemusí být zvýrazněny."
+  },
+  "obStepsTitle": {
+    "message": "Jak to funguje?"
+  },
+  "obStep1": {
+    "message": "Pište jako obvykle."
+  },
+  "obStep1Sub": {
+    "message": "Nic jiného na práci."
+  },
+  "obStep2": {
+    "message": "Stiskněte odeslat, zobrazit náhled."
+  },
+  "obStep2Sub": {
+    "message": "Rozšíření ukazuje, co bude maskováno."
+  },
+  "obStep3": {
+    "message": "Vyberte způsob odeslání."
+  },
+  "obStep3Sub": {
+    "message": "Kliknutím na text zkopírujte maskovanou verzi nebo klikněte na „Kopírovat maskovaný text“ a vložte jej do pole chatu."
+  },
+  "obTryTitle": {
+    "message": "Zkuste vlastní větu"
+  },
+  "obTryHint": {
+    "message": "Napište větu. Tento text není uložen."
+  },
+  "obTryPh": {
+    "message": "např. Moje číslo je 0912 345 678, můj email je me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Otevřete nastavení"
+  },
+  "obPrivacy": {
+    "message": "Vše se zpracovává na vašem zařízení. Nic se neodesílá."
+  },
+  "obReplyEmail": {
+    "message": "e-mail $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "číslo $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "a"
+  },
+  "obReplyWith": {
+    "message": "Děkuju! Zaznamenal jsem $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Děkuju! Zaznamenal jsem vámi zaslané informace."
+  },
+  "obNoPii": {
+    "message": "Nebyly nalezeny žádné soukromé informace. Můžete normálně poslat."
+  },
+  "obMasked": {
+    "message": "Maskovaných $p1$ soukromých informací. AI je neuvidí.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Náhled maskovaného textu"
+  },
+  "modalCopyHint": {
+    "message": "Kliknutím na text zkopírujete celou maskovanou verzi"
+  },
+  "modalCopied": {
+    "message": "Maskovaný text byl zkopírován do schránky. Z chatovací schránky nebylo nic odesláno."
+  },
+  "modalCopyFail": {
+    "message": "Nelze kopírovat. Vyberte a zkopírujte ručně."
+  },
+  "modalCopyBtn": {
+    "message": "Zkopírujte maskovaný text"
+  },
+  "modalCancel": {
+    "message": "Zrušit"
+  },
+  "modalSendOriginal": {
+    "message": "Pošlete originál"
+  },
+  "modalSendMasked": {
+    "message": "Poslat maskovaný"
+  },
+  "degradedReloaded": {
+    "message": "Rozšíření bylo právě znovu načteno, takže tato stránka ztratila spojení — načtěte stránku znovu (F5). Tento náhled používá pouze filtry založené na vzorech s výchozím nastavením."
+  },
+  "degradedService": {
+    "message": "Nelze zavolat službu detekce ($p1$). Použití pouze vzorových (pravidelných) filtrů.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Model zjišťování jména/adresy není k dispozici. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskovaný text byl zkopírován do schránky. Chatovací pole stále obsahuje původní text a nebylo odesláno NIC. Klikněte na pole chatu, stiskněte Ctrl+A, poté Ctrl+V a odešlete."
+  },
+  "abortReplaceFail": {
+    "message": "Stránka chatu neumožňuje nahradit vstup maskovaným textem, takže nebylo odesláno NIC. Maskovaný text byl zkopírován do schránky: vložte jej (Ctrl+V) a odešlete."
+  },
+  "abortOverwritten": {
+    "message": "Vstup byl před odesláním přepsán chatovou stránkou, takže nebylo odesláno NIC. Maskovaný text byl zkopírován do schránky."
+  },
+  "abortCheckFail": {
+    "message": "Nebylo možné zkontrolovat obsah, takže nebylo odesláno NIC. Zkuste odeslat znovu nebo text zkopírujte a v případě potřeby jej odešlete sami."
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Lokalno maskira PII prije nego što se tekst pošalje AI chatbotovima (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII štit — Postavke"
+  },
+  "typesTitle": {
+    "message": "Vrste informacija za maskiranje"
+  },
+  "typesHint": {
+    "message": "Isključite vrstu i ona više neće biti otkrivena ili maskirana."
+  },
+  "allowTitle": {
+    "message": "Lista dozvoljenih — uvek ignorišite"
+  },
+  "allowHint": {
+    "message": "Jedna ključna riječ po redu (ili odvojena zarezima). Tekst koji sadrži ključnu riječ nije maskiran u rasponima koji je sadrže."
+  },
+  "allowPh": {
+    "message": "npr. ime-kompanije@primjer.com"
+  },
+  "denyTitle": {
+    "message": "Denylist — uvijek maska ​​(CUSTOM tip)"
+  },
+  "denyHint": {
+    "message": "Jedna ključna riječ po redu (ili odvojena zarezima). Svako pojavljivanje ključne riječi je maskirano bez obzira na druge detektore."
+  },
+  "denyPh": {
+    "message": "npr. John Smith"
+  },
+  "learnTitle": {
+    "message": "Učite iz uzorka teksta"
+  },
+  "learnHint": {
+    "message": "Zalijepite odlomak s osjetljivim informacijama. Ekstenzija pronalazi vrijednosti i predlaže pravila da ih maskira sljedeći put. Ovaj tekst nije sačuvan."
+  },
+  "learnSamplePh": {
+    "message": "npr. Kontaktirajte john.smith@example.com, ID zaposlenog EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Ostale vrijednosti alat ne prepoznaje sam (imena, ID-ovi zaposlenika...), jedna vrijednost po redu."
+  },
+  "learnExtraPh": {
+    "message": "npr.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analiziraj"
+  },
+  "learnAdd": {
+    "message": "Dodaj na listu"
+  },
+  "learnedTitle": {
+    "message": "Naučeni obrasci"
+  },
+  "learnedHint": {
+    "message": "Do sada naučena pravila. Kliknite na \"Izbriši\" da uklonite pravilo."
+  },
+  "save": {
+    "message": "Sačuvaj postavke"
+  },
+  "optNote": {
+    "message": "U pretraživaču se pohranjuju samo postavke na ovoj stranici. Ono što unesete u okvir za ćaskanje i mapiranje čuvara mjesta se nikada ne pohranjuju."
+  },
+  "statusSaved": {
+    "message": "Postavke su sačuvane."
+  },
+  "statusSaveFail": {
+    "message": "Nije moguće sačuvati postavke. Molimo pokušajte ponovo."
+  },
+  "keywordPrefix": {
+    "message": "ključna riječ: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Nisu pronađene vrijednosti za učenje. Pokušajte dodati vrijednosti u okvir \"Druge vrijednosti\"."
+  },
+  "thChoose": {
+    "message": "Odaberite"
+  },
+  "thType": {
+    "message": "Tip"
+  },
+  "thValue": {
+    "message": "Vrijednost"
+  },
+  "thRule": {
+    "message": "Predloženo pravilo"
+  },
+  "thMatches": {
+    "message": "Poklapa se u uzorku"
+  },
+  "learnBroad": {
+    "message": "Ovaj obrazac se podudara više od $p1$ puta i može biti preširok.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Pronađeno je $p1$ vrijednosti.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Dodano $p1$ pravila i $p2$ ključnih riječi.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Nije moguće dodati pravila. Molimo pokušajte ponovo."
+  },
+  "learnedEmpty": {
+    "message": "Još nema naučenih obrazaca."
+  },
+  "btnDelete": {
+    "message": "Izbriši"
+  },
+  "statusDeleted": {
+    "message": "Uzorak je izbrisan."
+  },
+  "statusDeleteFail": {
+    "message": "Nije moguće izbrisati obrazac. Molimo pokušajte ponovo."
+  },
+  "type_EMAIL": {
+    "message": "Email"
+  },
+  "type_PHONE": {
+    "message": "Telefon (TELEFON)"
+  },
+  "type_CCCD": {
+    "message": "Nacionalna lična karta (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Stara lična karta (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bankovna kartica (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Račun / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API ključ / token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Ime osobe (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Adresa (ADRESA)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID broj (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finansijski (FINANSIJSKI)"
+  },
+  "type_ORG": {
+    "message": "Organizacija (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Korisničko ime (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Datum rođenja (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Tajna / ključ (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Započnite"
+  },
+  "obHero": {
+    "message": "Sakrijte svoje privatne podatke kada pitate AI"
+  },
+  "obLead": {
+    "message": "Brojevi telefona, e-mailovi, brojevi kartica… zamjenjuju se za čuvare mjesta prije slanja. AI nikada ne vidi prave vrijednosti, a vi i dalje čitate cijeli odgovor."
+  },
+  "obFlowTitle": {
+    "message": "Pogledajte primjer"
+  },
+  "obCard1Title": {
+    "message": "Ti pišeš"
+  },
+  "obCard1Hint": {
+    "message": "Upisujete kao i obično, uključujući privatne detalje."
+  },
+  "obCard2Title": {
+    "message": "AI samo ovo vidi"
+  },
+  "obCard2Hint": {
+    "message": "Prave informacije zamjenjuju se rezerviranim mjestima."
+  },
+  "obCard3Title": {
+    "message": "Pročitao si ga nazad"
+  },
+  "obCard3Hint": {
+    "message": "Na vašem uređaju čuvari mjesta se vraćaju u prave informacije."
+  },
+  "obFlowNote": {
+    "message": "Istaknuti dijelovi su privatni podaci koji se maskiraju. Imena i adrese trebaju AI model, tako da možda neće biti istaknuti ovdje."
+  },
+  "obStepsTitle": {
+    "message": "Kako to funkcionira?"
+  },
+  "obStep1": {
+    "message": "Pišite kao i obično."
+  },
+  "obStep1Sub": {
+    "message": "Ništa drugo za raditi."
+  },
+  "obStep2": {
+    "message": "Pritisnite pošalji, pregledajte."
+  },
+  "obStep2Sub": {
+    "message": "Ekstenzija pokazuje šta će biti maskirano."
+  },
+  "obStep3": {
+    "message": "Odaberite način slanja."
+  },
+  "obStep3Sub": {
+    "message": "Kliknite na tekst da kopirate maskiranu verziju ili kliknite na \"Kopiraj maskirani tekst\" i zalijepite ga u okvir za ćaskanje."
+  },
+  "obTryTitle": {
+    "message": "Probajte svoju rečenicu"
+  },
+  "obTryHint": {
+    "message": "Otkucajte rečenicu. Ovaj tekst nije sačuvan."
+  },
+  "obTryPh": {
+    "message": "npr. Moj broj je 0912 345 678, e-mail me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Otvorite postavke"
+  },
+  "obPrivacy": {
+    "message": "Sve se obrađuje na vašem uređaju. Ništa nije poslano."
+  },
+  "obReplyEmail": {
+    "message": "email $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "broj $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "i"
+  },
+  "obReplyWith": {
+    "message": "Hvala vam! Zabilježio sam $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Hvala vam! Zabilježio sam informaciju koju ste poslali."
+  },
+  "obNoPii": {
+    "message": "Privatne informacije nisu pronađene. Možete slati normalno."
+  },
+  "obMasked": {
+    "message": "Maskirani $p1$ dijelovi privatnih informacija. AI ih neće vidjeti.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Pregled maskiranog teksta"
+  },
+  "modalCopyHint": {
+    "message": "Kliknite na tekst da kopirate cijelu maskiranu verziju"
+  },
+  "modalCopied": {
+    "message": "Maskirani tekst je kopiran u međuspremnik. Ništa nije poslano iz chat box-a."
+  },
+  "modalCopyFail": {
+    "message": "Nije moguće kopirati. Odaberite i kopirajte ručno."
+  },
+  "modalCopyBtn": {
+    "message": "Kopirajte maskirani tekst"
+  },
+  "modalCancel": {
+    "message": "Otkaži"
+  },
+  "modalSendOriginal": {
+    "message": "Pošalji original"
+  },
+  "modalSendMasked": {
+    "message": "Pošaljite maskirani"
+  },
+  "degradedReloaded": {
+    "message": "Ekstenzija je upravo ponovo učitana, tako da je ova stranica izgubila vezu — molimo ponovo učitajte stranicu (F5). Ovaj pregled koristi samo filtere zasnovane na uzorcima sa zadanim postavkama."
+  },
+  "degradedService": {
+    "message": "Nije moguće pozvati službu detekcije ($p1$). Korištenje samo filtera uzoraka (pravila).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Model detekcije imena/adrese nije dostupan. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskirani tekst je kopiran u međuspremnik. Chat box još uvijek sadrži originalni tekst i NIŠTA nije poslano. Kliknite na okvir za ćaskanje, pritisnite Ctrl+A zatim Ctrl+V, a zatim pošaljite."
+  },
+  "abortReplaceFail": {
+    "message": "Stranica za ćaskanje ne dozvoljava da se unos zamijeni maskiranim tekstom, tako da NIŠTA nije poslano. Maskirani tekst je kopiran u međuspremnik: zalijepite ga (Ctrl+V) i pošaljite."
+  },
+  "abortOverwritten": {
+    "message": "Unos je prepisan od strane stranice za ćaskanje prije slanja, tako da NIŠTA nije poslano. Maskirani tekst je kopiran u međuspremnik."
+  },
+  "abortCheckFail": {
+    "message": "Nije moguće provjeriti sadržaj, tako da NIŠTA nije poslano. Pokušajte poslati ponovo ili kopirajte tekst i pošaljite ga sami ako je potrebno."
+  }
+}

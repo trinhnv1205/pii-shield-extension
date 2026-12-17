@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "PII lokalean maskaratzen du testua AI chatbot-etara bidali aurretik (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Ezarpenak"
+  },
+  "typesTitle": {
+    "message": "Maskuratzeko informazio motak"
+  },
+  "typesHint": {
+    "message": "Desaktibatu mota bat eta ez da gehiago detektatuko edo maskaratuko."
+  },
+  "allowTitle": {
+    "message": "Baimendu-zerrenda — beti baztertu"
+  },
+  "allowHint": {
+    "message": "Lerro bakoitzeko gako-hitz bat (edo komaz bereizita). Gako-hitz bat duen testua ez da ezkutatzen duen tarteetan."
+  },
+  "allowPh": {
+    "message": "adib. enpresa-izena@adibidea.com"
+  },
+  "denyTitle": {
+    "message": "Uko zerrenda — beti maskara (PERTSONALIZATU mota)"
+  },
+  "denyHint": {
+    "message": "Lerro bakoitzeko gako-hitz bat (edo komaz bereizita). Gako-hitz baten agerraldi bakoitza maskaratuta dago beste detektagailuak kontuan hartu gabe."
+  },
+  "denyPh": {
+    "message": "adib. John Smith"
+  },
+  "learnTitle": {
+    "message": "Ikasi testu-lagin batetik"
+  },
+  "learnHint": {
+    "message": "Itsatsi informazio sentikorra duen pasarte bat. Luzapenak balioak aurkitzen ditu eta hurrengoan ezkutatzeko arauak iradokitzen ditu. Testu hau ez da gordetzen."
+  },
+  "learnSamplePh": {
+    "message": "adib. Jarri harremanetan john.smith@example.com, langile ID EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Tresnak bere kabuz ezagutzen ez dituen beste balio batzuk (izenak, langileen IDak...), balio bat lerro bakoitzeko."
+  },
+  "learnExtraPh": {
+    "message": "adib.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Aztertu"
+  },
+  "learnAdd": {
+    "message": "Gehitu zerrendara"
+  },
+  "learnedTitle": {
+    "message": "Ikasitako ereduak"
+  },
+  "learnedHint": {
+    "message": "Orain arte ikasitako arauak. Egin klik \"Ezabatu\" arau bat kentzeko."
+  },
+  "save": {
+    "message": "Gorde ezarpenak"
+  },
+  "optNote": {
+    "message": "Orrialde honetako ezarpenak soilik gordetzen dira arakatzailean. Txat-koadroan idazten duzuna eta leku-markaren mapak ez dira inoiz gordetzen."
+  },
+  "statusSaved": {
+    "message": "Ezarpenak gorde dira."
+  },
+  "statusSaveFail": {
+    "message": "Ezin izan dira gorde ezarpenak. Mesedez, saiatu berriro."
+  },
+  "keywordPrefix": {
+    "message": "gako-hitza: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Ez da aurkitu ikasteko baliorik. Saiatu balioak gehitzen \"Beste balio batzuk\" koadroan."
+  },
+  "thChoose": {
+    "message": "Hautatu"
+  },
+  "thType": {
+    "message": "Mota"
+  },
+  "thValue": {
+    "message": "Balioa"
+  },
+  "thRule": {
+    "message": "Iradokitako araua"
+  },
+  "thMatches": {
+    "message": "Partiduak laginean"
+  },
+  "learnBroad": {
+    "message": "Eredu hau $p1$ aldiz baino gehiagotan bat dator eta baliteke zabalegia izatea.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "$p1$ balio aurkitu dira.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "$p1$ arau eta $p2$ gako-hitz gehitu dira.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Ezin izan dira arauak gehitu. Mesedez, saiatu berriro."
+  },
+  "learnedEmpty": {
+    "message": "Ez dago ikasitako eredurik oraindik."
+  },
+  "btnDelete": {
+    "message": "Ezabatu"
+  },
+  "statusDeleted": {
+    "message": "Eredua ezabatu da."
+  },
+  "statusDeleteFail": {
+    "message": "Ezin izan da eredua ezabatu. Mesedez, saiatu berriro."
+  },
+  "type_EMAIL": {
+    "message": "Posta elektronikoa"
+  },
+  "type_PHONE": {
+    "message": "Telefonoa (TELEFONOA)"
+  },
+  "type_CCCD": {
+    "message": "NAN (CCCD)"
+  },
+  "type_CMND": {
+    "message": "NAN zaharra (CMND)"
+  },
+  "type_CARD": {
+    "message": "Banku txartela (TXARTELA)"
+  },
+  "type_IBAN": {
+    "message": "Kontua / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API gakoa / tokena (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Pertsonaren izena (PERSONA)"
+  },
+  "type_ADDRESS": {
+    "message": "Helbidea (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "NAN zenbakia (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finantza (FINANTZA)"
+  },
+  "type_ORG": {
+    "message": "Erakundea (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Erabiltzaile izena (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Esteka (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Jaioteguna (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Sekretua / gakoa (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Hasi"
+  },
+  "obHero": {
+    "message": "Mantendu zure informazio pribatua ezkutatuta AI galdetzean"
+  },
+  "obLead": {
+    "message": "Telefono-zenbakiak, mezu elektronikoak, txartel-zenbakiak... leku-markekin trukatzen dira bidali aurretik. AIak ez ditu inoiz benetako balioak ikusten, eta erantzun osoa irakurtzen duzu oraindik."
+  },
+  "obFlowTitle": {
+    "message": "Ikusi adibide bat"
+  },
+  "obCard1Title": {
+    "message": "Zuk idazten duzu"
+  },
+  "obCard1Hint": {
+    "message": "Ohiko moduan idazten duzu, xehetasun pribatuak barne."
+  },
+  "obCard2Title": {
+    "message": "AIk hori bakarrik ikusten du"
+  },
+  "obCard2Hint": {
+    "message": "Benetako informazioa leku-markekin ordezkatzen da."
+  },
+  "obCard3Title": {
+    "message": "Atzera irakurri duzu"
+  },
+  "obCard3Hint": {
+    "message": "Zure gailuan, leku-markak benetako informazio bihurtzen dira berriro."
+  },
+  "obFlowNote": {
+    "message": "Nabarmendutako zatiak ezkutatzen ari diren informazio pribatua dira. Izenak eta helbideak AI eredua behar dute, beraz, baliteke hemen nabarmenduta ez egotea."
+  },
+  "obStepsTitle": {
+    "message": "Nola funtzionatzen du?"
+  },
+  "obStep1": {
+    "message": "Idatzi ohi bezala."
+  },
+  "obStep1Sub": {
+    "message": "Beste ezer egin gabe."
+  },
+  "obStep2": {
+    "message": "Sakatu bidali, aurrebista."
+  },
+  "obStep2Sub": {
+    "message": "Luzapenak maskaratuko dena erakusten du."
+  },
+  "obStep3": {
+    "message": "Aukeratu nola bidali."
+  },
+  "obStep3Sub": {
+    "message": "Egin klik testuan maskaratutako bertsioa kopiatzeko, edo sakatu \"Kopiatu maskaratutako testua\" eta itsatsi txat-koadroan."
+  },
+  "obTryTitle": {
+    "message": "Saiatu zure esaldia"
+  },
+  "obTryHint": {
+    "message": "Idatzi esaldi bat. Testu hau ez da gordetzen."
+  },
+  "obTryPh": {
+    "message": "adib. Nire zenbakia 0912 345 678 da, nire posta elektronikoa me@gmail.com da"
+  },
+  "obOpenOptions": {
+    "message": "Ireki ezarpenak"
+  },
+  "obPrivacy": {
+    "message": "Dena zure gailuan prozesatzen da. Ez da ezer bidaltzen."
+  },
+  "obReplyEmail": {
+    "message": "posta elektronikoa $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "$p1$ zenbakia",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "eta"
+  },
+  "obReplyWith": {
+    "message": "Eskerrik asko! $p1$ adierazi dut.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Eskerrik asko! Kontuan hartu dut bidali duzun informazioa."
+  },
+  "obNoPii": {
+    "message": "Ez da informazio pribaturik aurkitu. Normalean bidal dezakezu."
+  },
+  "obMasked": {
+    "message": "$p1$ informazio pribatu ezkutatu dira. AIak ez ditu ikusiko.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Testu maskaratuaren aurrebista"
+  },
+  "modalCopyHint": {
+    "message": "Egin klik testuan maskaratutako bertsio osoa kopiatzeko"
+  },
+  "modalCopied": {
+    "message": "Testu maskaratua arbelean kopiatu da. Ez da ezer bidali txat-koadrotik."
+  },
+  "modalCopyFail": {
+    "message": "Ezin izan da kopiatu. Mesedez, hautatu eta kopiatu eskuz."
+  },
+  "modalCopyBtn": {
+    "message": "Kopiatu maskaratutako testua"
+  },
+  "modalCancel": {
+    "message": "Utzi"
+  },
+  "modalSendOriginal": {
+    "message": "Bidali originala"
+  },
+  "modalSendMasked": {
+    "message": "Bidali maskaratuta"
+  },
+  "degradedReloaded": {
+    "message": "Luzapena berriro kargatu berri da, beraz, orrialde honek konexioa galdu du. Mesedez, berriro kargatu orria (F5). Aurrebista honek ereduetan oinarritutako iragazkiak soilik erabiltzen ditu ezarpen lehenetsiekin."
+  },
+  "degradedService": {
+    "message": "Ezin izan da detekzio zerbitzura deitu ($p1$). Eredu (arau) iragazkiak soilik erabiliz.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Izena/helbidea hautemateko eredua ez dago erabilgarri. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Testu maskaratua arbelean kopiatu da. Txat-koadroak jatorrizko testua gordetzen du oraindik eta ez da EZER bidali. Egin klik txat-koadroan, sakatu Ctrl+A, gero Ctrl+V, eta bidali."
+  },
+  "abortReplaceFail": {
+    "message": "Txat-orriak ez du uzten sarrerako testu maskararekin ordezkatzen, beraz, EZ DA EZER bidali. Mozorrotutako testua arbelean kopiatu da: itsatsi (Ktrl+V) eta bidali."
+  },
+  "abortOverwritten": {
+    "message": "Sarrera txat-orrian gainidatzi zuen bidali aurretik, beraz, EZ DA bidali. Mozorrotutako testua arbelean kopiatu da."
+  },
+  "abortCheckFail": {
+    "message": "Ezin izan da edukia egiaztatu, beraz, ez da EZER bidali. Saiatu berriro bidaltzen, edo kopiatu testua eta bidali zuk zeuk behar izanez gero."
+  }
+}

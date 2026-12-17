@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Masque les informations personnelles localement avant que le texte ne soit envoyé aux chatbots IA (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "Bouclier PII — Paramètres"
+  },
+  "typesTitle": {
+    "message": "Types d'informations à masquer"
+  },
+  "typesHint": {
+    "message": "Désactivez un type et il ne sera plus détecté ni masqué."
+  },
+  "allowTitle": {
+    "message": "Liste verte – toujours ignorer"
+  },
+  "allowHint": {
+    "message": "Un mot-clé par ligne (ou séparé par des virgules). Le texte contenant un mot-clé n'est pas masqué au niveau des étendues qui le contiennent."
+  },
+  "allowPh": {
+    "message": "par ex. nom-de-l'entreprise@exemple.com"
+  },
+  "denyTitle": {
+    "message": "Liste de refus – toujours masquer (type PERSONNALISÉ)"
+  },
+  "denyHint": {
+    "message": "Un mot-clé par ligne (ou séparé par des virgules). Chaque occurrence d'un mot-clé est masquée quels que soient les autres détecteurs."
+  },
+  "denyPh": {
+    "message": "par ex. John Smith"
+  },
+  "learnTitle": {
+    "message": "Apprendre à partir d'un exemple de texte"
+  },
+  "learnHint": {
+    "message": "Collez un passage contenant des informations sensibles. L'extension trouve les valeurs et suggère des règles pour les masquer la prochaine fois. Ce texte n'est pas enregistré."
+  },
+  "learnSamplePh": {
+    "message": "par ex. Contacter john.smith@example.com, numéro d'employé EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Autres valeurs que l'outil ne reconnaît pas seul (noms, identifiants des employés...), une valeur par ligne."
+  },
+  "learnExtraPh": {
+    "message": "par ex.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analyser"
+  },
+  "learnAdd": {
+    "message": "Ajouter à la liste"
+  },
+  "learnedTitle": {
+    "message": "Modèles appris"
+  },
+  "learnedHint": {
+    "message": "Les règles apprises jusqu'à présent. Cliquez sur \"Supprimer\" pour supprimer une règle."
+  },
+  "save": {
+    "message": "Enregistrer les paramètres"
+  },
+  "optNote": {
+    "message": "Seuls les paramètres de cette page sont stockés dans le navigateur. Ce que vous tapez dans la boîte de discussion et le mappage d'espace réservé ne sont jamais stockés."
+  },
+  "statusSaved": {
+    "message": "Paramètres enregistrés."
+  },
+  "statusSaveFail": {
+    "message": "Impossible d'enregistrer les paramètres. Veuillez réessayer."
+  },
+  "keywordPrefix": {
+    "message": "mot-clé : $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Aucune valeur trouvée à apprendre. Essayez d'ajouter des valeurs à la case \"Autres valeurs\"."
+  },
+  "thChoose": {
+    "message": "Sélectionner"
+  },
+  "thType": {
+    "message": "Taper"
+  },
+  "thValue": {
+    "message": "Valeur"
+  },
+  "thRule": {
+    "message": "Règle suggérée"
+  },
+  "thMatches": {
+    "message": "Correspondances dans l'échantillon"
+  },
+  "learnBroad": {
+    "message": "Ce modèle correspond plus de $p1$ fois et peut être trop large.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "$p1$ valeurs trouvées.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Ajout de $p1$ règles et $p2$ mots-clés.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Impossible d'ajouter les règles. Veuillez réessayer."
+  },
+  "learnedEmpty": {
+    "message": "Aucun modèle appris pour l'instant."
+  },
+  "btnDelete": {
+    "message": "Supprimer"
+  },
+  "statusDeleted": {
+    "message": "Motif supprimé."
+  },
+  "statusDeleteFail": {
+    "message": "Impossible de supprimer le modèle. Veuillez réessayer."
+  },
+  "type_EMAIL": {
+    "message": "E-mail"
+  },
+  "type_PHONE": {
+    "message": "Téléphone (TÉLÉPHONE)"
+  },
+  "type_CCCD": {
+    "message": "Carte Nationale d'Identité (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Ancienne carte d'identité (CMND)"
+  },
+  "type_CARD": {
+    "message": "Carte bancaire (CARTE)"
+  },
+  "type_IBAN": {
+    "message": "Compte / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "Clé/jeton API (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Nom de la personne (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Adresse (ADRESSE)"
+  },
+  "type_ID_NUMBER": {
+    "message": "Numéro d'identification (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Financier (FINANCIER)"
+  },
+  "type_ORG": {
+    "message": "Organisation (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Nom d'utilisateur (NOM D'UTILISATEUR)"
+  },
+  "type_URL": {
+    "message": "Lien (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Date de naissance (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Secret/clé (SECRET)"
+  },
+  "obTitle": {
+    "message": "Bouclier PII — Commencer"
+  },
+  "obHero": {
+    "message": "Gardez vos informations privées cachées lorsque vous demandez à l'IA"
+  },
+  "obLead": {
+    "message": "Les numéros de téléphone, e-mails, numéros de carte… sont échangés contre des espaces réservés avant l'envoi. L'IA ne voit jamais les vraies valeurs et vous lisez toujours la réponse complète."
+  },
+  "obFlowTitle": {
+    "message": "Voir un exemple"
+  },
+  "obCard1Title": {
+    "message": "Vous écrivez"
+  },
+  "obCard1Hint": {
+    "message": "Vous tapez comme d'habitude, y compris les détails privés."
+  },
+  "obCard2Title": {
+    "message": "L'IA ne voit que ça"
+  },
+  "obCard2Hint": {
+    "message": "Les informations réelles sont remplacées par des espaces réservés."
+  },
+  "obCard3Title": {
+    "message": "Tu l'as relu"
+  },
+  "obCard3Hint": {
+    "message": "Sur votre appareil, les espaces réservés sont reconvertis en informations réelles."
+  },
+  "obFlowNote": {
+    "message": "Les parties en surbrillance correspondent aux informations privées masquées. Les noms et adresses nécessitent le modèle d’IA, ils ne peuvent donc pas être mis en évidence ici."
+  },
+  "obStepsTitle": {
+    "message": "Comment ça marche ?"
+  },
+  "obStep1": {
+    "message": "Écrivez comme d'habitude."
+  },
+  "obStep1Sub": {
+    "message": "Rien d'autre à faire."
+  },
+  "obStep2": {
+    "message": "Appuyez sur envoyer, aperçu."
+  },
+  "obStep2Sub": {
+    "message": "L'extension montre ce qui sera masqué."
+  },
+  "obStep3": {
+    "message": "Choisissez comment envoyer."
+  },
+  "obStep3Sub": {
+    "message": "Cliquez sur le texte pour copier la version masquée, ou cliquez sur « Copier le texte masqué » et collez-le dans la boîte de discussion."
+  },
+  "obTryTitle": {
+    "message": "Essayez votre propre phrase"
+  },
+  "obTryHint": {
+    "message": "Tapez une phrase. Ce texte n'est pas enregistré."
+  },
+  "obTryPh": {
+    "message": "par ex. Mon numéro est le 0912 345 678, mon email est me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Ouvrir les paramètres"
+  },
+  "obPrivacy": {
+    "message": "Tout est traité sur votre appareil. Rien n'est envoyé."
+  },
+  "obReplyEmail": {
+    "message": "e-mail à $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "numéro $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "et"
+  },
+  "obReplyWith": {
+    "message": "Merci! J'ai noté $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Merci! J'ai noté les informations que vous avez envoyées."
+  },
+  "obNoPii": {
+    "message": "Aucune information privée trouvée. Vous pouvez envoyer normalement."
+  },
+  "obMasked": {
+    "message": "$p1$ éléments d'informations privées masqués. L'IA ne les verra pas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Aperçu du texte masqué"
+  },
+  "modalCopyHint": {
+    "message": "Cliquez sur le texte pour copier toute la version masquée"
+  },
+  "modalCopied": {
+    "message": "Texte masqué copié dans le presse-papiers. Rien n'a été envoyé depuis la boîte de discussion."
+  },
+  "modalCopyFail": {
+    "message": "Impossible de copier. Veuillez sélectionner et copier manuellement."
+  },
+  "modalCopyBtn": {
+    "message": "Copier le texte masqué"
+  },
+  "modalCancel": {
+    "message": "Annuler"
+  },
+  "modalSendOriginal": {
+    "message": "Envoyer l'original"
+  },
+  "modalSendMasked": {
+    "message": "Envoi masqué"
+  },
+  "degradedReloaded": {
+    "message": "L'extension vient d'être rechargée, cette page a donc perdu sa connexion — veuillez recharger la page (F5). Cet aperçu utilise uniquement des filtres basés sur des modèles avec les paramètres par défaut."
+  },
+  "degradedService": {
+    "message": "Impossible d'appeler le service de détection ($p1$). Utiliser uniquement des filtres de modèles (règles).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Le modèle de détection de nom/adresse n’est pas disponible. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Texte masqué copié dans le presse-papiers. La boîte de discussion contient toujours le texte original et RIEN n'a été envoyé. Cliquez sur la boîte de discussion, appuyez sur Ctrl+A puis Ctrl+V, puis envoyez."
+  },
+  "abortReplaceFail": {
+    "message": "La page de discussion ne permet pas de remplacer l'entrée par le texte masqué, donc RIEN n'a été envoyé. Le texte masqué a été copié dans le presse-papier : collez-le (Ctrl+V) et envoyez."
+  },
+  "abortOverwritten": {
+    "message": "L'entrée a été écrasée par la page de discussion avant l'envoi, donc RIEN n'a été envoyé. Le texte masqué a été copié dans le presse-papiers."
+  },
+  "abortCheckFail": {
+    "message": "Impossible de vérifier le contenu, donc RIEN n'a été envoyé. Essayez de renvoyer ou copiez le texte et envoyez-le vous-même si nécessaire."
+  }
+}

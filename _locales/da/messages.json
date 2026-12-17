@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "Masker PII lokalt, før tekst sendes til AI-chatbots (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Indstillinger"
+  },
+  "typesTitle": {
+    "message": "Typer af information, der skal maskeres"
+  },
+  "typesHint": {
+    "message": "Slå en type fra, og den vil ikke længere blive opdaget eller maskeret."
+  },
+  "allowTitle": {
+    "message": "Tilladelsesliste - ignorer altid"
+  },
+  "allowHint": {
+    "message": "Et søgeord pr. linje (eller adskilt med kommaer). Tekst, der indeholder et nøgleord, er ikke maskeret i de spænd, der indeholder det."
+  },
+  "allowPh": {
+    "message": "f.eks. virksomhedsnavn@eksempel.com"
+  },
+  "denyTitle": {
+    "message": "Denyliste — altid maske (BRUGERDEFINERET type)"
+  },
+  "denyHint": {
+    "message": "Et søgeord pr. linje (eller adskilt med kommaer). Hver forekomst af et nøgleord er maskeret uanset de andre detektorer."
+  },
+  "denyPh": {
+    "message": "f.eks. John Smith"
+  },
+  "learnTitle": {
+    "message": "Lær af et teksteksempel"
+  },
+  "learnHint": {
+    "message": "Indsæt en passage med følsomme oplysninger. Udvidelsen finder værdierne og foreslår regler for at maskere dem næste gang. Denne tekst er ikke gemt."
+  },
+  "learnSamplePh": {
+    "message": "f.eks. Kontakt john.smith@example.com, medarbejder-id EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Andre værdier genkender værktøjet ikke alene (navne, medarbejder-id'er...), én værdi pr. linje."
+  },
+  "learnExtraPh": {
+    "message": "f.eks.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Analysere"
+  },
+  "learnAdd": {
+    "message": "Tilføj til listen"
+  },
+  "learnedTitle": {
+    "message": "Lærte mønstre"
+  },
+  "learnedHint": {
+    "message": "Reglerne lært indtil videre. Klik på \"Slet\" for at fjerne en regel."
+  },
+  "save": {
+    "message": "Gem indstillinger"
+  },
+  "optNote": {
+    "message": "Kun indstillingerne på denne side gemmes i browseren. Det du skriver i chatboksen og pladsholderkortlægningen gemmes aldrig."
+  },
+  "statusSaved": {
+    "message": "Indstillinger gemt."
+  },
+  "statusSaveFail": {
+    "message": "Indstillingerne kunne ikke gemmes. Prøv venligst igen."
+  },
+  "keywordPrefix": {
+    "message": "søgeord: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Ingen værdier fundet at lære. Prøv at tilføje værdier til boksen \"Andre værdier\"."
+  },
+  "thChoose": {
+    "message": "Vælge"
+  },
+  "thType": {
+    "message": "Type"
+  },
+  "thValue": {
+    "message": "Værdi"
+  },
+  "thRule": {
+    "message": "Foreslået regel"
+  },
+  "thMatches": {
+    "message": "Matcher i prøven"
+  },
+  "learnBroad": {
+    "message": "Dette mønster matcher mere end $p1$ gange og kan være for bredt.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Fandt $p1$ værdier.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Tilføjede $p1$ regler og $p2$ søgeord.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Reglerne kunne ikke tilføjes. Prøv venligst igen."
+  },
+  "learnedEmpty": {
+    "message": "Ingen lærte mønstre endnu."
+  },
+  "btnDelete": {
+    "message": "Slet"
+  },
+  "statusDeleted": {
+    "message": "Mønster slettet."
+  },
+  "statusDeleteFail": {
+    "message": "Mønsteret kunne ikke slettes. Prøv venligst igen."
+  },
+  "type_EMAIL": {
+    "message": "E-mail"
+  },
+  "type_PHONE": {
+    "message": "Telefon (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "Nationalt ID-kort (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Gammelt ID-kort (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bankkort (KORT)"
+  },
+  "type_IBAN": {
+    "message": "Konto / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API-nøgle/token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Personnavn (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Adresse (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID-nummer (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Finansiel (FINANSIEL)"
+  },
+  "type_ORG": {
+    "message": "Organisation (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Brugernavn (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Fødselsdato (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Hemmelighed/nøgle (HEMMELIG)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Kom i gang"
+  },
+  "obHero": {
+    "message": "Hold dine private oplysninger skjult, når du spørger AI"
+  },
+  "obLead": {
+    "message": "Telefonnumre, e-mails, kortnumre... udskiftes med pladsholdere før afsendelse. AI'en ser aldrig de rigtige værdier, og du læser stadig hele svaret."
+  },
+  "obFlowTitle": {
+    "message": "Se et eksempel"
+  },
+  "obCard1Title": {
+    "message": "Du skriver"
+  },
+  "obCard1Hint": {
+    "message": "Du skriver som normalt, inklusive private detaljer."
+  },
+  "obCard2Title": {
+    "message": "AI ser kun dette"
+  },
+  "obCard2Hint": {
+    "message": "Reelle oplysninger erstattes med pladsholdere."
+  },
+  "obCard3Title": {
+    "message": "Du læser det tilbage"
+  },
+  "obCard3Hint": {
+    "message": "På din enhed bliver pladsholdere vendt tilbage til den rigtige information."
+  },
+  "obFlowNote": {
+    "message": "Fremhævede dele er de private oplysninger, der maskeres. Navne og adresser skal bruge AI-modellen, så de er muligvis ikke fremhævet her."
+  },
+  "obStepsTitle": {
+    "message": "Hvordan virker det?"
+  },
+  "obStep1": {
+    "message": "Skriv som normalt."
+  },
+  "obStep1Sub": {
+    "message": "Intet andet at gøre."
+  },
+  "obStep2": {
+    "message": "Tryk send, forhåndsvisning."
+  },
+  "obStep2Sub": {
+    "message": "Udvidelsen viser, hvad der vil blive maskeret."
+  },
+  "obStep3": {
+    "message": "Vælg, hvordan du sender."
+  },
+  "obStep3Sub": {
+    "message": "Klik på teksten for at kopiere den maskerede version, eller klik på \"Kopier maskeret tekst\" og indsæt den i chatboksen."
+  },
+  "obTryTitle": {
+    "message": "Prøv din egen sætning"
+  },
+  "obTryHint": {
+    "message": "Skriv en sætning. Denne tekst er ikke gemt."
+  },
+  "obTryPh": {
+    "message": "f.eks. Mit nummer er 0912 345 678, min e-mail er me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Åbn indstillinger"
+  },
+  "obPrivacy": {
+    "message": "Alt behandles på din enhed. Der sendes intet ud."
+  },
+  "obReplyEmail": {
+    "message": "e-mail $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "nummer $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "og"
+  },
+  "obReplyWith": {
+    "message": "Tak! Jeg har bemærket $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Tak! Jeg har noteret de oplysninger, du har sendt."
+  },
+  "obNoPii": {
+    "message": "Ingen private oplysninger fundet. Du kan sende normalt."
+  },
+  "obMasked": {
+    "message": "Maskerede $p1$ stykker af private oplysninger. AI vil ikke se dem.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Forhåndsvisning af maskeret tekst"
+  },
+  "modalCopyHint": {
+    "message": "Klik på teksten for at kopiere hele den maskerede version"
+  },
+  "modalCopied": {
+    "message": "Maskeret tekst kopieret til udklipsholderen. Der blev ikke sendt noget fra chatboksen."
+  },
+  "modalCopyFail": {
+    "message": "Kunne ikke kopiere. Vælg venligst og kopier manuelt."
+  },
+  "modalCopyBtn": {
+    "message": "Kopier maskeret tekst"
+  },
+  "modalCancel": {
+    "message": "Ophæve"
+  },
+  "modalSendOriginal": {
+    "message": "Send original"
+  },
+  "modalSendMasked": {
+    "message": "Send maskeret"
+  },
+  "degradedReloaded": {
+    "message": "Udvidelsen er lige blevet genindlæst, så denne side mistede sin forbindelse - genindlæs venligst siden (F5). Denne forhåndsvisning bruger kun mønsterbaserede filtre med standardindstillinger."
+  },
+  "degradedService": {
+    "message": "Kunne ikke ringe til registreringstjenesten ($p1$). Bruger kun mønster (regel) filtre.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Modellen til registrering af navn/adresse er ikke tilgængelig. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Maskeret tekst kopieret til udklipsholderen. Chatboksen indeholder stadig den originale tekst, og INTET blev sendt. Klik på chatboksen, tryk på Ctrl+A og derefter Ctrl+V, og send derefter."
+  },
+  "abortReplaceFail": {
+    "message": "Chatsiden lader ikke input erstattes med den maskerede tekst, så INTET blev sendt. Den maskerede tekst blev kopieret til udklipsholderen: indsæt den (Ctrl+V) og send."
+  },
+  "abortOverwritten": {
+    "message": "Indtastningen blev overskrevet af chatsiden inden afsendelsen, så INTET blev sendt. Den maskerede tekst blev kopieret til udklipsholderen."
+  },
+  "abortCheckFail": {
+    "message": "Kunne ikke kontrollere indholdet, så INTET blev sendt. Prøv at sende igen, eller kopier teksten og send den selv, hvis det er nødvendigt."
+  }
+}

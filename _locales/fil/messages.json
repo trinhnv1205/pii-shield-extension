@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "I-mask ang PII nang lokal bago ipadala ang text sa AI chatbots (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Mga Setting"
+  },
+  "typesTitle": {
+    "message": "Mga uri ng impormasyong itatakip"
+  },
+  "typesHint": {
+    "message": "I-off ang isang uri at hindi na ito ma-detect o ma-maskara."
+  },
+  "allowTitle": {
+    "message": "Allowlist — palaging huwag pansinin"
+  },
+  "allowHint": {
+    "message": "Isang keyword bawat linya (o pinaghihiwalay ng mga kuwit). Ang tekstong naglalaman ng isang keyword ay hindi naka-mask sa mga span na naglalaman nito."
+  },
+  "allowPh": {
+    "message": "hal. company-name@example.com"
+  },
+  "denyTitle": {
+    "message": "Denylist — laging naka-mask (CUSTOM type)"
+  },
+  "denyHint": {
+    "message": "Isang keyword bawat linya (o pinaghihiwalay ng mga kuwit). Ang bawat paglitaw ng isang keyword ay naka-mask anuman ang iba pang mga detector."
+  },
+  "denyPh": {
+    "message": "hal. John Smith"
+  },
+  "learnTitle": {
+    "message": "Matuto mula sa isang sample ng teksto"
+  },
+  "learnHint": {
+    "message": "Magdikit ng sipi na may sensitibong impormasyon. Hinahanap ng extension ang mga value at nagmumungkahi ng mga panuntunan para i-mask ang mga ito sa susunod na pagkakataon. Ang tekstong ito ay hindi nai-save."
+  },
+  "learnSamplePh": {
+    "message": "hal. Makipag-ugnayan sa john.smith@example.com, ID ng empleyado EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Iba pang mga value na hindi nakikilala ng tool sa sarili nitong (mga pangalan, empleyado ID...), isang value bawat linya."
+  },
+  "learnExtraPh": {
+    "message": "hal.\nJohn Smith\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Pag-aralan"
+  },
+  "learnAdd": {
+    "message": "Idagdag sa listahan"
+  },
+  "learnedTitle": {
+    "message": "Mga natutunang pattern"
+  },
+  "learnedHint": {
+    "message": "Ang mga patakaran na natutunan sa ngayon. I-click ang \"Tanggalin\" upang alisin ang isang panuntunan."
+  },
+  "save": {
+    "message": "I-save ang mga setting"
+  },
+  "optNote": {
+    "message": "Tanging ang mga setting sa pahinang ito ay nakaimbak sa browser. Ang tina-type mo sa chat box at ang placeholder na pagmamapa ay hindi kailanman iniimbak."
+  },
+  "statusSaved": {
+    "message": "Na-save ang mga setting."
+  },
+  "statusSaveFail": {
+    "message": "Hindi ma-save ang mga setting. Pakisubukang muli."
+  },
+  "keywordPrefix": {
+    "message": "keyword: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Walang nakitang mga value para matutunan. Subukang magdagdag ng mga halaga sa kahon na \"Iba pang mga halaga.\""
+  },
+  "thChoose": {
+    "message": "Pumili"
+  },
+  "thType": {
+    "message": "Uri"
+  },
+  "thValue": {
+    "message": "Halaga"
+  },
+  "thRule": {
+    "message": "Iminungkahing tuntunin"
+  },
+  "thMatches": {
+    "message": "Mga tugma sa sample"
+  },
+  "learnBroad": {
+    "message": "Ang pattern na ito ay tumutugma nang higit sa $p1$ beses at maaaring masyadong malawak.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Nakakita ng $p1$ na halaga.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Nagdagdag ng $p1$ mga panuntunan at $p2$ (na) keyword.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Hindi maidagdag ang mga panuntunan. Pakisubukang muli."
+  },
+  "learnedEmpty": {
+    "message": "Wala pang natutunang pattern."
+  },
+  "btnDelete": {
+    "message": "Tanggalin"
+  },
+  "statusDeleted": {
+    "message": "Tinanggal ang pattern."
+  },
+  "statusDeleteFail": {
+    "message": "Hindi matanggal ang pattern. Pakisubukang muli."
+  },
+  "type_EMAIL": {
+    "message": "Email"
+  },
+  "type_PHONE": {
+    "message": "Telepono (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "Pambansang ID card (CCCD)"
+  },
+  "type_CMND": {
+    "message": "Lumang ID card (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bank card (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Account / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API key / token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Pangalan ng tao (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Address (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID number (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Pananalapi (FINANCIAL)"
+  },
+  "type_ORG": {
+    "message": "Organisasyon (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Username (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Petsa ng kapanganakan (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Lihim / susi (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Magsimula"
+  },
+  "obHero": {
+    "message": "Panatilihing nakatago ang iyong pribadong impormasyon kapag nagtatanong sa AI"
+  },
+  "obLead": {
+    "message": "Ang mga numero ng telepono, email, numero ng card... ay ipinagpapalit para sa mga placeholder bago ipadala. Hindi kailanman nakikita ng AI ang mga tunay na halaga, at binabasa mo pa rin ang buong sagot."
+  },
+  "obFlowTitle": {
+    "message": "Tingnan ang isang halimbawa"
+  },
+  "obCard1Title": {
+    "message": "Sumulat ka"
+  },
+  "obCard1Hint": {
+    "message": "Nagta-type ka gaya ng dati, kasama ang mga pribadong detalye."
+  },
+  "obCard2Title": {
+    "message": "Nakikita lang ito ng AI"
+  },
+  "obCard2Hint": {
+    "message": "Ang tunay na impormasyon ay pinapalitan ng mga placeholder."
+  },
+  "obCard3Title": {
+    "message": "Binasa mo ito pabalik"
+  },
+  "obCard3Hint": {
+    "message": "Sa iyong device, ang mga placeholder ay ibinalik sa totoong impormasyon."
+  },
+  "obFlowNote": {
+    "message": "Ang mga naka-highlight na bahagi ay ang pribadong impormasyon na naka-mask. Kailangan ng mga pangalan at address ang modelo ng AI, kaya maaaring hindi ma-highlight ang mga ito dito."
+  },
+  "obStepsTitle": {
+    "message": "Paano ito gumagana?"
+  },
+  "obStep1": {
+    "message": "Sumulat gaya ng dati."
+  },
+  "obStep1Sub": {
+    "message": "Walang ibang gagawin."
+  },
+  "obStep2": {
+    "message": "Pindutin ang ipadala, i-preview."
+  },
+  "obStep2Sub": {
+    "message": "Ipinapakita ng extension kung ano ang itatakpan."
+  },
+  "obStep3": {
+    "message": "Piliin kung paano ipadala."
+  },
+  "obStep3Sub": {
+    "message": "I-click ang text para kopyahin ang masked na bersyon, o i-click ang \"Kopyahin ang masked text\" at i-paste ito sa chat box."
+  },
+  "obTryTitle": {
+    "message": "Subukan ang iyong sariling pangungusap"
+  },
+  "obTryHint": {
+    "message": "Mag-type ng pangungusap. Ang tekstong ito ay hindi nai-save."
+  },
+  "obTryPh": {
+    "message": "hal. Ang aking numero ay 0912 345 678, ang aking email ay me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Buksan ang mga setting"
+  },
+  "obPrivacy": {
+    "message": "Pinoproseso ang lahat sa iyong device. Walang ipinapadala."
+  },
+  "obReplyEmail": {
+    "message": "email $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "numero $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": "at"
+  },
+  "obReplyWith": {
+    "message": "salamat po! Napansin ko ang $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "salamat po! Napansin ko ang impormasyong ipinadala mo."
+  },
+  "obNoPii": {
+    "message": "Walang nakitang pribadong impormasyon. Maaari kang magpadala ng normal."
+  },
+  "obMasked": {
+    "message": "Naka-mask na $p1$ piraso ng pribadong impormasyon. Hindi sila makikita ng AI.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Preview ng masked text"
+  },
+  "modalCopyHint": {
+    "message": "I-click ang text para kopyahin ang buong naka-mask na bersyon"
+  },
+  "modalCopied": {
+    "message": "Nakopya ang naka-mask na text sa clipboard. Walang ipinadala mula sa chat box."
+  },
+  "modalCopyFail": {
+    "message": "Hindi makopya. Mangyaring piliin at kopyahin nang manu-mano."
+  },
+  "modalCopyBtn": {
+    "message": "Kopyahin ang naka-mask na teksto"
+  },
+  "modalCancel": {
+    "message": "Kanselahin"
+  },
+  "modalSendOriginal": {
+    "message": "Ipadala ang orihinal"
+  },
+  "modalSendMasked": {
+    "message": "Magpadala ng nakamaskara"
+  },
+  "degradedReloaded": {
+    "message": "Kaka-reload lang ng extension, kaya nawalan ng koneksyon ang page na ito — paki-reload ang page (F5). Gumagamit lang ang preview na ito ng mga filter na nakabatay sa pattern na may mga default na setting."
+  },
+  "degradedService": {
+    "message": "Hindi matawagan ang serbisyo ng pagtuklas ($p1$). Gumagamit lamang ng mga pattern (panuntunan) na mga filter.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Ang modelo ng pagtukoy ng pangalan/address ay hindi available. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Nakopya ang naka-mask na text sa clipboard. Hawak pa rin ng chat box ang orihinal na text at WALANG naipadala. I-click ang chat box, pindutin ang Ctrl+A pagkatapos Ctrl+V, pagkatapos ay ipadala."
+  },
+  "abortReplaceFail": {
+    "message": "Ang pahina ng chat ay hindi nagpapahintulot sa input na mapalitan ng naka-mask na teksto, kaya WALANG ipinadala. Ang naka-mask na teksto ay kinopya sa clipboard: i-paste ito (Ctrl+V) at ipadala."
+  },
+  "abortOverwritten": {
+    "message": "Ang input ay na-overwrite ng chat page bago ipadala, kaya WALANG naipadala. Ang naka-mask na teksto ay kinopya sa clipboard."
+  },
+  "abortCheckFail": {
+    "message": "Hindi masuri ang nilalaman, kaya WALANG ipinadala. Subukang ipadala muli, o kopyahin ang teksto at ipadala ito sa iyong sarili kung kinakailangan."
+  }
+}

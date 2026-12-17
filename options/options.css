@@ -1,78 +1,306 @@
+/* Options page — Material Design 3 color roles, light by default and dark
+   when the browser/OS asks for it. No external fonts or icon fonts. */
+
+:root {
+  color-scheme: light dark;
+  --primary: #0b57d0;
+  --on-primary: #ffffff;
+  --primary-container: #d3e3fd;
+  --surface: #f8fafd;
+  --surface-container: #ffffff;
+  --surface-container-highest: #e1e3e1;
+  --on-surface: #1f1f1f;
+  --on-surface-variant: #444746;
+  --outline: #747775;
+  --outline-variant: #c4c7c5;
+  --focus-ring: #0b57d0;
+  --success: #146c2e;
+  --error: #b3261e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #a8c7fa;
+    --on-primary: #062e6f;
+    --primary-container: #0842a0;
+    --surface: #131314;
+    --surface-container: #1e1f20;
+    --surface-container-highest: #3c3e41;
+    --on-surface: #e3e3e3;
+    --on-surface-variant: #c4c7c5;
+    --outline: #8e918f;
+    --outline-variant: #444746;
+    --focus-ring: #a8c7fa;
+    --success: #6dd58c;
+    --error: #f2b8b5;
+  }
+}
+
+* { box-sizing: border-box; }
+
 body {
-  font-family: sans-serif;
   margin: 0;
-  padding: 24px;
-  color: #111827;
-  background: #f9fafb;
+  padding: 24px 16px;
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: "Google Sans", Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
 }
 
 main {
-  max-width: 640px;
+  max-width: 680px;
   margin: 0 auto;
-  background: #fff;
-  border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  padding: 8px 24px 24px;
+  background: var(--surface-container);
+  border-radius: 28px;
+  padding: 32px 32px 28px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 2px 6px 2px rgba(0, 0, 0, 0.15);
 }
 
 h1 {
-  font-size: 20px;
-  margin: 16px 0 8px;
+  margin: 0 0 4px;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 400;
 }
 
 h2 {
-  font-size: 15px;
-  margin: 22px 0 6px;
+  margin: 28px 0 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
 }
 
 .hint {
+  margin: 0 0 12px;
   font-size: 13px;
-  color: #6b7280;
-  margin: 4px 0 10px;
+  line-height: 18px;
+  color: var(--on-surface-variant);
 }
 
+/* Switches: native checkboxes restyled as M3 switches (keeps keyboard + a11y). */
 #type-toggles {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 6px 20px;
+  gap: 4px 24px;
 }
 
 #type-toggles label {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 40px;
   font-size: 14px;
   cursor: pointer;
 }
 
+input.switch {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  position: relative;
+  width: 52px;
+  height: 32px;
+  margin: 0;
+  border: 2px solid var(--outline);
+  border-radius: 16px;
+  background: var(--surface-container-highest);
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+input.switch::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--outline);
+  transform: translateY(-50%);
+  transition: left 150ms ease, width 150ms ease, height 150ms ease, background-color 150ms ease;
+}
+
+input.switch:checked {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+input.switch:checked::before {
+  left: 24px;
+  width: 24px;
+  height: 24px;
+  background: var(--on-primary);
+}
+
+input.switch:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Outlined text fields. */
 textarea {
+  display: block;
   width: 100%;
-  box-sizing: border-box;
-  border: 1px solid #d1d5db;
-  border-radius: 8px;
-  padding: 8px 10px;
-  font-family: ui-monospace, monospace;
-  font-size: 13px;
+  min-height: 112px;
+  resize: vertical;
+  padding: 12px 14px;
+  border: 1px solid var(--outline);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--on-surface);
+  font: 13px/20px ui-monospace, "Roboto Mono", Consolas, monospace;
+}
+
+textarea::placeholder {
+  color: var(--on-surface-variant);
+  opacity: 0.8;
+}
+
+textarea:hover { border-color: var(--on-surface); }
+
+textarea:focus {
+  outline: none;
+  border: 2px solid var(--primary);
+  padding: 11px 13px;
 }
 
 .actions {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-top: 22px;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
 }
 
+/* Filled pill button (M3 "filled" button, 40px tall). */
 #save {
+  height: 40px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font: inherit;
   font-size: 14px;
-  padding: 9px 18px;
-  border-radius: 8px;
-  border: 1px solid #111827;
-  background: #111827;
-  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: box-shadow 120ms ease;
+}
+
+#save:hover { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 3px 1px rgba(0, 0, 0, 0.15); }
+#save:disabled { opacity: 0.6; cursor: progress; box-shadow: none; }
+
+#status {
+  min-height: 20px;
+  font-size: 13px;
+  color: var(--success);
+}
+
+#status.error { color: var(--error); }
+
+.note {
+  margin: 24px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--outline-variant);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--on-surface-variant);
+}
+
+@media (max-width: 520px) {
+  main { padding: 24px 20px; border-radius: 20px; }
+  #type-toggles { grid-template-columns: 1fr; }
+}
+
+/* Learn-from-sample section. */
+#save:disabled,
+#learn-add:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button.outlined {
+  height: 40px;
+  padding: 0 20px;
+  border: 1px solid var(--outline);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
   cursor: pointer;
 }
 
-#status {
+#learn-add {
+  height: 40px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#learn-results table {
+  width: 100%;
+  border-collapse: collapse;
   font-size: 13px;
-  color: #047857;
+  margin-top: 12px;
+}
+
+#learn-results th,
+#learn-results td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid var(--outline-variant);
+  vertical-align: top;
+}
+
+#learn-results code,
+#learned-list code {
+  font: 12px/18px ui-monospace, "Roboto Mono", Consolas, monospace;
+  word-break: break-all;
+}
+
+.learn-warning {
+  color: var(--error);
+  font-size: 12px;
+}
+
+#learned-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+#learned-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+#learned-list button {
+  height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--outline);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--error);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
 }

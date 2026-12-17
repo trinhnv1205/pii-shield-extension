@@ -1,0 +1,190 @@
+/* Onboarding page. Colors come from shared/theme.css (Material 3 roles). */
+
+main {
+  max-width: 880px;
+  margin: 32px auto;
+  padding: 40px 36px;
+  background: var(--surface-container);
+  border-radius: 28px;
+  box-shadow: var(--shadow-1);
+}
+
+section { margin-top: 40px; }
+
+h1 { margin: 12px 0 10px; font-size: 30px; line-height: 38px; font-weight: 400; }
+h2 { margin: 0 0 16px; font-size: 20px; line-height: 28px; font-weight: 500; }
+h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
+
+.hero { text-align: center; }
+.logo { border-radius: 20px; }
+.lead {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--on-surface-variant);
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--on-surface-variant);
+}
+
+/* The three-step flow. */
+.flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.card {
+  position: relative;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--surface-container-low);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.arrow {
+  align-self: center;
+  font-size: 22px;
+  color: var(--on-surface-variant);
+}
+
+.preview {
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface-container);
+  color: var(--on-surface);
+  font-size: 14px;
+  line-height: 22px;
+  flex: 1;
+}
+
+.pii-mark {
+  border-radius: 6px;
+  padding: 1px 4px;
+  font-weight: 500;
+}
+
+.note-inline {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--on-surface-variant);
+}
+
+/* Three simple steps. */
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  counter-reset: step;
+}
+
+.steps li {
+  counter-increment: step;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--surface-container-low);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.steps li::before {
+  content: counter(step);
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  text-align: center;
+  line-height: 24px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.steps span { color: var(--on-surface-variant); }
+
+/* Try-it box. */
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--outline);
+  border-radius: 14px;
+  background: transparent;
+  color: var(--on-surface);
+  font: 15px/22px "Google Sans", Roboto, system-ui, sans-serif;
+  resize: vertical;
+}
+
+.try-result {
+  min-height: 22px;
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.try-result strong { font-weight: 500; }
+
+/* Footer. */
+.actions {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+button.filled {
+  height: 44px;
+  padding: 0 28px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.privacy {
+  margin: 0;
+  font-size: 13px;
+  color: var(--on-surface-variant);
+}
+
+@media (max-width: 720px) {
+  main { padding: 28px 20px; border-radius: 20px; }
+  .flow { grid-template-columns: 1fr; }
+  .arrow { transform: rotate(90deg); justify-self: center; }
+}

@@ -27,6 +27,14 @@ describe('getSiteAdapter', () => {
   });
 });
 
+describe('responseSelectors (restore filter)', () => {
+  test('are assistant-only — never the generic per-turn wrappers that also match user messages', () => {
+    assert.deepEqual(getSiteAdapter('chatgpt.com').responseSelectors, ['[data-message-author-role="assistant"]']);
+    assert.deepEqual(getSiteAdapter('claude.ai').responseSelectors, ['.standard-markdown']);
+    assert.deepEqual(getSiteAdapter('gemini.google.com').responseSelectors, ['message-content', 'model-response']);
+  });
+});
+
 describe('findEditor', () => {
   test('prefers the site-specific selector over generic fallbacks', () => {
     const specific = { id: 'specific' };

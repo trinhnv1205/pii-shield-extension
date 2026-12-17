@@ -25,6 +25,7 @@ describe('normalizeSettings / parseKeywordList', () => {
       enabled: DEFAULT_SETTINGS.enabled,
       allowlist: [],
       denylist: [],
+      patterns: [],
     });
     assert.equal(Object.keys(DEFAULT_SETTINGS.enabled).length, SETTING_TYPES.length);
   });
@@ -84,6 +85,22 @@ describe('findKeywordSpans', () => {
     const spans = findKeywordSpans('An an AN', ['an']);
     assert.deepEqual(spans.map((s) => s.start), [0, 3, 6]);
     assert.ok(spans.every((s) => s.type === 'CUSTOM'));
+  });
+
+  test('offsets stay exact when case folding changes length (İ)', () => {
+    // 'İ'.toLowerCase() is two code units; indexing a lowercased copy of the
+    // text would shift the span and mask the wrong slice.
+    const text = 'İSTANBUL liên hệ an.nguyen@example.com!';
+    const spans = findKeywordSpans(text, ['an.nguyen@example.com']);
+    assert.equal(spans.length, 1);
+    assert.equal(text.slice(spans[0].start, spans[0].end), 'an.nguyen@example.com');
+    assert.equal(spans[0].text, 'an.nguyen@example.com');
+  });
+
+  test('finds overlapping occurrences and treats regex chars literally', () => {
+    const spans = findKeywordSpans('aaaa a+b', ['aa', 'a+b']);
+    assert.deepEqual(spans.map((s) => s.start), [0, 1, 2, 5]);
+    assert.equal('aaaa a+b'.slice(spans[3].start, spans[3].end), 'a+b');
   });
 });
 

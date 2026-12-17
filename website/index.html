@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PII Shield – Mask Personal Info in AI Chats | ChatGPT, Claude, Gemini</title>
+<meta name="description" content="PII Shield detects emails, phone numbers, ID numbers, cards, API keys, names and addresses locally in your browser and masks them before you send a message to ChatGPT, Claude or Gemini.">
+<link rel="icon" href="assets/icon-128.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <img src="assets/icon-128.png" alt="PII Shield icon">
+    <span class="brand">PII Shield <small>· Mask Personal Info in AI Chats</small></span>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#how">How it works</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <img class="logo" src="assets/icon-128.png" alt="PII Shield icon">
+    <h1>Mask Personal Info in AI Chats</h1>
+    <p class="lede"><strong>Ask AI anything. Send it nothing personal.</strong></p>
+    <p class="lede">PII Shield spots emails, phone numbers, ID numbers, bank cards, API keys, names and addresses in your message — and masks them before they leave your browser. The AI only ever sees placeholders like <code>[EMAIL_1]</code>; you still read the full reply.</p>
+    <a class="btn" href="#install">Get PII Shield</a>
+    <a class="btn ghost" href="#how">See how it works</a>
+  </div>
+
+  <section class="block" id="features">
+    <h2>Features</h2>
+    <p class="sub">Two local detection layers — fast format rules plus an on-device AI model. No server in between.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Detects the formats that leak</h3>
+        <ul>
+          <li>Email addresses</li>
+          <li>Vietnamese phone numbers (+84 forms included)</li>
+          <li>CCCD (12-digit) and CMND (9-digit) — including grouped forms</li>
+          <li>Payment cards (Luhn-checked) and IBAN (mod-97 checked)</li>
+          <li>API keys &amp; tokens (AWS, GitHub, OpenAI-style, private-key blocks)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Understands context, too</h3>
+        <p>An on-device model (<code>newmean-ai/pii-small</code>, ~7 MB, downloaded once and SHA-256 verified) catches what regexes can’t: person names, addresses, organizations, usernames, dates of birth and secrets hidden in natural language — in Vietnamese and English.</p>
+      </div>
+      <div class="card">
+        <h3>Preview before you send</h3>
+        <p>Pressing Enter or Send first opens a preview with every masked item highlighted. Send the masked version, copy it, send the original, or cancel — you stay in control. On Gemini the masked text is placed through the editor itself, so what you see is what is sent.</p>
+      </div>
+      <div class="card">
+        <h3>Replies read naturally</h3>
+        <p>When the AI mentions <code>[EMAIL_1]</code>, it is rewritten back to the real value on your screen only — display-local, nothing additional is sent. Your own sent bubbles keep showing exactly what was sent.</p>
+      </div>
+      <div class="card">
+        <h3>Your rules, your words</h3>
+        <p>Turn any information type on or off, allowlist terms that should never be masked, denylist terms that must always be masked, and learn patterns from an example (employee IDs, internal codes) with one click.</p>
+      </div>
+      <div class="card">
+        <h3>Private by design</h3>
+        <ul>
+          <li>All processing on your device</li>
+          <li>Chat text and mappings are never stored or transmitted</li>
+          <li>One-time model download from Hugging Face, then fully offline</li>
+          <li>No accounts, analytics, ads, or tracking</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="screenshots">
+    <h2>Screenshots</h2>
+    <p class="sub">The extension’s own UI, exactly as users see it.</p>
+    <div class="shots">
+      <figure>
+        <img src="assets/screenshot-2-before-after.png" alt="Before and after: a message with personal details masked">
+        <figcaption>Before and after — the AI only sees placeholders.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/screenshot-3-preview.png" alt="Preview dialog highlighting every masked item before sending">
+        <figcaption>Preview every masked item before you send.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/screenshot-4-options.png" alt="Settings page with per-type toggles and allow/deny lists">
+        <figcaption>Fine-tune types, allowlists and learned patterns.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <h2>How it works</h2>
+    <p class="sub">Three steps, all on your machine.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Write as usual</h3>
+        <p>On ChatGPT, Claude or Gemini, type your message normally — personal details included.</p>
+      </div>
+      <div class="step">
+        <h3>Review the masked preview</h3>
+        <p>Pressing Enter or Send pauses and shows exactly what will leave your browser, with each item color-coded by type.</p>
+      </div>
+      <div class="step">
+        <h3>Send masked, read full</h3>
+        <p>The chat receives <mark class="pii">[PHONE_1]</mark> instead of your number. When the reply mentions it, you see the real value again — locally.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="callout">
+      <span class="tick">✓</span>
+      <p><strong>100% local processing.</strong> Detection runs in your browser (rules + a verified on-device model). The only network traffic is a one-time download of that model from Hugging Face on first use — no chat content is ever uploaded. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="block" id="install">
+    <h2>Install</h2>
+    <p class="sub">Works on ChatGPT (chatgpt.com), Claude (claude.ai) and Gemini (gemini.google.com).</p>
+    <div class="card">
+      <h3>Chrome</h3>
+      <p>Install from the Chrome Web Store (see the store listing), or load it unpacked: open <code>chrome://extensions</code>, enable Developer mode, click “Load unpacked” and select the extension folder. Then open a supported chat — the first message you send with personal information will download the detection model once (a few seconds), after which everything runs offline.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <span>© 2026 trinhnv1205 · PII Shield is unofficial and not affiliated with OpenAI, Anthropic, or Google. ChatGPT, Claude and Gemini are trademarks of their respective owners.</span>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://github.com/trinhnv1205/pii-shield-extension" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

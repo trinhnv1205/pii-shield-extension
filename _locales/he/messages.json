@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Mask Personal Info in AI Chats"
+  },
+  "extDesc": {
+    "message": "מסכה PII מקומית לפני שליחת טקסט לצ'אטבוטים של AI (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield - הגדרות"
+  },
+  "typesTitle": {
+    "message": "סוגי מידע למסכה"
+  },
+  "typesHint": {
+    "message": "כבה סוג והוא לא יזוהה או יסווה יותר."
+  },
+  "allowTitle": {
+    "message": "רשימת ההיתרים - תמיד התעלם"
+  },
+  "allowHint": {
+    "message": "מילת מפתח אחת בכל שורה (או מופרדת בפסיקים). טקסט המכיל מילת מפתח אינו מוסווה בטווחים המכילים אותה."
+  },
+  "allowPh": {
+    "message": "לְמָשָׁל company-name@example.com"
+  },
+  "denyTitle": {
+    "message": "דניליסט - תמיד מסכה (סוג מותאם אישית)"
+  },
+  "denyHint": {
+    "message": "מילת מפתח אחת בכל שורה (או מופרדת בפסיקים). כל מופע של מילת מפתח מוסווה ללא קשר לגלאים האחרים."
+  },
+  "denyPh": {
+    "message": "לְמָשָׁל ג'ון סמית'"
+  },
+  "learnTitle": {
+    "message": "למד מדגימת טקסט"
+  },
+  "learnHint": {
+    "message": "הדבק קטע עם מידע רגיש. התוסף מוצא את הערכים ומציע כללים כדי להסוות אותם בפעם הבאה. הטקסט הזה לא נשמר."
+  },
+  "learnSamplePh": {
+    "message": "לְמָשָׁל צור קשר עם john.smith@example.com, מזהה עובד EMP-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "ערכים נוספים שהכלי לא מזהה בפני עצמו (שמות, מזהי עובדים...), ערך אחד בכל שורה."
+  },
+  "learnExtraPh": {
+    "message": "לְמָשָׁל\nג'ון סמית'\nEMP-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "לְנַתֵחַ"
+  },
+  "learnAdd": {
+    "message": "הוסף לרשימה"
+  },
+  "learnedTitle": {
+    "message": "דפוסים למדו"
+  },
+  "learnedHint": {
+    "message": "הכללים שנלמדו עד כה. לחץ על \"מחק\" כדי להסיר כלל."
+  },
+  "save": {
+    "message": "שמור הגדרות"
+  },
+  "optNote": {
+    "message": "רק ההגדרות בדף זה מאוחסנות בדפדפן. מה שאתה מקליד בתיבת הצ'אט ומיפוי מציין המיקום לעולם לא מאוחסנים."
+  },
+  "statusSaved": {
+    "message": "ההגדרות נשמרו."
+  },
+  "statusSaveFail": {
+    "message": "לא ניתן לשמור הגדרות. אנא נסה שוב."
+  },
+  "keywordPrefix": {
+    "message": "מילת מפתח: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "לא נמצאו ערכים ללמוד. נסה להוסיף ערכים לתיבה \"ערכים אחרים\"."
+  },
+  "thChoose": {
+    "message": "לִבחוֹר"
+  },
+  "thType": {
+    "message": "סוּג"
+  },
+  "thValue": {
+    "message": "עֵרֶך"
+  },
+  "thRule": {
+    "message": "כלל מוצע"
+  },
+  "thMatches": {
+    "message": "התאמות בדוגמה"
+  },
+  "learnBroad": {
+    "message": "דפוס זה תואם יותר מ-$p1$ פעמים וייתכן שהוא רחב מדי.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "נמצאו $p1$ ערכים.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "נוספו $p1$ כללים ו-$p2$ מילות מפתח.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "לא ניתן להוסיף את הכללים. אנא נסה שוב."
+  },
+  "learnedEmpty": {
+    "message": "אין עדיין דפוסים נלמדים."
+  },
+  "btnDelete": {
+    "message": "לִמְחוֹק"
+  },
+  "statusDeleted": {
+    "message": "התבנית נמחקה."
+  },
+  "statusDeleteFail": {
+    "message": "לא ניתן למחוק את התבנית. אנא נסה שוב."
+  },
+  "type_EMAIL": {
+    "message": "אֶלֶקטרוֹנִי"
+  },
+  "type_PHONE": {
+    "message": "טלפון (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "תעודת זהות לאומית (CCCD)"
+  },
+  "type_CMND": {
+    "message": "תעודת זהות ישנה (CMND)"
+  },
+  "type_CARD": {
+    "message": "Bank card (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Account / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API key / token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Person name (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Address (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "ID number (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Financial (FINANCIAL)"
+  },
+  "type_ORG": {
+    "message": "Organization (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Username (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Link (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Date of birth (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Secret / key (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Get started"
+  },
+  "obHero": {
+    "message": "Keep your private info hidden when asking AI"
+  },
+  "obLead": {
+    "message": "Phone numbers, emails, card numbers… are swapped for placeholders before sending. The AI never sees the real values, and you still read the full answer."
+  },
+  "obFlowTitle": {
+    "message": "See an example"
+  },
+  "obCard1Title": {
+    "message": "You write"
+  },
+  "obCard1Hint": {
+    "message": "You type as usual, including private details."
+  },
+  "obCard2Title": {
+    "message": "The AI only sees this"
+  },
+  "obCard2Hint": {
+    "message": "Real information is replaced with placeholders."
+  },
+  "obCard3Title": {
+    "message": "You read it back"
+  },
+  "obCard3Hint": {
+    "message": "On your device, placeholders are turned back into the real information."
+  },
+  "obFlowNote": {
+    "message": "Highlighted parts are the private information being masked. Names and addresses need the AI model, so they may not be highlighted here."
+  },
+  "obStepsTitle": {
+    "message": "How does it work?"
+  },
+  "obStep1": {
+    "message": "Write as usual."
+  },
+  "obStep1Sub": {
+    "message": "Nothing else to do."
+  },
+  "obStep2": {
+    "message": "Press send, preview."
+  },
+  "obStep2Sub": {
+    "message": "The extension shows what will be masked."
+  },
+  "obStep3": {
+    "message": "Choose how to send."
+  },
+  "obStep3Sub": {
+    "message": "Click the text to copy the masked version, or click \"Copy masked text\" and paste it into the chat box."
+  },
+  "obTryTitle": {
+    "message": "Try your own sentence"
+  },
+  "obTryHint": {
+    "message": "Type a sentence. This text is not saved."
+  },
+  "obTryPh": {
+    "message": "e.g. My number is 0912 345 678, my email is me@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Open settings"
+  },
+  "obPrivacy": {
+    "message": "Everything is processed on your device. Nothing is sent out."
+  },
+  "obReplyEmail": {
+    "message": "email $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "number $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": " and "
+  },
+  "obReplyWith": {
+    "message": "Thank you! I have noted $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Thank you! I have noted the information you sent."
+  },
+  "obNoPii": {
+    "message": "No private information found. You can send normally."
+  },
+  "obMasked": {
+    "message": "Masked $p1$ pieces of private information. The AI will not see them.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Preview of masked text"
+  },
+  "modalCopyHint": {
+    "message": "Click the text to copy the whole masked version"
+  },
+  "modalCopied": {
+    "message": "Masked text copied to the clipboard. Nothing was sent from the chat box."
+  },
+  "modalCopyFail": {
+    "message": "Could not copy. Please select and copy manually."
+  },
+  "modalCopyBtn": {
+    "message": "Copy masked text"
+  },
+  "modalCancel": {
+    "message": "Cancel"
+  },
+  "modalSendOriginal": {
+    "message": "Send original"
+  },
+  "modalSendMasked": {
+    "message": "Send masked"
+  },
+  "degradedReloaded": {
+    "message": "The extension was just reloaded, so this page lost its connection — please reload the page (F5). This preview only uses pattern-based filters with default settings."
+  },
+  "degradedService": {
+    "message": "Could not call the detection service ($p1$). Using only pattern (rule) filters.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "The name/address detection model is not available. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Masked text copied to the clipboard. The chat box still holds the original text and NOTHING was sent. Click the chat box, press Ctrl+A then Ctrl+V, then send."
+  },
+  "abortReplaceFail": {
+    "message": "The chat page does not let the input be replaced with the masked text, so NOTHING was sent. The masked text was copied to the clipboard: paste it (Ctrl+V) and send."
+  },
+  "abortOverwritten": {
+    "message": "The input was overwritten by the chat page before sending, so NOTHING was sent. The masked text was copied to the clipboard."
+  },
+  "abortCheckFail": {
+    "message": "Could not check the content, so NOTHING was sent. Try sending again, or copy the text and send it yourself if needed."
+  }
+}

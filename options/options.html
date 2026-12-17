@@ -1,24 +1,26 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PII Shield — Cài đặt</title>
+    <meta name="color-scheme" content="light dark" />
+    <title>PII Shield — Settings</title>
+    <link rel="icon" href="../icons/icon-48.png" />
     <link rel="stylesheet" href="options.css" />
   </head>
   <body>
     <main>
-      <h1>PII Shield — Cài đặt</h1>
+      <h1 data-i18n="optTitle">PII Shield — Cài đặt</h1>
 
       <section>
-        <h2>Loại thông tin cần che</h2>
-        <p class="hint">Tắt một loại thì loại đó sẽ không bị phát hiện/che nữa.</p>
-        <div id="type-toggles"></div>
+        <h2 id="types-title" data-i18n="typesTitle">Loại thông tin cần che</h2>
+        <p class="hint" id="types-hint" data-i18n="typesHint">Tắt một loại thì loại đó sẽ không bị phát hiện/che nữa.</p>
+        <div id="type-toggles" role="group" aria-labelledby="types-title" aria-describedby="types-hint"></div>
       </section>
 
       <section>
-        <h2>Allowlist — luôn bỏ qua</h2>
-        <p class="hint">
+        <h2 id="allow-title" data-i18n="allowTitle">Allowlist — luôn bỏ qua</h2>
+        <p class="hint" id="allow-hint" data-i18n="allowHint">
           Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Đoạn văn chứa
           từ khóa sẽ không bị che ở các span chứa từ khóa đó.
         </p>
@@ -26,13 +28,15 @@
           id="allowlist"
           rows="5"
           spellcheck="false"
-          placeholder="ví dụ: ten-cong-ty@example.com"
+          aria-labelledby="allow-title"
+          aria-describedby="allow-hint"
+          placeholder="ví dụ: ten-cong-ty@example.com" data-i18n-placeholder="allowPh"
         ></textarea>
       </section>
 
       <section>
-        <h2>Denylist — luôn che (loại CUSTOM)</h2>
-        <p class="hint">
+        <h2 id="deny-title" data-i18n="denyTitle">Denylist — luôn che (loại CUSTOM)</h2>
+        <p class="hint" id="deny-hint" data-i18n="denyHint">
           Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Mọi chỗ xuất
           hiện của từ khóa đều bị che bất kể các bộ phát hiện khác.
         </p>
@@ -40,16 +44,57 @@
           id="denylist"
           rows="5"
           spellcheck="false"
-          placeholder="ví dụ: Nguyễn Văn An"
+          aria-labelledby="deny-title"
+          aria-describedby="deny-hint"
+          placeholder="ví dụ: Nguyễn Văn An" data-i18n-placeholder="denyPh"
         ></textarea>
       </section>
 
+      <section>
+        <h2 id="learn-title" data-i18n="learnTitle">Học từ mẫu văn bản</h2>
+        <p class="hint" id="learn-hint" data-i18n="learnHint">
+          Dán một đoạn có thông tin nhạy cảm. Extension tìm các giá trị và đề xuất
+          quy tắc để che những lần sau. Đoạn này không được lưu lại.
+        </p>
+        <textarea
+          id="learn-sample"
+          rows="4"
+          spellcheck="false"
+          aria-labelledby="learn-title"
+          aria-describedby="learn-hint"
+          placeholder="ví dụ: Liên hệ an.nguyen@example.com, mã NV-2024-0012" data-i18n-placeholder="learnSamplePh"
+        ></textarea>
+        <p class="hint" id="learn-extra-hint" data-i18n="learnExtraHint">
+          Giá trị khác mà máy không tự nhận ra (tên, mã nhân viên...), mỗi dòng một giá trị.
+        </p>
+        <textarea
+          id="learn-extra"
+          rows="3"
+          spellcheck="false"
+          aria-describedby="learn-extra-hint"
+          placeholder="ví dụ:&#10;Nguyễn Văn An&#10;NV-2024-0012" data-i18n-placeholder="learnExtraPh"
+        ></textarea>
+        <div class="actions">
+          <button id="learn-analyze" type="button" class="outlined" data-i18n="learnAnalyze">Phân tích</button>
+        </div>
+        <div id="learn-results" aria-live="polite"></div>
+        <div class="actions">
+          <button id="learn-add" type="button" disabled data-i18n="learnAdd">Thêm vào danh sách</button>
+        </div>
+      </section>
+
+      <section>
+        <h2 id="learned-title" data-i18n="learnedTitle">Mẫu đã học</h2>
+        <p class="hint" id="learned-hint" data-i18n="learnedHint">Các quy tắc đã học. Bấm "Xóa" để bỏ một quy tắc.</p>
+        <ul id="learned-list" aria-labelledby="learned-title" aria-describedby="learned-hint"></ul>
+      </section>
+
       <div class="actions">
-        <button id="save" type="button">Lưu cài đặt</button>
+        <button id="save" type="button" data-i18n="save">Lưu cài đặt</button>
         <span id="status" role="status"></span>
       </div>
 
-      <p class="hint">
+      <p class="note" data-i18n="optNote">
         Chỉ các cài đặt ở trang này được lưu trong trình duyệt. Nội dung bạn
         gõ vào ô chat và bảng ánh xạ placeholder không bao giờ được lưu.
       </p>

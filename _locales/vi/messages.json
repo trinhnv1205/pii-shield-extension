@@ -1,0 +1,355 @@
+{
+  "extName": {
+    "message": "PII Shield – Che thông tin cá nhân khi chat với AI"
+  },
+  "extDesc": {
+    "message": "Che thông tin cá nhân ngay trên máy trước khi gửi cho chatbot AI (ChatGPT, Claude, Gemini)."
+  },
+  "optTitle": {
+    "message": "PII Shield — Cài đặt"
+  },
+  "typesTitle": {
+    "message": "Loại thông tin cần che"
+  },
+  "typesHint": {
+    "message": "Tắt một loại thì loại đó sẽ không bị phát hiện/che nữa."
+  },
+  "allowTitle": {
+    "message": "Allowlist — luôn bỏ qua"
+  },
+  "allowHint": {
+    "message": "Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Đoạn văn chứa từ khóa sẽ không bị che ở các span chứa từ khóa đó."
+  },
+  "allowPh": {
+    "message": "ví dụ: ten-cong-ty@example.com"
+  },
+  "denyTitle": {
+    "message": "Denylist — luôn che (loại CUSTOM)"
+  },
+  "denyHint": {
+    "message": "Mỗi từ khóa trên một dòng (hoặc cách nhau bằng dấu phẩy). Mọi chỗ xuất hiện của từ khóa đều bị che bất kể các bộ phát hiện khác."
+  },
+  "denyPh": {
+    "message": "ví dụ: Nguyễn Văn An"
+  },
+  "learnTitle": {
+    "message": "Học từ mẫu văn bản"
+  },
+  "learnHint": {
+    "message": "Dán một đoạn có thông tin nhạy cảm. Extension tìm các giá trị và đề xuất quy tắc để che những lần sau. Đoạn này không được lưu lại."
+  },
+  "learnSamplePh": {
+    "message": "ví dụ: Liên hệ an.nguyen@example.com, mã NV-2024-0012"
+  },
+  "learnExtraHint": {
+    "message": "Giá trị khác mà máy không tự nhận ra (tên, mã nhân viên...), mỗi dòng một giá trị."
+  },
+  "learnExtraPh": {
+    "message": "ví dụ:\nNguyễn Văn An\nNV-2024-0012"
+  },
+  "learnAnalyze": {
+    "message": "Phân tích"
+  },
+  "learnAdd": {
+    "message": "Thêm vào danh sách"
+  },
+  "learnedTitle": {
+    "message": "Mẫu đã học"
+  },
+  "learnedHint": {
+    "message": "Các quy tắc đã học. Bấm \"Xóa\" để bỏ một quy tắc."
+  },
+  "save": {
+    "message": "Lưu cài đặt"
+  },
+  "optNote": {
+    "message": "Chỉ các cài đặt ở trang này được lưu trong trình duyệt. Nội dung bạn gõ vào ô chat và bảng ánh xạ placeholder không bao giờ được lưu."
+  },
+  "statusSaved": {
+    "message": "Đã lưu cài đặt."
+  },
+  "statusSaveFail": {
+    "message": "Không lưu được cài đặt. Hãy thử lại."
+  },
+  "keywordPrefix": {
+    "message": "từ khóa: $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "learnNone": {
+    "message": "Không tìm thấy giá trị nào để học. Thử thêm giá trị vào ô \"Giá trị khác\"."
+  },
+  "thChoose": {
+    "message": "Chọn"
+  },
+  "thType": {
+    "message": "Loại"
+  },
+  "thValue": {
+    "message": "Giá trị"
+  },
+  "thRule": {
+    "message": "Quy tắc đề xuất"
+  },
+  "thMatches": {
+    "message": "Khớp trong mẫu"
+  },
+  "learnBroad": {
+    "message": "Mẫu này khớp hơn $p1$ lần, có thể quá rộng.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusFound": {
+    "message": "Tìm thấy $p1$ giá trị.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusAdded": {
+    "message": "Đã thêm $p1$ quy tắc và $p2$ từ khóa.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "statusAddFail": {
+    "message": "Không thêm được quy tắc. Hãy thử lại."
+  },
+  "learnedEmpty": {
+    "message": "Chưa có mẫu nào."
+  },
+  "btnDelete": {
+    "message": "Xóa"
+  },
+  "statusDeleted": {
+    "message": "Đã xóa mẫu."
+  },
+  "statusDeleteFail": {
+    "message": "Không xóa được mẫu. Hãy thử lại."
+  },
+  "type_EMAIL": {
+    "message": "Email"
+  },
+  "type_PHONE": {
+    "message": "Điện thoại (PHONE)"
+  },
+  "type_CCCD": {
+    "message": "CCCD"
+  },
+  "type_CMND": {
+    "message": "CMND"
+  },
+  "type_CARD": {
+    "message": "Thẻ ngân hàng (CARD)"
+  },
+  "type_IBAN": {
+    "message": "Tài khoản / IBAN (IBAN)"
+  },
+  "type_API_KEY": {
+    "message": "API key / token (API_KEY)"
+  },
+  "type_PERSON": {
+    "message": "Tên người (PERSON)"
+  },
+  "type_ADDRESS": {
+    "message": "Địa chỉ (ADDRESS)"
+  },
+  "type_ID_NUMBER": {
+    "message": "Số định danh (ID_NUMBER)"
+  },
+  "type_FINANCIAL": {
+    "message": "Tài chính (FINANCIAL)"
+  },
+  "type_ORG": {
+    "message": "Tổ chức (ORG)"
+  },
+  "type_USERNAME": {
+    "message": "Tên người dùng (USERNAME)"
+  },
+  "type_URL": {
+    "message": "Đường dẫn (URL)"
+  },
+  "type_DATE_OF_BIRTH": {
+    "message": "Ngày sinh (DATE_OF_BIRTH)"
+  },
+  "type_SECRET": {
+    "message": "Bí mật / khóa (SECRET)"
+  },
+  "obTitle": {
+    "message": "PII Shield — Bắt đầu"
+  },
+  "obHero": {
+    "message": "Giấu thông tin riêng khi hỏi AI"
+  },
+  "obLead": {
+    "message": "Số điện thoại, email, số thẻ… được đổi thành ký hiệu trước khi gửi. AI không bao giờ thấy số thật, còn bạn vẫn đọc được câu trả lời đầy đủ."
+  },
+  "obFlowTitle": {
+    "message": "Xem một ví dụ"
+  },
+  "obCard1Title": {
+    "message": "Bạn viết"
+  },
+  "obCard1Hint": {
+    "message": "Bạn gõ bình thường, có thông tin riêng."
+  },
+  "obCard2Title": {
+    "message": "AI chỉ thấy cái này"
+  },
+  "obCard2Hint": {
+    "message": "Thông tin thật được thay bằng ký hiệu."
+  },
+  "obCard3Title": {
+    "message": "Bạn đọc lại"
+  },
+  "obCard3Hint": {
+    "message": "Trên máy bạn, ký hiệu được đổi lại thành thông tin thật."
+  },
+  "obFlowNote": {
+    "message": "Những chỗ được tô màu là thông tin riêng được che. Tên người và địa chỉ cần mô hình AI nên có thể chưa được tô ở đây."
+  },
+  "obStepsTitle": {
+    "message": "Dùng như thế nào?"
+  },
+  "obStep1": {
+    "message": "Viết như bình thường."
+  },
+  "obStep1Sub": {
+    "message": "Không cần làm gì thêm."
+  },
+  "obStep2": {
+    "message": "Bấm gửi, xem trước."
+  },
+  "obStep2Sub": {
+    "message": "Extension hiện những chỗ sẽ được che."
+  },
+  "obStep3": {
+    "message": "Chọn cách gửi."
+  },
+  "obStep3Sub": {
+    "message": "Bấm vào nội dung để chép bản đã che, hoặc bấm \"Chép bản đã che\" rồi dán vào ô chat."
+  },
+  "obTryTitle": {
+    "message": "Thử với câu của bạn"
+  },
+  "obTryHint": {
+    "message": "Gõ thử một câu. Nội dung này không được lưu."
+  },
+  "obTryPh": {
+    "message": "ví dụ: Số tôi là 0912 345 678, email tôi@gmail.com"
+  },
+  "obOpenOptions": {
+    "message": "Mở cài đặt"
+  },
+  "obPrivacy": {
+    "message": "Mọi xử lý diễn ra trên máy bạn. Không gửi gì ra ngoài."
+  },
+  "obReplyEmail": {
+    "message": "email $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyPhone": {
+    "message": "số $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyAnd": {
+    "message": " và "
+  },
+  "obReplyWith": {
+    "message": "Cảm ơn bạn! Tôi đã ghi nhận $p1$.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "obReplyNone": {
+    "message": "Cảm ơn bạn! Tôi đã ghi nhận những thông tin bạn gửi."
+  },
+  "obNoPii": {
+    "message": "Không có thông tin riêng nào. Bạn có thể gửi bình thường."
+  },
+  "obMasked": {
+    "message": "Đã che $p1$ thông tin riêng. AI sẽ không thấy chúng.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modalHeading": {
+    "message": "Xem trước nội dung đã che"
+  },
+  "modalCopyHint": {
+    "message": "Bấm vào nội dung để chép toàn bộ bản đã che"
+  },
+  "modalCopied": {
+    "message": "Đã chép bản đã che vào clipboard. Ô chat chưa gửi gì."
+  },
+  "modalCopyFail": {
+    "message": "Không chép được. Hãy chọn và sao chép thủ công."
+  },
+  "modalCopyBtn": {
+    "message": "Chép bản đã che"
+  },
+  "modalCancel": {
+    "message": "Hủy"
+  },
+  "modalSendOriginal": {
+    "message": "Gửi bản gốc"
+  },
+  "modalSendMasked": {
+    "message": "Gửi bản đã che"
+  },
+  "degradedReloaded": {
+    "message": "Extension vừa được nạp lại nên trang này đã mất kết nối — hãy tải lại trang (F5). Bản xem trước này chỉ dùng bộ lọc theo mẫu với cài đặt mặc định."
+  },
+  "degradedService": {
+    "message": "Không gọi được dịch vụ nhận diện ($p1$). Đang chỉ dùng bộ lọc theo mẫu (quy tắc).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "modelWarn": {
+    "message": "Chưa dùng được mô hình nhận diện tên/địa chỉ. $p1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "abortCopied": {
+    "message": "Đã chép bản đã che vào clipboard. Ô chat vẫn giữ nội dung gốc, CHƯA gửi. Bấm vào ô chat, Ctrl+A rồi Ctrl+V, rồi gửi."
+  },
+  "abortReplaceFail": {
+    "message": "Trang chat không cho thay ô nhập bằng bản đã che, nên CHƯA gửi. Bản đã che đã được chép vào clipboard: hãy dán (Ctrl+V) rồi gửi."
+  },
+  "abortOverwritten": {
+    "message": "Ô nhập đã bị trang chat ghi đè trước khi gửi, nên CHƯA gửi. Bản đã che đã được chép vào clipboard."
+  },
+  "abortCheckFail": {
+    "message": "Không kiểm tra được nội dung nên CHƯA gửi. Hãy thử gửi lại, hoặc sao chép nội dung để tự gửi nếu cần."
+  }
+}

@@ -38,15 +38,21 @@ export const SITE_ADAPTERS = [
       '#composer-submit-button',
       'button[aria-label="Send prompt" i]',
     ],
-    // Best-effort assistant-reply containers for placeholder restore.
-    responseSelectors: ['[data-message-author-role="assistant"]', '[data-testid^="conversation-turn-"]'],
+    // Assistant-only containers for placeholder restore. The generic
+    // conversation-turn wrapper matches user turns too — restoring there
+    // would rewrite the user's own sent bubbles, so it stays out.
+    responseSelectors: ['[data-message-author-role="assistant"]'],
   },
   {
     id: 'claude',
     domain: 'claude.ai',
     editorSelectors: ['div.ProseMirror[contenteditable="true"]'],
     sendSelectors: ['button[aria-label="Send Message" i]', 'button[aria-label="Send message" i]'],
-    responseSelectors: ['[data-testid="conversation-turn"]', '.standard-markdown'],
+    // Assistant-only: `.standard-markdown` wraps Claude's rendered replies.
+    // (`[data-testid="conversation-turn"]` no longer exists in Claude's
+    // markup — verified live 2026-12 — and generic turn wrappers would
+    // also match user messages.)
+    responseSelectors: ['.standard-markdown'],
   },
   {
     id: 'gemini',
