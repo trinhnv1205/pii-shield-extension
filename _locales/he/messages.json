@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "מסכה PII מקומית לפני שליחת טקסט לצ'אטבוטים של AI (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield - הגדרות"
+    "message": "Mask Personal Info in AI Chats - הגדרות"
   },
   "typesTitle": {
     "message": "סוגי מידע למסכה"
@@ -188,7 +188,7 @@
     "message": "Secret / key (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Get started"
+    "message": "Mask Personal Info in AI Chats — Get started"
   },
   "obHero": {
     "message": "Keep your private info hidden when asking AI"

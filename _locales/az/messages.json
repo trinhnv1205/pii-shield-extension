@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Mətn AI chatbotlarına (ChatGPT, Claude, Gemini) göndərilməzdən əvvəl yerli olaraq PII maskaları."
   },
   "optTitle": {
-    "message": "PII Shield — Parametrlər"
+    "message": "Mask Personal Info in AI Chats — Parametrlər"
   },
   "typesTitle": {
     "message": "Maskalanmaq üçün məlumat növləri"
@@ -188,7 +188,7 @@
     "message": "Gizli / açar (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield - Başlayın"
+    "message": "Mask Personal Info in AI Chats - Başlayın"
   },
   "obHero": {
     "message": "Süni intellektdən soruşarkən şəxsi məlumatlarınızı gizli saxlayın"

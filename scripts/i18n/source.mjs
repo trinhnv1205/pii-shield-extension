@@ -3,13 +3,13 @@
 // translated from `en` by scripts/gen-locales.mjs. `$1`, `$2` are positional
 // placeholders (chrome.i18n substitutions).
 export const MESSAGES = {
-  extName: { en: 'PII Shield – Mask Personal Info in AI Chats', vi: 'PII Shield – Che thông tin cá nhân khi chat với AI' },
+  extName: { en: 'Mask Personal Info in AI Chats', vi: 'Che thông tin cá nhân khi chat với AI' },
   extDesc: {
     en: 'Masks PII locally before text is sent to AI chatbots (ChatGPT, Claude, Gemini).',
     vi: 'Che thông tin cá nhân ngay trên máy trước khi gửi cho chatbot AI (ChatGPT, Claude, Gemini).',
   },
   // ---- options page ----
-  optTitle: { en: 'PII Shield — Settings', vi: 'PII Shield — Cài đặt' },
+  optTitle: { en: 'Mask Personal Info in AI Chats — Settings', vi: 'Che thông tin cá nhân khi chat với AI — Cài đặt' },
   typesTitle: { en: 'Types of information to mask', vi: 'Loại thông tin cần che' },
   typesHint: { en: 'Turn a type off and it will no longer be detected or masked.', vi: 'Tắt một loại thì loại đó sẽ không bị phát hiện/che nữa.' },
   allowTitle: { en: 'Allowlist — always ignore', vi: 'Allowlist — luôn bỏ qua' },
@@ -63,7 +63,7 @@ export const MESSAGES = {
   type_DATE_OF_BIRTH: { en: 'Date of birth (DATE_OF_BIRTH)', vi: 'Ngày sinh (DATE_OF_BIRTH)' },
   type_SECRET: { en: 'Secret / key (SECRET)', vi: 'Bí mật / khóa (SECRET)' },
   // ---- onboarding ----
-  obTitle: { en: 'PII Shield — Get started', vi: 'PII Shield — Bắt đầu' },
+  obTitle: { en: 'Mask Personal Info in AI Chats — Get started', vi: 'Che thông tin cá nhân khi chat với AI — Bắt đầu' },
   obHero: { en: 'Keep your private info hidden when asking AI', vi: 'Giấu thông tin riêng khi hỏi AI' },
   obLead: { en: 'Phone numbers, emails, card numbers… are swapped for placeholders before sending. The AI never sees the real values, and you still read the full answer.', vi: 'Số điện thoại, email, số thẻ… được đổi thành ký hiệu trước khi gửi. AI không bao giờ thấy số thật, còn bạn vẫn đọc được câu trả lời đầy đủ.' },
   obFlowTitle: { en: 'See an example', vi: 'Xem một ví dụ' },

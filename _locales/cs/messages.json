@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Lokálně maskuje PII před odesláním textu chatbotům AI (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Nastavení"
+    "message": "Mask Personal Info in AI Chats — Nastavení"
   },
   "typesTitle": {
     "message": "Typy informací k maskování"
@@ -188,7 +188,7 @@
     "message": "Tajemství / klíč (TAJENKA)"
   },
   "obTitle": {
-    "message": "PII Shield — Začněte"
+    "message": "Mask Personal Info in AI Chats — Začněte"
   },
   "obHero": {
     "message": "Udržujte své soukromé informace skryté, když se ptáte AI"

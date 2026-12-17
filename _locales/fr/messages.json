@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Masque les informations personnelles localement avant que le texte ne soit envoyé aux chatbots IA (ChatGPT, Claude, Gemini)."

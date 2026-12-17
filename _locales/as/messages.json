@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "লিখনী AI চেটবটলৈ (ChatGPT, Claude, Gemini) পঠোৱাৰ আগতে স্থানীয়ভাৱে PII মাস্ক কৰে।"
@@ -188,7 +188,7 @@
     "message": "গোপন / চাবি (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — আৰম্ভ কৰক"
+    "message": "Mask Personal Info in AI Chats — আৰম্ভ কৰক"
   },
   "obHero": {
     "message": "AI সুধিলে আপোনাৰ ব্যক্তিগত তথ্য লুকুৱাই ৰাখক"

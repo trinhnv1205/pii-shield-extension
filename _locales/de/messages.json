@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Maskiert PII lokal, bevor Text an KI-Chatbots (ChatGPT, Claude, Gemini) gesendet wird."
@@ -188,7 +188,7 @@
     "message": "Geheimnis / Schlüssel (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield – Legen Sie los"
+    "message": "Mask Personal Info in AI Chats – Legen Sie los"
   },
   "obHero": {
     "message": "Halten Sie Ihre privaten Daten verborgen, wenn Sie AI fragen"

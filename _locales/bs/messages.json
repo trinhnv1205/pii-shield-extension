@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Lokalno maskira PII prije nego što se tekst pošalje AI chatbotovima (ChatGPT, Claude, Gemini)."
@@ -188,7 +188,7 @@
     "message": "Tajna / ključ (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Započnite"
+    "message": "Mask Personal Info in AI Chats — Započnite"
   },
   "obHero": {
     "message": "Sakrijte svoje privatne podatke kada pitate AI"

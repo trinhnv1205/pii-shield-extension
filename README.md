@@ -1,4 +1,4 @@
-# PII Shield – Mask Personal Info in AI Chats (Chrome extension, Manifest V3)
+# Mask Personal Info in AI Chats (Chrome extension, Manifest V3)
 
 Masks personally identifiable information (PII) locally in the browser
 before text is sent to AI chatbots (ChatGPT, Claude, Gemini), so the raw

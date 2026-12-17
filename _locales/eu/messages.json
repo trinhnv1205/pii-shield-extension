@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "PII lokalean maskaratzen du testua AI chatbot-etara bidali aurretik (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Ezarpenak"
+    "message": "Mask Personal Info in AI Chats — Ezarpenak"
   },
   "typesTitle": {
     "message": "Maskuratzeko informazio motak"
@@ -188,7 +188,7 @@
     "message": "Sekretua / gakoa (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Hasi"
+    "message": "Mask Personal Info in AI Chats — Hasi"
   },
   "obHero": {
     "message": "Mantendu zure informazio pribatua ezkutatuta AI galdetzean"

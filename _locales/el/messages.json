@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Καλύψτε τα PII τοπικά πριν αποσταλεί κείμενο σε chatbots AI (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Ρυθμίσεις"
+    "message": "Mask Personal Info in AI Chats — Ρυθμίσεις"
   },
   "typesTitle": {
     "message": "Τύποι πληροφοριών για απόκρυψη"
@@ -188,7 +188,7 @@
     "message": "Μυστικό / κλειδί (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Ξεκινήστε"
+    "message": "Mask Personal Info in AI Chats — Ξεκινήστε"
   },
   "obHero": {
     "message": "Κρατήστε τις προσωπικές σας πληροφορίες κρυφές όταν ρωτάτε AI"

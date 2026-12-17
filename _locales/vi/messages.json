@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Che thông tin cá nhân khi chat với AI"
+    "message": "Che thông tin cá nhân khi chat với AI"
   },
   "extDesc": {
     "message": "Che thông tin cá nhân ngay trên máy trước khi gửi cho chatbot AI (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Cài đặt"
+    "message": "Che thông tin cá nhân khi chat với AI — Cài đặt"
   },
   "typesTitle": {
     "message": "Loại thông tin cần che"
@@ -188,7 +188,7 @@
     "message": "Bí mật / khóa (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Bắt đầu"
+    "message": "Che thông tin cá nhân khi chat với AI — Bắt đầu"
   },
   "obHero": {
     "message": "Giấu thông tin riêng khi hỏi AI"

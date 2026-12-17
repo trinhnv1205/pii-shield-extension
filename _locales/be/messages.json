@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Маскіруе ідэнтыфікацыйную інфармацыю лакальна перад адпраўкай тэксту чат-ботам AI (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Налады"
+    "message": "Mask Personal Info in AI Chats — Налады"
   },
   "typesTitle": {
     "message": "Тыпы інфармацыі для маскіроўкі"
@@ -188,7 +188,7 @@
     "message": "Сакрэт / ключ (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Пачніце"
+    "message": "Mask Personal Info in AI Chats — Пачніце"
   },
   "obHero": {
     "message": "Захоўвайце вашу асабістую інфармацыю схаванай, калі запытваеце AI"

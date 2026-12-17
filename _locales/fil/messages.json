@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "I-mask ang PII nang lokal bago ipadala ang text sa AI chatbots (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Mga Setting"
+    "message": "Mask Personal Info in AI Chats — Mga Setting"
   },
   "typesTitle": {
     "message": "Mga uri ng impormasyong itatakip"
@@ -188,7 +188,7 @@
     "message": "Lihim / susi (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield — Magsimula"
+    "message": "Mask Personal Info in AI Chats — Magsimula"
   },
   "obHero": {
     "message": "Panatilihing nakatago ang iyong pribadong impormasyon kapag nagtatanong sa AI"

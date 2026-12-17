@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Masker PII lokalt, før tekst sendes til AI-chatbots (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Indstillinger"
+    "message": "Mask Personal Info in AI Chats — Indstillinger"
   },
   "typesTitle": {
     "message": "Typer af information, der skal maskeres"
@@ -188,7 +188,7 @@
     "message": "Hemmelighed/nøgle (HEMMELIG)"
   },
   "obTitle": {
-    "message": "PII Shield — Kom i gang"
+    "message": "Mask Personal Info in AI Chats — Kom i gang"
   },
   "obHero": {
     "message": "Hold dine private oplysninger skjult, når du spørger AI"

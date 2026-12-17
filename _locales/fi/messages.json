@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "PII Shield – Mask Personal Info in AI Chats"
+    "message": "Mask Personal Info in AI Chats"
   },
   "extDesc": {
     "message": "Peittää henkilötiedot paikallisesti ennen kuin teksti lähetetään AI-chatboteille (ChatGPT, Claude, Gemini)."
   },
   "optTitle": {
-    "message": "PII Shield — Asetukset"
+    "message": "Mask Personal Info in AI Chats — Asetukset"
   },
   "typesTitle": {
     "message": "Peitettävän tiedon tyypit"
@@ -188,7 +188,7 @@
     "message": "Salainen / avain (SECRET)"
   },
   "obTitle": {
-    "message": "PII Shield – Aloita"
+    "message": "Mask Personal Info in AI Chats – Aloita"
   },
   "obHero": {
     "message": "Pidä yksityiset tietosi piilossa, kun kysyt tekoälyltä"
