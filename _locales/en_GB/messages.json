@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "Could not check the content, so NOTHING was sent. Try sending again, or copy the text and send it yourself if needed."
+  },
+  "moreTitle": {
+    "message": "More free things we made"
+  },
+  "promoCat": {
+    "message": "A tiny 3D cat that lives in your browser"
+  },
+  "promoFarm": {
+    "message": "Cozy crayon farm game, plays in your browser"
+  },
+  "promoPencil": {
+    "message": "Hand-drawn strategy battles, plays in your browser"
+  },
+  "checking": {
+    "message": "Checking your message for personal info…"
   }
 }

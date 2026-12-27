@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Sisältöä ei voitu tarkistaa, joten MITÄÄN ei lähetetty. Yritä lähettää uudelleen tai kopioi teksti ja lähetä se tarvittaessa itse."
+  },
+  "checking": {
+    "message": "Tarkistetaan, onko viestissäsi henkilötietoja…"
   }
 }

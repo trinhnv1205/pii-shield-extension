@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Hindi masuri ang nilalaman, kaya WALANG ipinadala. Subukang ipadala muli, o kopyahin ang teksto at ipadala ito sa iyong sarili kung kinakailangan."
+  },
+  "checking": {
+    "message": "Tinitingnan kung may personal na impormasyon ang mensahe mo…"
   }
 }

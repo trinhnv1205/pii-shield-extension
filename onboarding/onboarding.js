@@ -13,13 +13,23 @@ applyI18n(document, 'obTitle');
 
 // Verified with detectAll: email, phones, CCCD, card, IBAN and API key are
 // found by rules. The name and address need the model and are not marked here.
-const SAMPLE =
+const SAMPLE_VI =
   'Chào anh Nguyễn Văn An, em gửi lại hồ sơ nhé.\n' +
   'Email: an.nguyen@example.com, điện thoại 0912 345 678 hoặc +84 912 345 678.\n' +
   'CCCD: 012345678901. Thẻ: 4111 1111 1111 1111.\n' +
   'Tài khoản IBAN: GB82 WEST 1234 5698 7654 32.\n' +
   'Khóa API: sk-proj-AbCdEf1234567890XyZw.\n' +
   'Địa chỉ: số 12 phố Huế, Hai Bà Trưng, Hà Nội.';
+
+const SAMPLE_EN =
+  'Hi Anna, here are the details again.\n' +
+  'Email: anna.miller@example.com, phone +84 912 345 678.\n' +
+  'Card: 4111 1111 1111 1111.\n' +
+  'IBAN: GB82 WEST 1234 5698 7654 32.\n' +
+  'API key: sk-proj-AbCdEf1234567890XyZw.\n' +
+  'Address: 12 Garden Street, London.';
+
+const SAMPLE = chrome.i18n.getUILanguage().startsWith('vi') ? SAMPLE_VI : SAMPLE_EN;
 
 const originalEl = document.getElementById('panel-original');
 const maskedEl = document.getElementById('panel-masked');

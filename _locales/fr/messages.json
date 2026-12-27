@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "Impossible de vérifier le contenu, donc RIEN n'a été envoyé. Essayez de renvoyer ou copiez le texte et envoyez-le vous-même si nécessaire."
+  },
+  "moreTitle": {
+    "message": "Nos autres créations gratuites"
+  },
+  "promoCat": {
+    "message": "Un petit chat 3D qui vit dans votre navigateur"
+  },
+  "promoFarm": {
+    "message": "Un jeu de ferme dessiné au crayon, dans votre navigateur"
+  },
+  "promoPencil": {
+    "message": "Des batailles de stratégie dessinées à la main, dans votre navigateur"
+  },
+  "checking": {
+    "message": "Recherche d’informations personnelles dans votre message…"
   }
 }

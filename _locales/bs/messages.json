@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Nije moguće provjeriti sadržaj, tako da NIŠTA nije poslano. Pokušajte poslati ponovo ili kopirajte tekst i pošaljite ga sami ako je potrebno."
+  },
+  "checking": {
+    "message": "Provjeravamo ima li u poruci ličnih podataka…"
   }
 }

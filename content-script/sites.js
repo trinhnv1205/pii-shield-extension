@@ -47,7 +47,8 @@ export const SITE_ADAPTERS = [
     id: 'claude',
     domain: 'claude.ai',
     editorSelectors: ['div.ProseMirror[contenteditable="true"]'],
-    sendSelectors: ['button[aria-label="Send Message" i]', 'button[aria-label="Send message" i]'],
+    // The test id and type="submit" do not depend on the interface language.
+    sendSelectors: ['button[data-testid="chat-input-send"]', 'button[aria-label="Send Message" i]', 'button[aria-label="Send message" i]'],
     // Assistant-only: `.standard-markdown` wraps Claude's rendered replies.
     // (`[data-testid="conversation-turn"]` no longer exists in Claude's
     // markup — verified live 2026-12 — and generic turn wrappers would
@@ -61,7 +62,7 @@ export const SITE_ADAPTERS = [
       'div.ql-editor[contenteditable="true"]',
       'div[contenteditable="true"][role="textbox"]',
     ],
-    sendSelectors: ['button[aria-label="Send message" i]', 'button.send-button'],
+    sendSelectors: ['button.send-button', 'button[aria-label="Send message" i]'],
     responseSelectors: ['message-content', 'model-response'],
   },
 ];

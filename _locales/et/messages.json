@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Sisu ei saanud kontrollida, seega MIDAGI ei saadetud. Proovige uuesti saata või kopeerige tekst ja saatke see vajadusel ise."
+  },
+  "checking": {
+    "message": "Kontrollime, kas sõnumis on isikuandmeid…"
   }
 }

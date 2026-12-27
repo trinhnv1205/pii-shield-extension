@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "No se pudo verificar el contenido, por lo que no se envió NADA. Intente enviarlo nuevamente o copie el texto y envíelo usted mismo si es necesario."
+  },
+  "moreTitle": {
+    "message": "Más cosas gratis que hemos creado"
+  },
+  "promoCat": {
+    "message": "Un gatito 3D que vive en tu navegador"
+  },
+  "promoFarm": {
+    "message": "Juego de granja dibujado con crayones, en tu navegador"
+  },
+  "promoPencil": {
+    "message": "Batallas de estrategia dibujadas a mano, en tu navegador"
+  },
+  "checking": {
+    "message": "Revisando si tu mensaje tiene datos personales…"
   }
 }
