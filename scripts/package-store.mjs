@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const staging = path.join(root, 'dist-store');
 
-const INCLUDE_DIRS = ['background', 'content-script', 'offscreen', 'options', 'onboarding', 'rules', 'icons', 'vendor', 'shared', '_locales'];
+const INCLUDE_DIRS = ['promo', 'background', 'content-script', 'offscreen', 'options', 'onboarding', 'rules', 'icons', 'vendor', 'shared', '_locales'];
 const INCLUDE_FILES = ['manifest.json', path.join('dist', 'content-script.js')];
 
 function isTestFile(name) {

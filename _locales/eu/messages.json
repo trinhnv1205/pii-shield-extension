@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Ezin izan da edukia egiaztatu, beraz, ez da EZER bidali. Saiatu berriro bidaltzen, edo kopiatu testua eta bidali zuk zeuk behar izanez gero."
+  },
+  "checking": {
+    "message": "Zure mezuan datu pertsonalik dagoen egiaztatzen…"
   }
 }

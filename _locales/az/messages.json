@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Məzmunu yoxlamaq mümkün olmadı, ona görə də heç bir şey göndərilmədi. Yenidən göndərməyə cəhd edin və ya lazım olduqda mətni kopyalayın və özünüz göndərin."
+  },
+  "checking": {
+    "message": "Mesajınızda şəxsi məlumat yoxlanılır…"
   }
 }

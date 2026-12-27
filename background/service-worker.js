@@ -70,6 +70,9 @@ const ONBOARDING_URL = 'onboarding/onboarding.html';
 chrome.runtime.onInstalled.addListener((details) => {
   if (details.reason !== 'install') return;
   chrome.tabs.create({ url: chrome.runtime.getURL(ONBOARDING_URL) });
+  // Fetch the model now, while the guide is open, so the first message does not wait for it.
+  // If this fails, the first message fetches it as before.
+  forwardToOffscreen({ action: 'warmup' }, 'warmup-install').catch(() => {});
 });
 
 // The toolbar icon has no popup, so a click opens the guide.

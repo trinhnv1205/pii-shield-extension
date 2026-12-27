@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "Không kiểm tra được nội dung nên CHƯA gửi. Hãy thử gửi lại, hoặc sao chép nội dung để tự gửi nếu cần."
+  },
+  "moreTitle": {
+    "message": "Các sản phẩm miễn phí khác của chúng tôi"
+  },
+  "promoCat": {
+    "message": "Chú mèo 3D tí hon sống trong trình duyệt"
+  },
+  "promoFarm": {
+    "message": "Game nông trại vẽ sáp màu, chơi ngay trên trình duyệt"
+  },
+  "promoPencil": {
+    "message": "Game chiến thuật vẽ tay, chơi ngay trên trình duyệt"
+  },
+  "checking": {
+    "message": "Đang kiểm tra thông tin riêng trong tin nhắn…"
   }
 }

@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Nebylo možné zkontrolovat obsah, takže nebylo odesláno NIC. Zkuste odeslat znovu nebo text zkopírujte a v případě potřeby jej odešlete sami."
+  },
+  "checking": {
+    "message": "Kontrolujeme, zda zpráva obsahuje osobní údaje…"
   }
 }

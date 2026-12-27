@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "Der Inhalt konnte nicht überprüft werden, daher wurde NICHTS gesendet. Versuchen Sie es erneut oder kopieren Sie den Text und senden Sie ihn bei Bedarf selbst."
+  },
+  "moreTitle": {
+    "message": "Mehr Kostenloses von uns"
+  },
+  "promoCat": {
+    "message": "Eine kleine 3D-Katze, die in deinem Browser wohnt"
+  },
+  "promoFarm": {
+    "message": "Gemütliches Farmspiel in Wachsmalstift-Optik, direkt im Browser"
+  },
+  "promoPencil": {
+    "message": "Handgezeichnete Strategieschlachten, direkt im Browser"
+  },
+  "checking": {
+    "message": "Deine Nachricht wird auf persönliche Daten geprüft…"
   }
 }

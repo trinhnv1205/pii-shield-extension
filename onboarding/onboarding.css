@@ -1,22 +1,20 @@
-/* Onboarding page. Colors come from shared/theme.css (Material 3 roles). */
+/* Onboarding page. Colors come from shared/theme.css (kiểu bút chì). */
 
 main {
   max-width: 880px;
   margin: 32px auto;
   padding: 40px 36px;
-  background: var(--surface-container);
-  border-radius: 28px;
-  box-shadow: var(--shadow-1);
+  border-radius: 22px 9px 19px 11px / 10px 20px 9px 21px;
 }
 
 section { margin-top: 40px; }
 
-h1 { margin: 12px 0 10px; font-size: 30px; line-height: 38px; font-weight: 400; }
-h2 { margin: 0 0 16px; font-size: 20px; line-height: 28px; font-weight: 500; }
-h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
+h1 { margin: 12px 0 10px; font-size: 30px; line-height: 38px; font-weight: 700; }
+h2 { margin: 0 0 16px; font-size: 20px; line-height: 28px; font-weight: 600; }
+h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 600; }
 
 .hero { text-align: center; }
-.logo { border-radius: 20px; }
+.logo { border-radius: var(--hand); }
 .lead {
   max-width: 620px;
   margin: 0 auto;
@@ -43,7 +41,7 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
 .card {
   position: relative;
   padding: 20px;
-  border-radius: 20px;
+  border-radius: var(--hand);
   background: var(--surface-container-low);
   display: flex;
   flex-direction: column;
@@ -60,7 +58,7 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
   align-items: center;
   justify-content: center;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .arrow {
@@ -73,7 +71,7 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
   white-space: pre-wrap;
   word-break: break-word;
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--hand);
   background: var(--surface-container);
   color: var(--on-surface);
   font-size: 14px;
@@ -82,9 +80,9 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
 }
 
 .pii-mark {
-  border-radius: 6px;
+  border-radius: 9px 4px 8px 5px;
   padding: 1px 4px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .note-inline {
@@ -110,7 +108,7 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
   align-items: baseline;
   gap: 12px;
   padding: 14px 18px;
-  border-radius: 16px;
+  border-radius: var(--hand);
   background: var(--surface-container-low);
   font-size: 15px;
   line-height: 22px;
@@ -127,7 +125,7 @@ h3 { margin: 10px 0 4px; font-size: 16px; line-height: 22px; font-weight: 500; }
   text-align: center;
   line-height: 24px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .steps span { color: var(--on-surface-variant); }
@@ -138,11 +136,11 @@ textarea {
   width: 100%;
   margin-top: 8px;
   padding: 12px 14px;
-  border: 1px solid var(--outline);
-  border-radius: 14px;
+  border: 1.5px solid var(--outline);
+  border-radius: var(--hand);
   background: transparent;
   color: var(--on-surface);
-  font: 15px/22px "Google Sans", Roboto, system-ui, sans-serif;
+  font: 15px/22px system-ui, sans-serif;
   resize: vertical;
 }
 
@@ -153,7 +151,7 @@ textarea {
   line-height: 22px;
 }
 
-.try-result strong { font-weight: 500; }
+.try-result strong { font-weight: 600; }
 
 /* Footer. */
 .actions {
@@ -167,13 +165,13 @@ textarea {
 button.filled {
   height: 44px;
   padding: 0 28px;
-  border: 0;
-  border-radius: 22px;
-  background: var(--primary);
+  border: 1.5px solid var(--primary-dark);
+  border-radius: var(--hand);
+  background: var(--primary) var(--hatch);
   color: var(--on-primary);
   font: inherit;
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
 }
 
@@ -184,7 +182,7 @@ button.filled {
 }
 
 @media (max-width: 720px) {
-  main { padding: 28px 20px; border-radius: 20px; }
+  main { padding: 28px 20px; border-radius: var(--hand); }
   .flow { grid-template-columns: 1fr; }
   .arrow { transform: rotate(90deg); justify-self: center; }
 }

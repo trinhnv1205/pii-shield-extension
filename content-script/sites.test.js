@@ -70,6 +70,19 @@ describe('findSendButton', () => {
   });
 });
 
+describe('findSendButton in any interface language', () => {
+  test('finds the button by attributes, not by its English label', () => {
+    for (const [host, selector] of [
+      ['chatgpt.com', 'button[data-testid="send-button"]'],
+      ['claude.ai', 'button[data-testid="chat-input-send"]'],
+      ['gemini.google.com', 'button.send-button'],
+    ]) {
+      const btn = { id: host };
+      assert.equal(findSendButton(fakeDoc({ [selector]: btn }), getSiteAdapter(host), null), btn);
+    }
+  });
+});
+
 describe('isInEditor', () => {
   test('true for the editor and its descendants only', () => {
     const child = { id: 'child' };

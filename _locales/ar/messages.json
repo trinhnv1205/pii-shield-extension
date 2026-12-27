@@ -351,5 +351,20 @@
   },
   "abortCheckFail": {
     "message": "Could not check the content, so NOTHING was sent. Try sending again, or copy the text and send it yourself if needed."
+  },
+  "moreTitle": {
+    "message": "المزيد من أعمالنا المجانية"
+  },
+  "promoCat": {
+    "message": "قطة صغيرة ثلاثية الأبعاد تعيش في متصفحك"
+  },
+  "promoFarm": {
+    "message": "لعبة مزرعة مرسومة بالشمع، تعمل في متصفحك"
+  },
+  "promoPencil": {
+    "message": "معارك استراتيجية مرسومة يدويًا، تعمل في متصفحك"
+  },
+  "checking": {
+    "message": "جارٍ فحص رسالتك بحثًا عن معلومات شخصية…"
   }
 }

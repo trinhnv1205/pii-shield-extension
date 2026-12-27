@@ -251,17 +251,38 @@ async function copyMaskedForManualPaste(text) {
 /** Tell the user a send was cancelled for safety (never silently drop it). */
 function abortSend(message) {
   console.error(`[PII Shield] ${message}`);
+  const note = showNote(`${t('extName', 'PII Shield')}: ${message}`, 'alert');
+  setTimeout(() => note.remove(), 9000);
+}
+
+/** Small paper note in the corner. Text only, never markup. */
+function showNote(message, role) {
   const note = document.createElement('div');
-  note.setAttribute('role', 'alert');
-  note.textContent = `PII Shield: ${message}`;
+  note.setAttribute('role', role);
+  note.textContent = message;
   Object.assign(note.style, {
     position: 'fixed', right: '16px', bottom: '16px', zIndex: '2147483647',
-    maxWidth: '360px', padding: '12px 16px', borderRadius: '12px',
-    background: '#3c2e0f', color: '#fce8b2', font: '14px/20px Roboto, system-ui, sans-serif',
-    boxShadow: '0 2px 8px rgba(0,0,0,.35)',
+    maxWidth: '360px', padding: '12px 16px', border: '1.5px solid #55524a',
+    borderRadius: '14px 4px 12px 5px / 5px 13px 4px 14px',
+    background: '#fbf8ef', color: '#37352f', font: '14px/20px system-ui, sans-serif',
+    boxShadow: '0 2px 8px rgba(0,0,0,.25)',
   });
   document.body.appendChild(note);
-  setTimeout(() => note.remove(), 9000);
+  return note;
+}
+
+/**
+ * Load the name/address model as soon as the user starts typing. Loading takes
+ * several seconds, and used to start only when the first message was sent.
+ */
+let warmedUp = false;
+function onInputCapture(event) {
+  if (warmedUp || !isInEditor(event.target, findEditor(document, adapter))) return;
+  warmedUp = true;
+  const runtime = globalThis.chrome?.runtime;
+  if (!runtime?.id) return;
+  // Only a head start: if it fails, the send itself loads the model again.
+  runtime.sendMessage({ to: 'background', action: 'warmup', requestId: 'warmup' }).catch(() => {});
 }
 
 function openPreview(context, segments, modelError) {
@@ -290,6 +311,11 @@ function openPreview(context, segments, modelError) {
 async function handleSendIntent(source) {
   if (handling || modalOpen) return;
   handling = true;
+  let waitingNote = null;
+  // The send is on hold while we look; say so when it takes longer than a blink.
+  const waitingTimer = setTimeout(() => {
+    waitingNote = showNote(t('checking', 'Đang kiểm tra thông tin riêng trong tin nhắn…'), 'status');
+  }, 400);
   try {
     const editor = findEditor(document, adapter);
     if (!editor) return;
@@ -313,6 +339,8 @@ async function handleSendIntent(source) {
     console.error('[PII Shield] detection failed, NOT sending:', err);
     abortSend(t('abortCheckFail', 'Không kiểm tra được nội dung nên CHƯA gửi. Hãy thử gửi lại, hoặc sao chép nội dung để tự gửi nếu cần.'));
   } finally {
+    clearTimeout(waitingTimer);
+    waitingNote?.remove();
     handling = false;
   }
 }
@@ -346,6 +374,7 @@ function onClickCapture(event) {
 if (adapter && typeof document !== 'undefined') {
   document.addEventListener('keydown', onKeydownCapture, true);
   document.addEventListener('click', onClickCapture, true);
+  document.addEventListener('input', onInputCapture, true);
 
   // Restore placeholders in AI replies for local display only. Reuses the
   // exact same in-memory placeholderSession as the masking flow above;

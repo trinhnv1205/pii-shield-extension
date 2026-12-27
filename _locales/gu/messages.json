@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Could not check the content, so NOTHING was sent. Try sending again, or copy the text and send it yourself if needed."
+  },
+  "checking": {
+    "message": "તમારા સંદેશમાં વ્યક્તિગત માહિતી છે કે નહીં તે તપાસી રહ્યા છીએ…"
   }
 }

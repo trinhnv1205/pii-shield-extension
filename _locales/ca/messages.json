@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "No s'ha pogut comprovar el contingut, així que no s'ha enviat RES. Proveu d'enviar-lo de nou o copieu el text i envieu-lo vosaltres mateixos si cal."
+  },
+  "checking": {
+    "message": "Estem comprovant si el missatge té dades personals…"
   }
 }

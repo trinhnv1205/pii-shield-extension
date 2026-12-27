@@ -351,5 +351,8 @@
   },
   "abortCheckFail": {
     "message": "Kunne ikke kontrollere indholdet, så INTET blev sendt. Prøv at sende igen, eller kopier teksten og send den selv, hvis det er nødvendigt."
+  },
+  "checking": {
+    "message": "Tjekker din besked for personlige oplysninger…"
   }
 }
